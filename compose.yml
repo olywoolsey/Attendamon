@@ -1,0 +1,23 @@
+services:
+  api:
+    build:
+      context: ./server
+      dockerfile: Dockerfile
+    container_name: fastapi_server
+    ports:
+      - "${APIPORT}:${APIPORT}"
+    volumes:
+      - ./server:/app
+    # This loads the variables into the container
+    env_file:
+      - .env
+    environment:
+      - PYTHONUNBUFFERED=1
+      - PYTHONPATH=/app
+    restart: unless-stopped
+    # Using variables in the command string
+    command: [ "sh", "-c", "./automigrate.sh && uv run fastapi run main.py --port ${APIPORT} --host ${APIHOST} --reload" ]
+
+
+volumes:
+  postgres_data:

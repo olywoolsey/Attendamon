@@ -1,0 +1,2399 @@
+Timestamp,Room,SSID,BSSID,RSSI,Freq
+09:21:33,Bragg237,eduroam-setup,ac:3a:67:07:fb:0a,-90,5320
+09:21:33,Bragg237,eduroam,ac:3a:67:07:fb:0c,-89,5320
+09:21:33,Bragg237,govroam,5c:a6:2d:af:8f:6f,-80,5260
+09:21:33,Bragg237,UoL-Guest,ac:3a:67:07:fb:0b,-90,5320
+09:21:33,Bragg237,eduroam-setup,5c:a6:2d:af:8f:6a,-80,5260
+09:21:33,Bragg237,eduroam,5c:a6:2d:af:8f:6c,-81,5260
+09:21:33,Bragg237,UoL-Guest,5c:a6:2d:af:8f:6b,-81,5260
+09:21:33,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:07,-55,2462
+09:21:33,Bragg237,,5c:a6:2d:1e:09:09,-53,5680
+09:21:33,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:08,-51,5680
+09:21:33,Bragg237,govroam,5c:a6:2d:86:6e:00,-80,2462
+09:21:33,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6e:07,-81,2462
+09:21:33,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:6b,-64,5320
+09:21:33,Bragg237,govroam,5c:a6:2d:1e:09:00,-55,2462
+09:21:33,Bragg237,eduroam-setup,5c:a6:2d:ce:ac:6a,-64,5320
+09:21:33,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6e:08,-77,5620
+09:21:33,Bragg237,IoT,5c:a6:2d:86:6a:42,-85,2437
+09:21:33,Bragg237,eduroam,5c:a6:2d:1e:09:03,-55,2462
+09:21:33,Bragg237,eduroam,5c:a6:2d:86:6e:03,-79,2462
+09:21:33,Bragg237,IoT,5c:a6:2d:1e:09:02,-55,2462
+09:21:33,Bragg237,eduroam,5c:a6:2d:ce:ac:6c,-64,5320
+09:21:33,Bragg237,IoT,5c:a6:2d:86:6e:02,-80,2462
+09:21:33,Bragg237,govroam,5c:a6:2d:ce:ac:6f,-64,5320
+09:21:33,Bragg237,UoL-Guest,5c:a6:2d:1e:09:04,-55,2462
+09:21:33,Bragg237,,5c:a6:2d:ce:ac:6e,-64,5320
+09:21:33,Bragg237,UoL-Guest,5c:a6:2d:86:6e:04,-80,2462
+09:21:33,Bragg237,,5c:a6:2d:86:6a:46,-86,2437
+09:21:33,Bragg237,govroam,5c:a6:2d:ce:b5:cf,-79,5540
+09:21:33,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:87,-85,2437
+09:21:33,Bragg237,govroam,ac:3a:67:08:28:2f,-81,5200
+09:21:33,Bragg237,eduroam,ac:3a:67:08:28:2c,-81,5200
+09:21:33,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:68,-64,5320
+09:21:33,Bragg237,UoL-Guest,ac:3a:67:08:28:2b,-81,5200
+09:21:33,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:67,-56,2412
+09:21:33,Bragg237,eduroam-setup,ac:3a:67:08:28:2a,-81,5200
+09:21:33,Bragg237,eduroam-setup,5c:a6:2d:86:6e:0a,-77,5620
+09:21:33,Bragg237,,5c:a6:2d:ce:ac:69,-64,5320
+09:21:33,Bragg237,govroam,5c:a6:2d:45:db:80,-68,2412
+09:21:33,Bragg237,eduroam,5c:a6:2d:45:db:83,-71,2412
+09:21:33,Bragg237,IoT,5c:a6:2d:45:db:82,-68,2412
+09:21:33,Bragg237,eduroam,5c:a6:2d:ce:b5:cc,-79,5540
+09:21:33,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:cb,-79,5540
+09:21:33,Bragg237,UoL-Guest,5c:a6:2d:45:db:84,-67,2412
+09:21:33,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:ca,-79,5540
+09:21:33,Bragg237,govroam,5c:a6:2d:af:90:af,-50,5540
+09:21:33,Bragg237,govroam,5c:a6:2d:ce:ac:60,-56,2412
+09:21:33,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:45:db:87,-68,2412
+09:21:33,Bragg237,govroam,5c:a6:2d:86:6e:0f,-78,5620
+09:21:33,Bragg237,IoT,5c:a6:2d:ce:ac:62,-56,2412
+09:21:33,Bragg237,,5c:a6:2d:af:90:ae,-52,5540
+09:21:33,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:45:db:88,-69,5620
+09:21:33,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:64,-56,2412
+09:21:33,Bragg237,eduroam,5c:a6:2d:86:6e:0c,-76,5620
+09:21:33,Bragg237,eduroam,5c:a6:2d:ce:ac:63,-56,2412
+09:21:33,Bragg237,UoL-Guest,5c:a6:2d:86:6e:0b,-77,5620
+09:21:33,Bragg237,,5c:a6:2d:86:6e:0e,-78,5620
+09:21:33,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c8,-79,5540
+09:21:33,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c7,-79,2437
+09:21:33,Bragg237,eduroam,5c:a6:2d:ce:b5:0c,-78,5260
+09:21:33,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:0b,-78,5260
+09:21:33,Bragg237,govroam,5c:a6:2d:ce:b5:0f,-78,5260
+09:21:33,Bragg237,,5c:a6:2d:ce:b5:c9,-80,5540
+09:21:33,Bragg237,govroam,5c:a6:2d:1e:09:0f,-51,5680
+09:21:33,Bragg237,,ac:3a:67:08:28:29,-81,5200
+09:21:33,Bragg237,eduroam-setup,5c:a6:2d:1e:09:0a,-51,5680
+09:21:33,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:28,-81,5200
+09:21:33,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:27,-73,2412
+09:21:33,Bragg237,eduroam,5c:a6:2d:1e:09:0c,-51,5680
+09:21:33,Bragg237,,5c:a6:2d:af:8f:69,-81,5260
+09:21:33,Bragg237,UoL-Guest,5c:a6:2d:1e:09:0b,-51,5680
+09:21:33,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:68,-81,5260
+09:21:33,Bragg237,,5c:a6:2d:1e:09:0e,-51,5680
+09:21:33,Bragg237,UoL-Guest,ac:3a:67:08:28:24,-75,2412
+09:21:33,Bragg237,eduroam,ac:3a:67:08:28:23,-74,2412
+09:21:33,Bragg237,IoT,ac:3a:67:08:28:22,-74,2412
+09:21:33,Bragg237,govroam,5c:a6:2d:ce:b5:c0,-80,2437
+09:21:33,Bragg237,UoL-Guest,5c:a6:2d:af:8f:64,-71,2412
+09:21:33,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:67,-71,2412
+09:21:33,Bragg237,govroam,ac:3a:67:08:28:20,-74,2412
+09:21:33,Bragg237,,5c:a6:2d:af:8f:66,-72,2412
+09:21:33,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:0a,-78,5260
+09:21:33,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:c4,-80,2437
+09:21:33,Bragg237,govroam,5c:a6:2d:af:8f:60,-71,2412
+09:21:33,Bragg237,eduroam,5c:a6:2d:ce:b5:c3,-80,2437
+09:21:33,Bragg237,eduroam,5c:a6:2d:af:8f:63,-71,2412
+09:21:33,Bragg237,IoT,5c:a6:2d:ce:b5:c2,-80,2437
+09:21:33,Bragg237,IoT,5c:a6:2d:af:8f:62,-71,2412
+09:21:33,Bragg237,,5c:a6:2d:af:90:a6,-49,2437
+09:21:33,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a7,-49,2437
+09:21:33,Bragg237,govroam,5c:a6:2d:45:db:8f,-69,5620
+09:21:33,Bragg237,UoL-Guest,5c:a6:2d:af:90:a4,-49,2437
+09:21:33,Bragg237,govroam,5c:a6:2d:ce:bf:00,-67,2437
+09:21:33,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a8,-51,5540
+09:21:33,Bragg237,IoT,5c:a6:2d:ce:bf:02,-67,2437
+09:21:33,Bragg237,govroam,5c:a6:2d:86:6c:c0,-84,2462
+09:21:33,Bragg237,IoT,5c:a6:2d:86:6c:c2,-82,2462
+09:21:33,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c7,-82,2462
+09:21:33,Bragg237,,5c:a6:2d:b5:ca:e9,-91,5500
+09:21:33,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:04,-72,2462
+09:21:33,Bragg237,eduroam,5c:a6:2d:ce:b5:03,-72,2462
+09:21:33,Bragg237,IoT,5c:a6:2d:ce:b5:02,-72,2462
+09:21:33,Bragg237,eduroam,5c:a6:2d:86:6c:c3,-83,2462
+09:21:33,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:08,-78,5260
+09:21:33,Bragg237,UoL-Guest,5c:a6:2d:86:6c:c4,-83,2462
+09:21:33,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:07,-72,2462
+09:21:33,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:04,-67,2437
+09:21:33,Bragg237,UoL-Guest,5c:a6:2d:af:8f:cb,-87,5260
+09:21:33,Bragg237,eduroam,5c:a6:2d:ce:bf:03,-67,2437
+09:21:33,Bragg237,eduroam-setup,5c:a6:2d:af:8f:ca,-86,5260
+09:21:33,Bragg237,eduroam,5c:a6:2d:af:8f:cc,-87,5260
+09:21:33,Bragg237,IoT,5c:a6:2d:af:90:a2,-50,2437
+09:21:33,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:08,-65,5580
+09:21:33,Bragg237,eduroam,5c:a6:2d:af:90:a3,-50,2437
+09:21:33,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:07,-67,2437
+09:21:33,Bragg237,govroam,5c:a6:2d:af:90:a0,-50,2437
+09:21:33,Bragg237,,5c:a6:2d:ce:bf:09,-63,5580
+09:21:33,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:b5:ca:e8,-91,5500
+09:21:33,Bragg237,govroam,5c:a6:2d:ce:a3:c0,-89,2462
+09:21:33,Bragg237,govroam,ac:3a:67:08:25:c0,-87,2462
+09:21:33,Bragg237,IoT,5c:a6:2d:ce:a3:c2,-89,2462
+09:21:33,Bragg237,eduroam,5c:a6:2d:ce:a3:c3,-87,2462
+09:21:33,Bragg237,UoL-Guest,5c:a6:2d:af:90:ab,-51,5540
+09:21:33,Bragg237,eduroam,5c:a6:2d:af:90:ac,-51,5540
+09:21:33,Bragg237,govroam,5c:a6:2d:ce:b5:00,-71,2462
+09:21:33,Bragg237,eduroam-setup,5c:a6:2d:af:90:aa,-51,5540
+09:21:33,Bragg237,UoL-Guest,5c:a6:2d:ce:a3:c4,-87,2462
+09:21:33,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:0b,-65,5580
+09:21:33,Bragg237,,5c:a6:2d:ce:a3:c6,-86,2462
+09:21:33,Bragg237,eduroam-setup,5c:a6:2d:ce:bf:0a,-65,5580
+09:21:33,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:a3:c7,-87,2462
+09:21:33,Bragg237,eduroam-setup,5c:a6:2d:45:db:8a,-69,5620
+09:21:33,Bragg237,eduroam,5c:a6:2d:45:db:8c,-69,5620
+09:21:33,Bragg237,UoL-Guest,5c:a6:2d:45:db:8b,-69,5620
+09:21:33,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b4:c7,-91,2462
+09:21:33,Bragg237,UoL-Guest,5c:a6:2d:ce:b4:c4,-91,2462
+09:21:33,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:c8,-87,5260
+09:21:33,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:c7,-87,2412
+09:21:33,Bragg237,eduroam-setup,5c:a6:2d:b5:ca:ea,-91,5500
+09:21:33,Bragg237,eduroam,5c:a6:2d:ce:bf:0c,-65,5580
+09:21:33,Bragg237,UoL-Guest,5c:a6:2d:b5:ca:eb,-91,5500
+09:21:33,Bragg237,govroam,5c:a6:2d:ce:bf:0f,-65,5580
+09:21:33,Bragg237,UoL-Guest,5c:a6:2d:af:8f:c4,-86,2412
+09:21:33,Bragg237,eduroam,5c:a6:2d:b5:ca:ec,-90,5500
+09:21:33,Bragg237,,5c:a6:2d:ce:bf:0e,-64,5580
+09:21:33,Bragg237,eduroam,5c:a6:2d:af:8f:c3,-86,2412
+09:21:33,Bragg237,,5c:a6:2d:b5:ca:ee,-91,5500
+09:21:33,Bragg237,UoL-Guest,5c:a6:2d:af:8f:8b,-86,5260
+09:21:33,Bragg237,,ac:3a:67:07:fb:09,-90,5320
+09:21:33,Bragg237,govroam,ac:3a:67:07:fb:00,-88,2462
+09:21:33,Bragg237,IoT,5c:a6:2d:ce:b4:c2,-91,2462
+09:21:33,Bragg237,eduroam,5c:a6:2d:ce:b4:c3,-91,2462
+09:21:35,Bragg237,,5c:a6:2d:af:8f:6e,-85,5260
+09:21:35,Bragg237,govroam,5c:a6:2d:af:8f:6f,-85,5260
+09:21:35,Bragg237,eduroam-setup,5c:a6:2d:af:8f:6a,-83,5260
+09:21:35,Bragg237,eduroam,5c:a6:2d:af:8f:6c,-83,5260
+09:21:35,Bragg237,UoL-Guest,5c:a6:2d:af:8f:6b,-83,5260
+09:21:35,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:07,-60,2462
+09:21:35,Bragg237,,5c:a6:2d:1e:09:09,-52,5680
+09:21:35,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:08,-51,5680
+09:21:35,Bragg237,govroam,5c:a6:2d:86:6e:00,-77,2462
+09:21:35,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6e:07,-76,2462
+09:21:35,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:6b,-60,5320
+09:21:35,Bragg237,eduroam,5c:a6:2d:86:6a:43,-83,2437
+09:21:35,Bragg237,govroam,5c:a6:2d:1e:09:00,-59,2462
+09:21:35,Bragg237,eduroam-setup,5c:a6:2d:ce:ac:6a,-61,5320
+09:21:35,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6e:08,-78,5620
+09:21:35,Bragg237,IoT,5c:a6:2d:86:6a:42,-83,2437
+09:21:35,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:91:c7,-91,2437
+09:21:35,Bragg237,eduroam,5c:a6:2d:1e:09:03,-59,2462
+09:21:35,Bragg237,eduroam,5c:a6:2d:86:6e:03,-77,2462
+09:21:35,Bragg237,IoT,5c:a6:2d:1e:09:02,-60,2462
+09:21:35,Bragg237,eduroam,5c:a6:2d:ce:ac:6c,-60,5320
+09:21:35,Bragg237,IoT,5c:a6:2d:86:6e:02,-76,2462
+09:21:35,Bragg237,govroam,5c:a6:2d:ce:ac:6f,-61,5320
+09:21:35,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6a:47,-82,2437
+09:21:35,Bragg237,UoL-Guest,5c:a6:2d:1e:09:04,-60,2462
+09:21:35,Bragg237,,5c:a6:2d:ce:ac:6e,-61,5320
+09:21:35,Bragg237,UoL-Guest,5c:a6:2d:86:6e:04,-76,2462
+09:21:35,Bragg237,,5c:a6:2d:86:6a:46,-82,2437
+09:21:35,Bragg237,,5c:a6:2d:af:8f:89,-86,5260
+09:21:35,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:88,-85,5260
+09:21:35,Bragg237,UoL-Guest,5c:a6:2d:af:91:c4,-91,2437
+09:21:35,Bragg237,govroam,ac:3a:67:08:28:2f,-77,5200
+09:21:35,Bragg237,,ac:3a:67:08:28:2e,-79,5200
+09:21:35,Bragg237,eduroam,ac:3a:67:08:28:2c,-77,5200
+09:21:35,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:68,-61,5320
+09:21:35,Bragg237,UoL-Guest,ac:3a:67:08:28:2b,-77,5200
+09:21:35,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:67,-68,2412
+09:21:35,Bragg237,eduroam-setup,ac:3a:67:08:28:2a,-78,5200
+09:21:35,Bragg237,eduroam-setup,5c:a6:2d:86:6e:0a,-78,5620
+09:21:35,Bragg237,,5c:a6:2d:ce:ac:69,-62,5320
+09:21:35,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:ca,-89,5540
+09:21:35,Bragg237,govroam,5c:a6:2d:af:90:af,-57,5540
+09:21:35,Bragg237,govroam,5c:a6:2d:ce:ac:60,-69,2412
+09:21:35,Bragg237,govroam,5c:a6:2d:86:6e:0f,-78,5620
+09:21:35,Bragg237,IoT,5c:a6:2d:ce:ac:62,-68,2412
+09:21:35,Bragg237,,5c:a6:2d:af:90:ae,-56,5540
+09:21:35,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:64,-68,2412
+09:21:35,Bragg237,eduroam,5c:a6:2d:86:6e:0c,-78,5620
+09:21:35,Bragg237,eduroam,5c:a6:2d:ce:ac:63,-66,2412
+09:21:35,Bragg237,UoL-Guest,5c:a6:2d:86:6e:0b,-78,5620
+09:21:35,Bragg237,,5c:a6:2d:ce:ac:66,-69,2412
+09:21:35,Bragg237,,5c:a6:2d:86:6e:0e,-81,5620
+09:21:35,Bragg237,,5c:a6:2d:ce:b5:0e,-75,5260
+09:21:35,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c8,-89,5540
+09:21:35,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c7,-79,2437
+09:21:35,Bragg237,eduroam,5c:a6:2d:ce:b5:0c,-75,5260
+09:21:35,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:0b,-74,5260
+09:21:35,Bragg237,govroam,5c:a6:2d:ce:b5:0f,-74,5260
+09:21:35,Bragg237,,5c:a6:2d:ce:b5:c9,-88,5540
+09:21:35,Bragg237,govroam,5c:a6:2d:1e:09:0f,-50,5680
+09:21:35,Bragg237,,ac:3a:67:08:28:29,-77,5200
+09:21:35,Bragg237,eduroam-setup,5c:a6:2d:1e:09:0a,-50,5680
+09:21:35,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:28,-77,5200
+09:21:35,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:27,-73,2412
+09:21:35,Bragg237,eduroam,5c:a6:2d:1e:09:0c,-50,5680
+09:21:35,Bragg237,,ac:3a:67:08:28:26,-73,2412
+09:21:35,Bragg237,,5c:a6:2d:af:8f:69,-85,5260
+09:21:35,Bragg237,UoL-Guest,5c:a6:2d:1e:09:0b,-50,5680
+09:21:35,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:68,-84,5260
+09:21:35,Bragg237,,5c:a6:2d:1e:09:0e,-51,5680
+09:21:35,Bragg237,UoL-Guest,ac:3a:67:08:28:24,-74,2412
+09:21:35,Bragg237,eduroam,ac:3a:67:08:28:23,-74,2412
+09:21:35,Bragg237,IoT,ac:3a:67:08:28:22,-74,2412
+09:21:35,Bragg237,UoL-Guest,5c:a6:2d:af:8f:64,-73,2412
+09:21:35,Bragg237,govroam,ac:3a:67:08:28:20,-74,2412
+09:21:35,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:67,-74,2412
+09:21:35,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:0a,-74,5260
+09:21:35,Bragg237,govroam,5c:a6:2d:af:8f:60,-74,2412
+09:21:35,Bragg237,eduroam,5c:a6:2d:af:8f:63,-74,2412
+09:21:35,Bragg237,IoT,5c:a6:2d:af:8f:62,-74,2412
+09:21:35,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a7,-57,2437
+09:21:35,Bragg237,UoL-Guest,5c:a6:2d:af:90:a4,-57,2437
+09:21:35,Bragg237,govroam,5c:a6:2d:ce:bf:00,-64,2437
+09:21:35,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a8,-56,5540
+09:21:35,Bragg237,IoT,5c:a6:2d:ce:bf:02,-64,2437
+09:21:35,Bragg237,govroam,5c:a6:2d:86:6c:c0,-86,2462
+09:21:35,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c7,-84,2462
+09:21:35,Bragg237,,5c:a6:2d:b5:ca:e9,-93,5500
+09:21:35,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:04,-73,2462
+09:21:35,Bragg237,eduroam,5c:a6:2d:ce:b5:03,-73,2462
+09:21:35,Bragg237,IoT,5c:a6:2d:ce:b5:02,-73,2462
+09:21:35,Bragg237,,5c:a6:2d:ce:b5:09,-78,5260
+09:21:35,Bragg237,eduroam,5c:a6:2d:86:6c:c3,-84,2462
+09:21:35,Bragg237,govroam,5c:a6:2d:af:8f:cf,-87,5260
+09:21:35,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:08,-75,5260
+09:21:35,Bragg237,,5c:a6:2d:af:8f:ce,-87,5260
+09:21:35,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:07,-73,2462
+09:21:35,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:04,-64,2437
+09:21:35,Bragg237,UoL-Guest,5c:a6:2d:af:8f:cb,-87,5260
+09:21:35,Bragg237,eduroam,5c:a6:2d:ce:bf:03,-64,2437
+09:21:35,Bragg237,IoT,5c:a6:2d:b5:ca:e2,-85,2437
+09:21:35,Bragg237,eduroam-setup,5c:a6:2d:af:8f:ca,-88,5260
+09:21:35,Bragg237,UoL-Guest,5c:a6:2d:ce:a3:cb,-91,5320
+09:21:35,Bragg237,UoL-Guest,5c:a6:2d:b5:ca:e4,-85,2437
+09:21:35,Bragg237,eduroam,5c:a6:2d:af:8f:cc,-87,5260
+09:21:35,Bragg237,eduroam,5c:a6:2d:ce:a3:cc,-91,5320
+09:21:35,Bragg237,IoT,5c:a6:2d:af:90:a2,-57,2437
+09:21:35,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:08,-68,5580
+09:21:35,Bragg237,eduroam,5c:a6:2d:af:90:a3,-57,2437
+09:21:35,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:07,-63,2437
+09:21:35,Bragg237,govroam,5c:a6:2d:af:90:a0,-57,2437
+09:21:35,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:b5:ca:e7,-85,2437
+09:21:35,Bragg237,,5c:a6:2d:ce:bf:09,-67,5580
+09:21:35,Bragg237,govroam,5c:a6:2d:ce:a3:c0,-85,2462
+09:21:35,Bragg237,IoT,5c:a6:2d:ce:a3:c2,-86,2462
+09:21:35,Bragg237,eduroam,5c:a6:2d:ce:a3:c3,-85,2462
+09:21:35,Bragg237,UoL-Guest,5c:a6:2d:af:90:ab,-56,5540
+09:21:35,Bragg237,eduroam,5c:a6:2d:af:90:ac,-56,5540
+09:21:35,Bragg237,govroam,5c:a6:2d:ce:b5:00,-74,2462
+09:21:35,Bragg237,eduroam-setup,5c:a6:2d:af:90:aa,-56,5540
+09:21:35,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:a3:c8,-89,5320
+09:21:35,Bragg237,,5c:a6:2d:ce:a3:c9,-91,5320
+09:21:35,Bragg237,UoL-Guest,5c:a6:2d:ce:a3:c4,-85,2462
+09:21:35,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:0b,-65,5580
+09:21:35,Bragg237,eduroam-setup,5c:a6:2d:ce:bf:0a,-66,5580
+09:21:35,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:a3:c7,-85,2462
+09:21:35,Bragg237,,5c:a6:2d:af:8f:c9,-89,5260
+09:21:35,Bragg237,,5c:a6:2d:af:8f:c6,-87,2412
+09:21:35,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:c8,-89,5260
+09:21:35,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b4:c8,-91,5500
+09:21:35,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:c7,-87,2412
+09:21:35,Bragg237,govroam,5c:a6:2d:86:6c:cf,-92,5600
+09:21:35,Bragg237,IoT,5c:a6:2d:af:8f:c2,-87,2412
+09:21:35,Bragg237,eduroam-setup,5c:a6:2d:b5:ca:ea,-91,5500
+09:21:35,Bragg237,eduroam,5c:a6:2d:ce:bf:0c,-65,5580
+09:21:35,Bragg237,UoL-Guest,5c:a6:2d:b5:ca:eb,-81,5500
+09:21:35,Bragg237,govroam,5c:a6:2d:ce:bf:0f,-70,5580
+09:21:35,Bragg237,UoL-Guest,5c:a6:2d:af:8f:c4,-85,2412
+09:21:35,Bragg237,,5c:a6:2d:ce:bf:0e,-64,5580
+09:21:35,Bragg237,eduroam,5c:a6:2d:af:8f:c3,-85,2412
+09:21:35,Bragg237,govroam,5c:a6:2d:af:91:cf,-92,5580
+09:21:35,Bragg237,,5c:a6:2d:b5:ca:ee,-94,5500
+09:21:35,Bragg237,UoL-Guest,5c:a6:2d:af:8f:8b,-89,5260
+09:21:35,Bragg237,govroam,5c:a6:2d:b5:ca:ef,-93,5500
+09:21:35,Bragg237,govroam,5c:a6:2d:af:8f:c0,-86,2412
+09:21:35,Bragg237,,ac:3a:67:07:fb:09,-91,5320
+09:21:35,Bragg237,eduroam-setup,5c:a6:2d:af:8f:8a,-91,5260
+09:21:35,Bragg237,govroam,ac:3a:67:07:fb:00,-91,2462
+09:21:37,Bragg237,,5c:a6:2d:af:8f:6e,-86,5260
+09:21:37,Bragg237,eduroam,ac:3a:67:07:fb:0c,-93,5320
+09:21:37,Bragg237,govroam,5c:a6:2d:af:8f:6f,-80,5260
+09:21:37,Bragg237,eduroam-setup,5c:a6:2d:af:8f:6a,-81,5260
+09:21:37,Bragg237,eduroam,5c:a6:2d:af:8f:6c,-76,5260
+09:21:37,Bragg237,UoL-Guest,5c:a6:2d:af:8f:6b,-82,5260
+09:21:37,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:07,-55,2462
+09:21:37,Bragg237,,5c:a6:2d:1e:09:09,-52,5680
+09:21:37,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:08,-51,5680
+09:21:37,Bragg237,govroam,5c:a6:2d:86:6e:00,-79,2462
+09:21:37,Bragg237,govroam,5c:a6:2d:86:6a:40,-86,2437
+09:21:37,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6e:07,-79,2462
+09:21:37,Bragg237,UoL-Guest,5c:a6:2d:86:6a:44,-86,2437
+09:21:37,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:6b,-58,5320
+09:21:37,Bragg237,govroam,5c:a6:2d:1e:09:00,-55,2462
+09:21:37,Bragg237,eduroam-setup,5c:a6:2d:ce:ac:6a,-58,5320
+09:21:37,Bragg237,eduroam,5c:a6:2d:1e:09:03,-55,2462
+09:21:37,Bragg237,eduroam,5c:a6:2d:86:6e:03,-79,2462
+09:21:37,Bragg237,IoT,5c:a6:2d:1e:09:02,-55,2462
+09:21:37,Bragg237,eduroam,5c:a6:2d:ce:ac:6c,-58,5320
+09:21:37,Bragg237,IoT,5c:a6:2d:86:6e:02,-79,2462
+09:21:37,Bragg237,govroam,5c:a6:2d:ce:ac:6f,-57,5320
+09:21:37,Bragg237,UoL-Guest,5c:a6:2d:1e:09:04,-55,2462
+09:21:37,Bragg237,,5c:a6:2d:ce:ac:6e,-57,5320
+09:21:37,Bragg237,UoL-Guest,5c:a6:2d:86:6e:04,-79,2462
+09:21:37,Bragg237,govroam,5c:a6:2d:ce:b5:cf,-87,5540
+09:21:37,Bragg237,,5c:a6:2d:ce:b5:ce,-88,5540
+09:21:37,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:87,-84,2437
+09:21:37,Bragg237,,5c:a6:2d:af:8f:86,-85,2437
+09:21:37,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:88,-89,5260
+09:21:37,Bragg237,eduroam,5c:a6:2d:af:8f:83,-85,2437
+09:21:37,Bragg237,IoT,5c:a6:2d:af:8f:82,-84,2437
+09:21:37,Bragg237,UoL-Guest,5c:a6:2d:af:8f:84,-83,2437
+09:21:37,Bragg237,govroam,ac:3a:67:08:28:2f,-84,5200
+09:21:37,Bragg237,eduroam,ac:3a:67:08:28:2c,-84,5200
+09:21:37,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:68,-58,5320
+09:21:37,Bragg237,UoL-Guest,ac:3a:67:08:28:2b,-84,5200
+09:21:37,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:67,-64,2412
+09:21:37,Bragg237,eduroam-setup,ac:3a:67:08:28:2a,-84,5200
+09:21:37,Bragg237,,5c:a6:2d:ce:ac:69,-60,5320
+09:21:37,Bragg237,eduroam,5c:a6:2d:45:db:83,-81,2412
+09:21:37,Bragg237,eduroam,5c:a6:2d:ce:b5:cc,-88,5540
+09:21:37,Bragg237,UoL-Guest,5c:a6:2d:45:db:84,-81,2412
+09:21:37,Bragg237,govroam,5c:a6:2d:af:90:af,-47,5540
+09:21:37,Bragg237,govroam,5c:a6:2d:ce:ac:60,-63,2412
+09:21:37,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:45:db:87,-80,2412
+09:21:37,Bragg237,IoT,5c:a6:2d:ce:ac:62,-64,2412
+09:21:37,Bragg237,,5c:a6:2d:45:db:89,-79,5620
+09:21:37,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:45:db:88,-78,5620
+09:21:37,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:64,-64,2412
+09:21:37,Bragg237,eduroam,5c:a6:2d:ce:ac:63,-64,2412
+09:21:37,Bragg237,,5c:a6:2d:ce:ac:66,-64,2412
+09:21:37,Bragg237,,5c:a6:2d:ce:b5:0e,-78,5260
+09:21:37,Bragg237,eduroam,5c:a6:2d:ce:b5:0c,-77,5260
+09:21:37,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:0b,-77,5260
+09:21:37,Bragg237,govroam,5c:a6:2d:ce:b5:0f,-79,5260
+09:21:37,Bragg237,govroam,5c:a6:2d:1e:09:0f,-51,5680
+09:21:37,Bragg237,eduroam-setup,5c:a6:2d:1e:09:0a,-51,5680
+09:21:37,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:28,-84,5200
+09:21:37,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:27,-72,2412
+09:21:37,Bragg237,eduroam,5c:a6:2d:1e:09:0c,-51,5680
+09:21:37,Bragg237,,ac:3a:67:08:28:26,-74,2412
+09:21:37,Bragg237,,5c:a6:2d:af:8f:69,-84,5260
+09:21:37,Bragg237,UoL-Guest,5c:a6:2d:1e:09:0b,-51,5680
+09:21:37,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:68,-80,5260
+09:21:37,Bragg237,,5c:a6:2d:1e:09:0e,-55,5680
+09:21:37,Bragg237,UoL-Guest,ac:3a:67:08:28:24,-72,2412
+09:21:37,Bragg237,eduroam,ac:3a:67:08:28:23,-72,2412
+09:21:37,Bragg237,IoT,ac:3a:67:08:28:22,-72,2412
+09:21:37,Bragg237,UoL-Guest,5c:a6:2d:af:8f:64,-74,2412
+09:21:37,Bragg237,govroam,ac:3a:67:08:28:20,-72,2412
+09:21:37,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:67,-74,2412
+09:21:37,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:0a,-75,5260
+09:21:37,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:c4,-82,2437
+09:21:37,Bragg237,govroam,5c:a6:2d:af:8f:60,-74,2412
+09:21:37,Bragg237,eduroam,5c:a6:2d:af:8f:63,-74,2412
+09:21:37,Bragg237,IoT,5c:a6:2d:af:8f:62,-73,2412
+09:21:37,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a7,-53,2437
+09:21:37,Bragg237,govroam,5c:a6:2d:45:db:8f,-78,5620
+09:21:37,Bragg237,UoL-Guest,5c:a6:2d:af:90:a4,-53,2437
+09:21:37,Bragg237,govroam,5c:a6:2d:ce:bf:00,-72,2437
+09:21:37,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a8,-47,5540
+09:21:37,Bragg237,IoT,5c:a6:2d:ce:bf:02,-72,2437
+09:21:37,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:04,-79,2462
+09:21:37,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c8,-90,5600
+09:21:37,Bragg237,eduroam,5c:a6:2d:ce:b5:03,-78,2462
+09:21:37,Bragg237,,5c:a6:2d:86:6c:c9,-92,5600
+09:21:37,Bragg237,IoT,5c:a6:2d:ce:b5:02,-77,2462
+09:21:37,Bragg237,,5c:a6:2d:ce:b5:09,-79,5260
+09:21:37,Bragg237,govroam,5c:a6:2d:af:8f:cf,-87,5260
+09:21:37,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:08,-76,5260
+09:21:37,Bragg237,UoL-Guest,5c:a6:2d:86:6c:c4,-85,2462
+09:21:37,Bragg237,,5c:a6:2d:af:8f:ce,-89,5260
+09:21:37,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:07,-78,2462
+09:21:37,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:04,-71,2437
+09:21:37,Bragg237,UoL-Guest,5c:a6:2d:af:8f:cb,-91,5260
+09:21:37,Bragg237,eduroam,5c:a6:2d:ce:bf:03,-71,2437
+09:21:37,Bragg237,eduroam-setup,5c:a6:2d:af:8f:ca,-91,5260
+09:21:37,Bragg237,eduroam,5c:a6:2d:af:8f:cc,-92,5260
+09:21:37,Bragg237,IoT,5c:a6:2d:af:90:a2,-54,2437
+09:21:37,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:08,-75,5580
+09:21:37,Bragg237,eduroam,5c:a6:2d:af:90:a3,-53,2437
+09:21:37,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:07,-72,2437
+09:21:37,Bragg237,govroam,5c:a6:2d:af:90:a0,-54,2437
+09:21:37,Bragg237,,5c:a6:2d:ce:bf:09,-73,5580
+09:21:37,Bragg237,govroam,5c:a6:2d:ce:a3:c0,-88,2462
+09:21:37,Bragg237,IoT,5c:a6:2d:ce:a3:c2,-88,2462
+09:21:37,Bragg237,eduroam,5c:a6:2d:ce:a3:c3,-88,2462
+09:21:37,Bragg237,UoL-Guest,5c:a6:2d:af:90:ab,-47,5540
+09:21:37,Bragg237,eduroam,5c:a6:2d:af:90:ac,-47,5540
+09:21:37,Bragg237,govroam,5c:a6:2d:ce:b5:00,-79,2462
+09:21:37,Bragg237,eduroam-setup,5c:a6:2d:af:90:aa,-47,5540
+09:21:37,Bragg237,UoL-Guest,5c:a6:2d:ce:a3:c4,-87,2462
+09:21:37,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:0b,-72,5580
+09:21:37,Bragg237,eduroam-setup,5c:a6:2d:ce:bf:0a,-73,5580
+09:21:37,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:a3:c7,-88,2462
+09:21:37,Bragg237,eduroam-setup,5c:a6:2d:45:db:8a,-77,5620
+09:21:37,Bragg237,eduroam-setup,5c:a6:2d:86:6c:ca,-88,5600
+09:21:37,Bragg237,UoL-Guest,5c:a6:2d:86:6c:cb,-89,5600
+09:21:37,Bragg237,eduroam,5c:a6:2d:45:db:8c,-78,5620
+09:21:37,Bragg237,UoL-Guest,5c:a6:2d:45:db:8b,-78,5620
+09:21:37,Bragg237,,5c:a6:2d:45:db:8e,-79,5620
+09:21:37,Bragg237,,5c:a6:2d:af:8f:c9,-90,5260
+09:21:37,Bragg237,UoL-Guest,5c:a6:2d:ce:b4:c4,-88,2462
+09:21:37,Bragg237,,5c:a6:2d:af:8f:c6,-88,2412
+09:21:37,Bragg237,eduroam,5c:a6:2d:86:6c:cc,-89,5600
+09:21:37,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:c8,-89,5260
+09:21:37,Bragg237,,5c:a6:2d:86:6c:ce,-89,5600
+09:21:37,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:c7,-87,2412
+09:21:37,Bragg237,govroam,5c:a6:2d:86:6c:cf,-89,5600
+09:21:37,Bragg237,eduroam,5c:a6:2d:ce:bf:0c,-73,5580
+09:21:37,Bragg237,govroam,5c:a6:2d:ce:bf:0f,-73,5580
+09:21:37,Bragg237,UoL-Guest,5c:a6:2d:af:8f:c4,-86,2412
+09:21:37,Bragg237,,5c:a6:2d:ce:bf:0e,-73,5580
+09:21:37,Bragg237,eduroam,5c:a6:2d:af:8f:c3,-87,2412
+09:21:37,Bragg237,govroam,5c:a6:2d:af:8f:c0,-86,2412
+09:21:37,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:07:fb:08,-91,5320
+09:21:37,Bragg237,IoT,5c:a6:2d:ce:b4:c2,-88,2462
+09:21:37,Bragg237,eduroam,5c:a6:2d:ce:b4:c3,-88,2462
+09:21:38,Bragg237,,5c:a6:2d:af:8f:6e,-79,5260
+09:21:38,Bragg237,eduroam-setup,ac:3a:67:07:fb:0a,-91,5320
+09:21:38,Bragg237,govroam,5c:a6:2d:af:8f:6f,-76,5260
+09:21:38,Bragg237,eduroam-setup,5c:a6:2d:af:8f:6a,-75,5260
+09:21:38,Bragg237,,ac:3a:67:07:fb:0e,-92,5320
+09:21:38,Bragg237,eduroam,5c:a6:2d:af:8f:6c,-77,5260
+09:21:38,Bragg237,UoL-Guest,5c:a6:2d:af:8f:6b,-79,5260
+09:21:38,Bragg237,govroam,ac:3a:67:07:fb:0f,-90,5320
+09:21:38,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:84,-92,2462
+09:21:38,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:07,-61,2462
+09:21:38,Bragg237,,5c:a6:2d:1e:09:06,-61,2462
+09:21:38,Bragg237,,5c:a6:2d:1e:09:09,-54,5680
+09:21:38,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:08,-53,5680
+09:21:38,Bragg237,govroam,5c:a6:2d:86:6e:00,-76,2462
+09:21:38,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6e:07,-76,2462
+09:21:38,Bragg237,,5c:a6:2d:86:6e:06,-76,2462
+09:21:38,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:6b,-59,5320
+09:21:38,Bragg237,eduroam-setup,5c:a6:2d:ce:ac:6a,-58,5320
+09:21:38,Bragg237,govroam,5c:a6:2d:1e:09:00,-61,2462
+09:21:38,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6e:08,-81,5620
+09:21:38,Bragg237,eduroam,5c:a6:2d:1e:09:03,-61,2462
+09:21:38,Bragg237,eduroam,5c:a6:2d:86:6e:03,-75,2462
+09:21:38,Bragg237,,5c:a6:2d:86:6a:49,-91,5180
+09:21:38,Bragg237,eduroam,5c:a6:2d:ce:ac:6c,-59,5320
+09:21:38,Bragg237,IoT,5c:a6:2d:1e:09:02,-61,2462
+09:21:38,Bragg237,IoT,5c:a6:2d:86:6e:02,-76,2462
+09:21:38,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6a:48,-91,5180
+09:21:38,Bragg237,govroam,5c:a6:2d:ce:ac:6f,-60,5320
+09:21:38,Bragg237,UoL-Guest,5c:a6:2d:1e:09:04,-61,2462
+09:21:38,Bragg237,,5c:a6:2d:ce:ac:6e,-62,5320
+09:21:38,Bragg237,UoL-Guest,5c:a6:2d:86:6e:04,-76,2462
+09:21:38,Bragg237,,5c:a6:2d:af:8f:89,-88,5260
+09:21:38,Bragg237,govroam,ac:3a:67:08:28:2f,-84,5200
+09:21:38,Bragg237,eduroam,ac:3a:67:08:28:2c,-84,5200
+09:21:38,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:68,-59,5320
+09:21:38,Bragg237,UoL-Guest,ac:3a:67:08:28:2b,-84,5200
+09:21:38,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:67,-61,2412
+09:21:38,Bragg237,eduroam-setup,ac:3a:67:08:28:2a,-84,5200
+09:21:38,Bragg237,eduroam-setup,5c:a6:2d:86:6e:0a,-81,5620
+09:21:38,Bragg237,,5c:a6:2d:ce:ac:69,-59,5320
+09:21:38,Bragg237,govroam,5c:a6:2d:45:db:80,-85,2412
+09:21:38,Bragg237,eduroam,5c:a6:2d:45:db:83,-81,2412
+09:21:38,Bragg237,IoT,5c:a6:2d:45:db:82,-81,2412
+09:21:38,Bragg237,UoL-Guest,5c:a6:2d:45:db:84,-81,2412
+09:21:38,Bragg237,govroam,5c:a6:2d:af:90:af,-48,5540
+09:21:38,Bragg237,govroam,5c:a6:2d:ce:ac:60,-61,2412
+09:21:38,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:45:db:87,-81,2412
+09:21:38,Bragg237,govroam,5c:a6:2d:86:6e:0f,-80,5620
+09:21:38,Bragg237,,5c:a6:2d:45:db:86,-81,2412
+09:21:38,Bragg237,IoT,5c:a6:2d:ce:ac:62,-62,2412
+09:21:38,Bragg237,,5c:a6:2d:af:90:ae,-50,5540
+09:21:38,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:64,-62,2412
+09:21:38,Bragg237,eduroam,5c:a6:2d:86:6e:0c,-80,5620
+09:21:38,Bragg237,eduroam,5c:a6:2d:ce:ac:63,-62,2412
+09:21:38,Bragg237,UoL-Guest,5c:a6:2d:86:6e:0b,-81,5620
+09:21:38,Bragg237,,5c:a6:2d:ce:ac:66,-60,2412
+09:21:38,Bragg237,,5c:a6:2d:86:6e:0e,-80,5620
+09:21:38,Bragg237,,5c:a6:2d:ce:b5:0e,-87,5260
+09:21:38,Bragg237,eduroam,5c:a6:2d:ce:b5:0c,-79,5260
+09:21:38,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:0b,-79,5260
+09:21:38,Bragg237,govroam,5c:a6:2d:ce:b5:0f,-82,5260
+09:21:38,Bragg237,govroam,5c:a6:2d:1e:09:0f,-53,5680
+09:21:38,Bragg237,,ac:3a:67:08:28:29,-84,5200
+09:21:38,Bragg237,eduroam-setup,5c:a6:2d:1e:09:0a,-54,5680
+09:21:38,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:28,-84,5200
+09:21:38,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:27,-76,2412
+09:21:38,Bragg237,eduroam,5c:a6:2d:1e:09:0c,-52,5680
+09:21:38,Bragg237,,5c:a6:2d:af:8f:69,-77,5260
+09:21:38,Bragg237,UoL-Guest,5c:a6:2d:1e:09:0b,-54,5680
+09:21:38,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:68,-77,5260
+09:21:38,Bragg237,,5c:a6:2d:1e:09:0e,-52,5680
+09:21:38,Bragg237,UoL-Guest,ac:3a:67:08:28:24,-76,2412
+09:21:38,Bragg237,eduroam,ac:3a:67:08:28:23,-74,2412
+09:21:38,Bragg237,IoT,ac:3a:67:08:28:22,-74,2412
+09:21:38,Bragg237,UoL-Guest,5c:a6:2d:af:8f:64,-70,2412
+09:21:38,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:67,-70,2412
+09:21:38,Bragg237,govroam,ac:3a:67:08:28:20,-74,2412
+09:21:38,Bragg237,,5c:a6:2d:af:8f:66,-73,2412
+09:21:38,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:0a,-81,5260
+09:21:38,Bragg237,govroam,5c:a6:2d:af:8f:60,-70,2412
+09:21:38,Bragg237,eduroam,5c:a6:2d:af:8f:63,-70,2412
+09:21:38,Bragg237,IoT,5c:a6:2d:af:8f:62,-69,2412
+09:21:38,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a7,-54,2437
+09:21:38,Bragg237,UoL-Guest,5c:a6:2d:af:90:a4,-54,2437
+09:21:38,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a8,-48,5540
+09:21:38,Bragg237,IoT,5c:a6:2d:86:6c:c2,-87,2462
+09:21:38,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c7,-84,2462
+09:21:38,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:04,-79,2462
+09:21:38,Bragg237,eduroam,5c:a6:2d:ce:b5:03,-83,2462
+09:21:38,Bragg237,,5c:a6:2d:86:6c:c9,-91,5600
+09:21:38,Bragg237,IoT,5c:a6:2d:ce:b5:02,-83,2462
+09:21:38,Bragg237,eduroam,5c:a6:2d:86:6c:c3,-87,2462
+09:21:38,Bragg237,,5c:a6:2d:ce:b5:09,-89,5260
+09:21:38,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:08,-80,5260
+09:21:38,Bragg237,UoL-Guest,5c:a6:2d:86:6c:c4,-86,2462
+09:21:38,Bragg237,,5c:a6:2d:af:8f:ce,-91,5260
+09:21:38,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:07,-81,2462
+09:21:38,Bragg237,,5c:a6:2d:ce:b5:06,-80,2462
+09:21:38,Bragg237,IoT,5c:a6:2d:af:90:a2,-54,2437
+09:21:38,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:08,-74,5580
+09:21:38,Bragg237,eduroam,5c:a6:2d:af:90:a3,-54,2437
+09:21:38,Bragg237,govroam,5c:a6:2d:af:90:a0,-54,2437
+09:21:38,Bragg237,,5c:a6:2d:ce:bf:09,-81,5580
+09:21:38,Bragg237,UoL-Guest,5c:a6:2d:af:90:ab,-48,5540
+09:21:38,Bragg237,eduroam,5c:a6:2d:af:90:ac,-48,5540
+09:21:38,Bragg237,eduroam-setup,5c:a6:2d:af:90:aa,-48,5540
+09:21:38,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:0b,-73,5580
+09:21:38,Bragg237,eduroam-setup,5c:a6:2d:ce:bf:0a,-74,5580
+09:21:38,Bragg237,eduroam-setup,5c:a6:2d:86:6c:ca,-91,5600
+09:21:38,Bragg237,UoL-Guest,5c:a6:2d:86:6c:cb,-91,5600
+09:21:38,Bragg237,,5c:a6:2d:af:8f:c9,-93,5260
+09:21:38,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:c7,-91,2412
+09:21:38,Bragg237,eduroam,5c:a6:2d:ce:bf:0c,-73,5580
+09:21:38,Bragg237,govroam,5c:a6:2d:af:8f:8f,-90,5260
+09:21:38,Bragg237,govroam,5c:a6:2d:ce:bf:0f,-72,5580
+09:21:38,Bragg237,UoL-Guest,5c:a6:2d:af:8f:c4,-90,2412
+09:21:38,Bragg237,,5c:a6:2d:ce:bf:0e,-83,5580
+09:21:38,Bragg237,eduroam,5c:a6:2d:af:8f:c3,-91,2412
+09:21:38,Bragg237,eduroam,5c:a6:2d:af:8f:8c,-88,5260
+09:21:38,Bragg237,UoL-Guest,5c:a6:2d:af:8f:8b,-88,5260
+09:21:38,Bragg237,,5c:a6:2d:af:8f:8e,-88,5260
+09:21:38,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:07:fb:08,-91,5320
+09:21:38,Bragg237,eduroam-setup,5c:a6:2d:af:8f:8a,-87,5260
+09:21:40,Bragg237,,5c:a6:2d:af:8f:6e,-76,5260
+09:21:40,Bragg237,eduroam-setup,ac:3a:67:07:fb:0a,-89,5320
+09:21:40,Bragg237,eduroam,ac:3a:67:07:fb:0c,-89,5320
+09:21:40,Bragg237,govroam,5c:a6:2d:af:8f:6f,-74,5260
+09:21:40,Bragg237,UoL-Guest,ac:3a:67:07:fb:0b,-89,5320
+09:21:40,Bragg237,eduroam-setup,5c:a6:2d:af:8f:6a,-75,5260
+09:21:40,Bragg237,eduroam,5c:a6:2d:af:8f:6c,-75,5260
+09:21:40,Bragg237,UoL-Guest,5c:a6:2d:af:8f:6b,-74,5260
+09:21:40,Bragg237,govroam,5c:a6:2d:86:6a:2f,-93,5540
+09:21:40,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:07,-57,2462
+09:21:40,Bragg237,,5c:a6:2d:1e:09:09,-55,5680
+09:21:40,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:08,-49,5680
+09:21:40,Bragg237,govroam,5c:a6:2d:86:6e:00,-76,2462
+09:21:40,Bragg237,govroam,5c:a6:2d:86:6a:40,-83,2437
+09:21:40,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6e:07,-74,2462
+09:21:40,Bragg237,UoL-Guest,5c:a6:2d:86:6a:44,-82,2437
+09:21:40,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:6b,-61,5320
+09:21:40,Bragg237,eduroam,5c:a6:2d:86:6a:43,-84,2437
+09:21:40,Bragg237,govroam,5c:a6:2d:1e:09:00,-57,2462
+09:21:40,Bragg237,eduroam-setup,5c:a6:2d:ce:ac:6a,-61,5320
+09:21:40,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6e:08,-80,5620
+09:21:40,Bragg237,IoT,5c:a6:2d:86:6a:42,-83,2437
+09:21:40,Bragg237,eduroam,5c:a6:2d:1e:09:03,-57,2462
+09:21:40,Bragg237,eduroam,5c:a6:2d:86:6e:03,-76,2462
+09:21:40,Bragg237,IoT,5c:a6:2d:1e:09:02,-57,2462
+09:21:40,Bragg237,eduroam,5c:a6:2d:ce:ac:6c,-62,5320
+09:21:40,Bragg237,IoT,5c:a6:2d:86:6e:02,-75,2462
+09:21:40,Bragg237,govroam,5c:a6:2d:ce:ac:6f,-62,5320
+09:21:40,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6a:47,-82,2437
+09:21:40,Bragg237,UoL-Guest,5c:a6:2d:1e:09:04,-57,2462
+09:21:40,Bragg237,,5c:a6:2d:ce:ac:6e,-63,5320
+09:21:40,Bragg237,UoL-Guest,5c:a6:2d:86:6e:04,-74,2462
+09:21:40,Bragg237,,5c:a6:2d:86:6a:46,-84,2437
+09:21:40,Bragg237,,5c:a6:2d:ce:b5:ce,-87,5540
+09:21:40,Bragg237,govroam,ac:3a:67:08:28:2f,-83,5200
+09:21:40,Bragg237,,ac:3a:67:08:28:2e,-86,5200
+09:21:40,Bragg237,eduroam,ac:3a:67:08:28:2c,-83,5200
+09:21:40,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:68,-61,5320
+09:21:40,Bragg237,UoL-Guest,ac:3a:67:08:28:2b,-84,5200
+09:21:40,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:67,-66,2412
+09:21:40,Bragg237,eduroam-setup,ac:3a:67:08:28:2a,-84,5200
+09:21:40,Bragg237,eduroam-setup,5c:a6:2d:86:6e:0a,-79,5620
+09:21:40,Bragg237,,5c:a6:2d:ce:ac:69,-62,5320
+09:21:40,Bragg237,govroam,5c:a6:2d:45:db:80,-82,2412
+09:21:40,Bragg237,eduroam,5c:a6:2d:45:db:83,-81,2412
+09:21:40,Bragg237,IoT,5c:a6:2d:45:db:82,-82,2412
+09:21:40,Bragg237,eduroam,5c:a6:2d:ce:b5:cc,-89,5540
+09:21:40,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:cb,-87,5540
+09:21:40,Bragg237,UoL-Guest,5c:a6:2d:45:db:84,-81,2412
+09:21:40,Bragg237,govroam,5c:a6:2d:af:90:af,-54,5540
+09:21:40,Bragg237,govroam,5c:a6:2d:ce:ac:60,-66,2412
+09:21:40,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:45:db:87,-81,2412
+09:21:40,Bragg237,,5c:a6:2d:86:6a:4e,-91,5180
+09:21:40,Bragg237,govroam,5c:a6:2d:86:6e:0f,-80,5620
+09:21:40,Bragg237,IoT,5c:a6:2d:ce:ac:62,-64,2412
+09:21:40,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:45:db:88,-83,5620
+09:21:40,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:64,-67,2412
+09:21:40,Bragg237,eduroam,5c:a6:2d:86:6e:0c,-79,5620
+09:21:40,Bragg237,eduroam,5c:a6:2d:ce:ac:63,-66,2412
+09:21:40,Bragg237,UoL-Guest,5c:a6:2d:86:6e:0b,-79,5620
+09:21:40,Bragg237,govroam,5c:a6:2d:86:6a:4f,-90,5180
+09:21:40,Bragg237,,5c:a6:2d:ce:b5:0e,-85,5260
+09:21:40,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c8,-88,5540
+09:21:40,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c7,-81,2437
+09:21:40,Bragg237,eduroam,5c:a6:2d:ce:b5:0c,-79,5260
+09:21:40,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:0b,-79,5260
+09:21:40,Bragg237,govroam,5c:a6:2d:ce:b5:0f,-84,5260
+09:21:40,Bragg237,,5c:a6:2d:ce:b5:c9,-88,5540
+09:21:40,Bragg237,govroam,5c:a6:2d:1e:09:0f,-49,5680
+09:21:40,Bragg237,eduroam-setup,5c:a6:2d:1e:09:0a,-50,5680
+09:21:40,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:28,-83,5200
+09:21:40,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:27,-78,2412
+09:21:40,Bragg237,eduroam,5c:a6:2d:1e:09:0c,-49,5680
+09:21:40,Bragg237,,5c:a6:2d:af:8f:69,-80,5260
+09:21:40,Bragg237,UoL-Guest,5c:a6:2d:1e:09:0b,-49,5680
+09:21:40,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:68,-75,5260
+09:21:40,Bragg237,,5c:a6:2d:1e:09:0e,-53,5680
+09:21:40,Bragg237,UoL-Guest,ac:3a:67:08:28:24,-77,2412
+09:21:40,Bragg237,eduroam,ac:3a:67:08:28:23,-78,2412
+09:21:40,Bragg237,IoT,ac:3a:67:08:28:22,-77,2412
+09:21:40,Bragg237,UoL-Guest,5c:a6:2d:af:8f:64,-71,2412
+09:21:40,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:67,-71,2412
+09:21:40,Bragg237,govroam,ac:3a:67:08:28:20,-78,2412
+09:21:40,Bragg237,,5c:a6:2d:af:8f:66,-71,2412
+09:21:40,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:0a,-79,5260
+09:21:40,Bragg237,govroam,5c:a6:2d:af:8f:60,-71,2412
+09:21:40,Bragg237,eduroam,5c:a6:2d:af:8f:63,-71,2412
+09:21:40,Bragg237,IoT,5c:a6:2d:ce:b5:c2,-81,2437
+09:21:40,Bragg237,IoT,5c:a6:2d:af:8f:62,-70,2412
+09:21:40,Bragg237,,5c:a6:2d:af:90:a6,-55,2437
+09:21:40,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a7,-55,2437
+09:21:40,Bragg237,UoL-Guest,5c:a6:2d:af:90:a4,-55,2437
+09:21:40,Bragg237,govroam,5c:a6:2d:ce:bf:00,-78,2437
+09:21:40,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a8,-53,5540
+09:21:40,Bragg237,IoT,5c:a6:2d:ce:bf:02,-77,2437
+09:21:40,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c8,-90,5600
+09:21:40,Bragg237,,5c:a6:2d:86:6c:c9,-90,5600
+09:21:40,Bragg237,,5c:a6:2d:ce:b5:09,-80,5260
+09:21:40,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:08,-79,5260
+09:21:40,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:04,-77,2437
+09:21:40,Bragg237,eduroam,5c:a6:2d:ce:bf:03,-78,2437
+09:21:40,Bragg237,IoT,5c:a6:2d:b5:ca:e2,-87,2437
+09:21:40,Bragg237,UoL-Guest,5c:a6:2d:b5:ca:e4,-88,2437
+09:21:40,Bragg237,IoT,5c:a6:2d:af:90:a2,-56,2437
+09:21:40,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:08,-75,5580
+09:21:40,Bragg237,eduroam,5c:a6:2d:af:90:a3,-56,2437
+09:21:40,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:07,-77,2437
+09:21:40,Bragg237,govroam,5c:a6:2d:af:90:a0,-56,2437
+09:21:40,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:b5:ca:e7,-89,2437
+09:21:40,Bragg237,,5c:a6:2d:ce:bf:09,-74,5580
+09:21:40,Bragg237,UoL-Guest,5c:a6:2d:af:90:ab,-53,5540
+09:21:40,Bragg237,eduroam,5c:a6:2d:af:90:ac,-54,5540
+09:21:40,Bragg237,eduroam-setup,5c:a6:2d:af:90:aa,-53,5540
+09:21:40,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:0b,-74,5580
+09:21:40,Bragg237,eduroam-setup,5c:a6:2d:ce:bf:0a,-74,5580
+09:21:40,Bragg237,eduroam-setup,5c:a6:2d:45:db:8a,-83,5620
+09:21:40,Bragg237,eduroam-setup,5c:a6:2d:86:6c:ca,-91,5600
+09:21:40,Bragg237,UoL-Guest,5c:a6:2d:45:db:8b,-81,5620
+09:21:40,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:c7,-91,2412
+09:21:40,Bragg237,govroam,5c:a6:2d:86:6c:cf,-91,5600
+09:21:40,Bragg237,eduroam,5c:a6:2d:ce:bf:0c,-79,5580
+09:21:40,Bragg237,govroam,5c:a6:2d:ce:bf:0f,-78,5580
+09:21:40,Bragg237,UoL-Guest,5c:a6:2d:af:8f:c4,-91,2412
+09:21:40,Bragg237,,5c:a6:2d:ce:bf:0e,-82,5580
+09:21:40,Bragg237,,5c:a6:2d:af:91:ce,-90,5580
+09:21:40,Bragg237,eduroam,5c:a6:2d:86:6a:23,-89,2437
+09:21:40,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6a:27,-86,2437
+09:21:40,Bragg237,UoL-Guest,5c:a6:2d:86:6a:24,-87,2437
+09:21:42,Bragg237,,5c:a6:2d:af:8f:6e,-68,5260
+09:21:42,Bragg237,eduroam-setup,ac:3a:67:07:fb:0a,-89,5320
+09:21:42,Bragg237,govroam,5c:a6:2d:af:8f:6f,-69,5260
+09:21:42,Bragg237,UoL-Guest,ac:3a:67:07:fb:0b,-92,5320
+09:21:42,Bragg237,eduroam-setup,5c:a6:2d:af:8f:6a,-67,5260
+09:21:42,Bragg237,eduroam,5c:a6:2d:af:8f:6c,-65,5260
+09:21:42,Bragg237,UoL-Guest,5c:a6:2d:af:8f:6b,-68,5260
+09:21:42,Bragg237,govroam,ac:3a:67:07:fb:0f,-91,5320
+09:21:42,Bragg237,govroam,5c:a6:2d:86:6a:2f,-84,5540
+09:21:42,Bragg237,,5c:a6:2d:86:6a:2e,-85,5540
+09:21:42,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:07,-46,2462
+09:21:42,Bragg237,,5c:a6:2d:1e:09:09,-41,5680
+09:21:42,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:08,-41,5680
+09:21:42,Bragg237,govroam,5c:a6:2d:86:6e:00,-75,2462
+09:21:42,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6e:07,-75,2462
+09:21:42,Bragg237,,5c:a6:2d:86:6e:06,-75,2462
+09:21:42,Bragg237,UoL-Guest,5c:a6:2d:86:6a:44,-76,2437
+09:21:42,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:6b,-59,5320
+09:21:42,Bragg237,eduroam,5c:a6:2d:86:6a:43,-77,2437
+09:21:42,Bragg237,govroam,5c:a6:2d:1e:09:00,-46,2462
+09:21:42,Bragg237,eduroam-setup,5c:a6:2d:ce:ac:6a,-59,5320
+09:21:42,Bragg237,IoT,5c:a6:2d:86:6a:42,-76,2437
+09:21:42,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6e:08,-83,5620
+09:21:42,Bragg237,eduroam,5c:a6:2d:1e:09:03,-46,2462
+09:21:42,Bragg237,eduroam,5c:a6:2d:86:6e:03,-75,2462
+09:21:42,Bragg237,IoT,5c:a6:2d:1e:09:02,-46,2462
+09:21:42,Bragg237,eduroam,5c:a6:2d:ce:ac:6c,-58,5320
+09:21:42,Bragg237,IoT,5c:a6:2d:86:6e:02,-75,2462
+09:21:42,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6a:48,-82,5180
+09:21:42,Bragg237,govroam,5c:a6:2d:ce:ac:6f,-59,5320
+09:21:42,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6a:47,-77,2437
+09:21:42,Bragg237,UoL-Guest,5c:a6:2d:1e:09:04,-46,2462
+09:21:42,Bragg237,,5c:a6:2d:ce:ac:6e,-59,5320
+09:21:42,Bragg237,UoL-Guest,5c:a6:2d:86:6e:04,-75,2462
+09:21:42,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:88,-83,5260
+09:21:42,Bragg237,eduroam,5c:a6:2d:af:8f:83,-81,2437
+09:21:42,Bragg237,IoT,5c:a6:2d:af:8f:82,-82,2437
+09:21:42,Bragg237,UoL-Guest,5c:a6:2d:af:8f:84,-81,2437
+09:21:42,Bragg237,govroam,ac:3a:67:08:28:2f,-81,5200
+09:21:42,Bragg237,,ac:3a:67:08:28:2e,-80,5200
+09:21:42,Bragg237,eduroam,ac:3a:67:08:28:2c,-81,5200
+09:21:42,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:68,-59,5320
+09:21:42,Bragg237,UoL-Guest,ac:3a:67:08:28:2b,-81,5200
+09:21:42,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:67,-61,2412
+09:21:42,Bragg237,eduroam-setup,ac:3a:67:08:28:2a,-81,5200
+09:21:42,Bragg237,eduroam-setup,5c:a6:2d:86:6e:0a,-83,5620
+09:21:42,Bragg237,,5c:a6:2d:ce:ac:69,-59,5320
+09:21:42,Bragg237,govroam,5c:a6:2d:45:db:80,-77,2412
+09:21:42,Bragg237,eduroam-setup,5c:a6:2d:86:6a:4a,-83,5180
+09:21:42,Bragg237,IoT,5c:a6:2d:45:db:82,-77,2412
+09:21:42,Bragg237,eduroam,5c:a6:2d:ce:b5:cc,-86,5540
+09:21:42,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:cb,-85,5540
+09:21:42,Bragg237,UoL-Guest,5c:a6:2d:45:db:84,-79,2412
+09:21:42,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:ca,-85,5540
+09:21:42,Bragg237,govroam,5c:a6:2d:af:90:af,-52,5540
+09:21:42,Bragg237,govroam,5c:a6:2d:ce:ac:60,-61,2412
+09:21:42,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:45:db:87,-77,2412
+09:21:42,Bragg237,govroam,5c:a6:2d:86:6e:0f,-83,5620
+09:21:42,Bragg237,IoT,5c:a6:2d:ce:ac:62,-61,2412
+09:21:42,Bragg237,,5c:a6:2d:45:db:89,-72,5620
+09:21:42,Bragg237,eduroam,5c:a6:2d:86:6a:4c,-83,5180
+09:21:42,Bragg237,,5c:a6:2d:af:90:ae,-57,5540
+09:21:42,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:45:db:88,-72,5620
+09:21:42,Bragg237,UoL-Guest,5c:a6:2d:86:6a:4b,-83,5180
+09:21:42,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:64,-60,2412
+09:21:42,Bragg237,eduroam,5c:a6:2d:86:6e:0c,-84,5620
+09:21:42,Bragg237,eduroam,5c:a6:2d:ce:ac:63,-60,2412
+09:21:42,Bragg237,UoL-Guest,5c:a6:2d:86:6e:0b,-83,5620
+09:21:42,Bragg237,govroam,5c:a6:2d:86:6a:4f,-83,5180
+09:21:42,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c8,-86,5540
+09:21:42,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c7,-87,2437
+09:21:42,Bragg237,eduroam,5c:a6:2d:ce:b5:0c,-73,5260
+09:21:42,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:0b,-73,5260
+09:21:42,Bragg237,,5c:a6:2d:ce:b5:c9,-85,5540
+09:21:42,Bragg237,govroam,5c:a6:2d:1e:09:0f,-42,5680
+09:21:42,Bragg237,,ac:3a:67:08:28:29,-83,5200
+09:21:42,Bragg237,eduroam-setup,5c:a6:2d:1e:09:0a,-41,5680
+09:21:42,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:28,-81,5200
+09:21:42,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:27,-76,2412
+09:21:42,Bragg237,eduroam,5c:a6:2d:1e:09:0c,-42,5680
+09:21:42,Bragg237,UoL-Guest,5c:a6:2d:1e:09:0b,-41,5680
+09:21:42,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:68,-67,5260
+09:21:42,Bragg237,,5c:a6:2d:1e:09:0e,-42,5680
+09:21:42,Bragg237,UoL-Guest,ac:3a:67:08:28:24,-76,2412
+09:21:42,Bragg237,eduroam,ac:3a:67:08:28:23,-76,2412
+09:21:42,Bragg237,IoT,ac:3a:67:08:28:22,-76,2412
+09:21:42,Bragg237,govroam,5c:a6:2d:ce:b5:c0,-86,2437
+09:21:42,Bragg237,UoL-Guest,5c:a6:2d:af:8f:64,-65,2412
+09:21:42,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:67,-64,2412
+09:21:42,Bragg237,govroam,ac:3a:67:08:28:20,-75,2412
+09:21:42,Bragg237,,5c:a6:2d:af:8f:66,-67,2412
+09:21:42,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:0a,-74,5260
+09:21:42,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:c4,-87,2437
+09:21:42,Bragg237,govroam,5c:a6:2d:af:8f:60,-64,2412
+09:21:42,Bragg237,eduroam,5c:a6:2d:af:8f:63,-65,2412
+09:21:42,Bragg237,IoT,5c:a6:2d:af:8f:62,-65,2412
+09:21:42,Bragg237,,5c:a6:2d:af:90:a6,-58,2437
+09:21:42,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a7,-57,2437
+09:21:42,Bragg237,govroam,5c:a6:2d:45:db:8f,-71,5620
+09:21:42,Bragg237,UoL-Guest,5c:a6:2d:af:90:a4,-57,2437
+09:21:42,Bragg237,govroam,5c:a6:2d:ce:bf:00,-74,2437
+09:21:42,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a8,-52,5540
+09:21:42,Bragg237,IoT,5c:a6:2d:ce:bf:02,-74,2437
+09:21:42,Bragg237,IoT,5c:a6:2d:86:6c:c2,-85,2462
+09:21:42,Bragg237,UoL-Guest,08:ec:f5:ed:22:45,-90,2437
+09:21:42,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c7,-85,2462
+09:21:42,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:04,-79,2462
+09:21:42,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c8,-87,5600
+09:21:42,Bragg237,eduroam,5c:a6:2d:ce:b5:03,-79,2462
+09:21:42,Bragg237,,5c:a6:2d:86:6c:c9,-87,5600
+09:21:42,Bragg237,IoT,5c:a6:2d:ce:b5:02,-79,2462
+09:21:42,Bragg237,eduroam,5c:a6:2d:86:6c:c3,-85,2462
+09:21:42,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:08,-74,5260
+09:21:42,Bragg237,UoL-Guest,5c:a6:2d:86:6c:c4,-84,2462
+09:21:42,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:07,-79,2462
+09:21:42,Bragg237,,5c:a6:2d:ce:b5:06,-81,2462
+09:21:42,Bragg237,,5c:a6:2d:86:6c:c6,-86,2462
+09:21:42,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:04,-74,2437
+09:21:42,Bragg237,eduroam,5c:a6:2d:ce:bf:03,-74,2437
+09:21:42,Bragg237,,5c:a6:2d:ce:bf:06,-76,2437
+09:21:42,Bragg237,IoT,5c:a6:2d:af:90:a2,-57,2437
+09:21:42,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:08,-71,5580
+09:21:42,Bragg237,eduroam,5c:a6:2d:af:90:a3,-57,2437
+09:21:42,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:07,-74,2437
+09:21:42,Bragg237,,5c:a6:2d:b5:ca:e6,-89,2437
+09:21:42,Bragg237,govroam,5c:a6:2d:af:90:a0,-57,2437
+09:21:42,Bragg237,,5c:a6:2d:ce:bf:09,-77,5580
+09:21:42,Bragg237,UoL-Guest,5c:a6:2d:af:90:ab,-52,5540
+09:21:42,Bragg237,eduroam,5c:a6:2d:af:90:ac,-52,5540
+09:21:42,Bragg237,govroam,5c:a6:2d:ce:b5:00,-79,2462
+09:21:42,Bragg237,eduroam-setup,5c:a6:2d:af:90:aa,-52,5540
+09:21:42,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:0b,-71,5580
+09:21:42,Bragg237,eduroam-setup,5c:a6:2d:ce:bf:0a,-71,5580
+09:21:42,Bragg237,eduroam-setup,5c:a6:2d:45:db:8a,-72,5620
+09:21:42,Bragg237,eduroam-setup,5c:a6:2d:86:6c:ca,-87,5600
+09:21:42,Bragg237,UoL-Guest,5c:a6:2d:86:6c:cb,-87,5600
+09:21:42,Bragg237,eduroam,5c:a6:2d:45:db:8c,-72,5620
+09:21:42,Bragg237,UoL-Guest,5c:a6:2d:45:db:8b,-72,5620
+09:21:42,Bragg237,,5c:a6:2d:af:8f:c6,-88,2412
+09:21:42,Bragg237,eduroam,5c:a6:2d:86:6c:cc,-90,5600
+09:21:42,Bragg237,govroam,5c:a6:2d:86:69:e0,-92,2412
+09:21:42,Bragg237,,5c:a6:2d:86:6c:ce,-91,5600
+09:21:42,Bragg237,IoT,5c:a6:2d:86:69:e2,-91,2412
+09:21:42,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:c7,-87,2412
+09:21:42,Bragg237,govroam,5c:a6:2d:86:6c:cf,-91,5600
+09:21:42,Bragg237,UoL-Guest,5c:a6:2d:86:69:e4,-90,2412
+09:21:42,Bragg237,UoL-Guest,5c:a6:2d:af:91:cb,-92,5580
+09:21:42,Bragg237,eduroam,5c:a6:2d:ce:bf:0c,-71,5580
+09:21:42,Bragg237,eduroam-setup,5c:a6:2d:af:91:ca,-92,5580
+09:21:42,Bragg237,govroam,5c:a6:2d:ce:bf:0f,-71,5580
+09:21:42,Bragg237,,5c:a6:2d:86:69:e6,-89,2412
+09:21:42,Bragg237,,5c:a6:2d:ce:bf:0e,-75,5580
+09:21:42,Bragg237,eduroam,5c:a6:2d:af:8f:8c,-84,5260
+09:21:42,Bragg237,,ac:3a:67:07:fb:09,-90,5320
+09:21:42,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:07:fb:08,-90,5320
+09:21:42,Bragg237,eduroam-setup,5c:a6:2d:af:8f:8a,-84,5260
+09:21:42,Bragg237,IoT,ac:3a:67:07:fb:02,-89,2462
+09:21:42,Bragg237,,ac:3a:67:07:fb:06,-90,2462
+09:21:42,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6a:27,-79,2437
+09:21:44,Bragg237,,5c:a6:2d:af:8f:6e,-73,5260
+09:21:44,Bragg237,eduroam-setup,ac:3a:67:07:fb:0a,-86,5320
+09:21:44,Bragg237,eduroam,ac:3a:67:07:fb:0c,-86,5320
+09:21:44,Bragg237,govroam,5c:a6:2d:af:8f:6f,-71,5260
+09:21:44,Bragg237,UoL-Guest,ac:3a:67:07:fb:0b,-87,5320
+09:21:44,Bragg237,eduroam-setup,5c:a6:2d:af:8f:6a,-71,5260
+09:21:44,Bragg237,,ac:3a:67:07:fb:0e,-86,5320
+09:21:44,Bragg237,eduroam,5c:a6:2d:af:8f:6c,-70,5260
+09:21:44,Bragg237,UoL-Guest,5c:a6:2d:af:8f:6b,-70,5260
+09:21:44,Bragg237,govroam,ac:3a:67:07:fb:0f,-91,5320
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:87,-88,2462
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:07,-46,2462
+09:21:44,Bragg237,,5c:a6:2d:1e:09:09,-43,5680
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:08,-42,5680
+09:21:44,Bragg237,govroam,5c:a6:2d:86:6e:00,-74,2462
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6e:07,-76,2462
+09:21:44,Bragg237,UoL-Guest,5c:a6:2d:86:6a:44,-74,2437
+09:21:44,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:6b,-50,5320
+09:21:44,Bragg237,eduroam,5c:a6:2d:86:6a:43,-75,2437
+09:21:44,Bragg237,,5c:a6:2d:86:6e:09,-83,5620
+09:21:44,Bragg237,govroam,5c:a6:2d:1e:09:00,-44,2462
+09:21:44,Bragg237,eduroam-setup,5c:a6:2d:ce:ac:6a,-50,5320
+09:21:44,Bragg237,IoT,5c:a6:2d:86:6a:42,-76,2437
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6e:08,-83,5620
+09:21:44,Bragg237,eduroam,5c:a6:2d:1e:09:03,-45,2462
+09:21:44,Bragg237,eduroam,5c:a6:2d:86:6e:03,-76,2462
+09:21:44,Bragg237,IoT,5c:a6:2d:1e:09:02,-46,2462
+09:21:44,Bragg237,eduroam,5c:a6:2d:ce:ac:6c,-50,5320
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6a:48,-79,5180
+09:21:44,Bragg237,govroam,5c:a6:2d:ce:ac:6f,-50,5320
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6a:47,-75,2437
+09:21:44,Bragg237,UoL-Guest,5c:a6:2d:1e:09:04,-46,2462
+09:21:44,Bragg237,,5c:a6:2d:ce:ac:6e,-50,5320
+09:21:44,Bragg237,UoL-Guest,5c:a6:2d:86:6e:04,-76,2462
+09:21:44,Bragg237,govroam,5c:a6:2d:ce:b5:cf,-85,5540
+09:21:44,Bragg237,,5c:a6:2d:ce:b5:ce,-85,5540
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:87,-80,2437
+09:21:44,Bragg237,,5c:a6:2d:af:8f:89,-91,5260
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:88,-75,5260
+09:21:44,Bragg237,UoL-Guest,5c:a6:2d:af:8f:84,-80,2437
+09:21:44,Bragg237,govroam,ac:3a:67:08:28:2f,-84,5200
+09:21:44,Bragg237,eduroam,ac:3a:67:08:28:2c,-84,5200
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:68,-50,5320
+09:21:44,Bragg237,UoL-Guest,ac:3a:67:08:28:2b,-83,5200
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:67,-60,2412
+09:21:44,Bragg237,eduroam-setup,ac:3a:67:08:28:2a,-83,5200
+09:21:44,Bragg237,eduroam-setup,5c:a6:2d:86:6e:0a,-83,5620
+09:21:44,Bragg237,,5c:a6:2d:ce:ac:69,-52,5320
+09:21:44,Bragg237,govroam,5c:a6:2d:45:db:80,-80,2412
+09:21:44,Bragg237,eduroam,5c:a6:2d:45:db:83,-79,2412
+09:21:44,Bragg237,eduroam-setup,5c:a6:2d:86:6a:4a,-79,5180
+09:21:44,Bragg237,IoT,5c:a6:2d:45:db:82,-81,2412
+09:21:44,Bragg237,eduroam,5c:a6:2d:ce:b5:cc,-85,5540
+09:21:44,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:cb,-84,5540
+09:21:44,Bragg237,UoL-Guest,5c:a6:2d:45:db:84,-79,2412
+09:21:44,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:ca,-85,5540
+09:21:44,Bragg237,govroam,5c:a6:2d:af:90:af,-51,5540
+09:21:44,Bragg237,govroam,5c:a6:2d:ce:ac:60,-60,2412
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:45:db:87,-79,2412
+09:21:44,Bragg237,IoT,5c:a6:2d:ce:ac:62,-60,2412
+09:21:44,Bragg237,eduroam,5c:a6:2d:86:6a:4c,-79,5180
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:45:db:88,-76,5620
+09:21:44,Bragg237,UoL-Guest,5c:a6:2d:86:6a:4b,-79,5180
+09:21:44,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:64,-60,2412
+09:21:44,Bragg237,eduroam,5c:a6:2d:ce:ac:63,-60,2412
+09:21:44,Bragg237,UoL-Guest,5c:a6:2d:86:6e:0b,-83,5620
+09:21:44,Bragg237,govroam,5c:a6:2d:86:6a:4f,-79,5180
+09:21:44,Bragg237,,5c:a6:2d:ce:b5:0e,-81,5260
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c8,-84,5540
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c7,-84,2437
+09:21:44,Bragg237,eduroam,5c:a6:2d:ce:b5:0c,-81,5260
+09:21:44,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:0b,-80,5260
+09:21:44,Bragg237,govroam,5c:a6:2d:ce:b5:0f,-82,5260
+09:21:44,Bragg237,govroam,5c:a6:2d:1e:09:0f,-42,5680
+09:21:44,Bragg237,eduroam-setup,5c:a6:2d:1e:09:0a,-43,5680
+09:21:44,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:28,-83,5200
+09:21:44,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:27,-75,2412
+09:21:44,Bragg237,eduroam,5c:a6:2d:1e:09:0c,-43,5680
+09:21:44,Bragg237,,5c:a6:2d:af:8f:69,-73,5260
+09:21:44,Bragg237,UoL-Guest,5c:a6:2d:1e:09:0b,-43,5680
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:68,-71,5260
+09:21:44,Bragg237,,5c:a6:2d:1e:09:0e,-42,5680
+09:21:44,Bragg237,UoL-Guest,ac:3a:67:08:28:24,-75,2412
+09:21:44,Bragg237,eduroam,ac:3a:67:08:28:23,-76,2412
+09:21:44,Bragg237,IoT,ac:3a:67:08:28:22,-75,2412
+09:21:44,Bragg237,UoL-Guest,5c:a6:2d:af:8f:64,-61,2412
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:67,-61,2412
+09:21:44,Bragg237,govroam,ac:3a:67:08:28:20,-76,2412
+09:21:44,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:0a,-78,5260
+09:21:44,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:c4,-85,2437
+09:21:44,Bragg237,govroam,5c:a6:2d:af:8f:60,-61,2412
+09:21:44,Bragg237,eduroam,5c:a6:2d:ce:b5:c3,-85,2437
+09:21:44,Bragg237,eduroam,5c:a6:2d:af:8f:63,-59,2412
+09:21:44,Bragg237,IoT,5c:a6:2d:af:8f:62,-61,2412
+09:21:44,Bragg237,,5c:a6:2d:af:90:a6,-54,2437
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a7,-58,2437
+09:21:44,Bragg237,govroam,5c:a6:2d:45:db:8f,-76,5620
+09:21:44,Bragg237,UoL-Guest,5c:a6:2d:af:90:a4,-58,2437
+09:21:44,Bragg237,govroam,5c:a6:2d:ce:bf:00,-72,2437
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a8,-51,5540
+09:21:44,Bragg237,IoT,5c:a6:2d:ce:bf:02,-72,2437
+09:21:44,Bragg237,,5c:a6:2d:af:90:a9,-51,5540
+09:21:44,Bragg237,govroam,5c:a6:2d:b5:ca:e0,-90,2437
+09:21:44,Bragg237,IoT,5c:a6:2d:86:6c:c2,-81,2462
+09:21:44,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:04,-76,2462
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c8,-84,5600
+09:21:44,Bragg237,eduroam,5c:a6:2d:ce:b5:03,-77,2462
+09:21:44,Bragg237,,5c:a6:2d:86:6c:c9,-86,5600
+09:21:44,Bragg237,IoT,5c:a6:2d:ce:b5:02,-76,2462
+09:21:44,Bragg237,,5c:a6:2d:ce:b5:09,-79,5260
+09:21:44,Bragg237,eduroam,5c:a6:2d:86:6c:c3,-82,2462
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:08,-78,5260
+09:21:44,Bragg237,,5c:a6:2d:af:8f:ce,-91,5260
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:07,-75,2462
+09:21:44,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:04,-72,2437
+09:21:44,Bragg237,UoL-Guest,5c:a6:2d:af:8f:cb,-91,5260
+09:21:44,Bragg237,eduroam,5c:a6:2d:ce:bf:03,-72,2437
+09:21:44,Bragg237,eduroam-setup,5c:a6:2d:af:8f:ca,-93,5260
+09:21:44,Bragg237,IoT,5c:a6:2d:af:90:a2,-58,2437
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:08,-70,5580
+09:21:44,Bragg237,eduroam,5c:a6:2d:af:90:a3,-58,2437
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:07,-71,2437
+09:21:44,Bragg237,govroam,5c:a6:2d:af:90:a0,-58,2437
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:b5:ca:e7,-91,2437
+09:21:44,Bragg237,,5c:a6:2d:ce:bf:09,-72,5580
+09:21:44,Bragg237,govroam,5c:a6:2d:ce:a3:c0,-91,2462
+09:21:44,Bragg237,UoL-Guest,5c:a6:2d:af:90:ab,-51,5540
+09:21:44,Bragg237,eduroam,5c:a6:2d:af:90:ac,-51,5540
+09:21:44,Bragg237,eduroam-setup,5c:a6:2d:af:90:aa,-51,5540
+09:21:44,Bragg237,UoL-Guest,5c:a6:2d:ce:a3:c4,-91,2462
+09:21:44,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:0b,-70,5580
+09:21:44,Bragg237,eduroam-setup,5c:a6:2d:ce:bf:0a,-70,5580
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:a3:c7,-92,2462
+09:21:44,Bragg237,eduroam-setup,5c:a6:2d:45:db:8a,-76,5620
+09:21:44,Bragg237,eduroam-setup,5c:a6:2d:86:6c:ca,-84,5600
+09:21:44,Bragg237,UoL-Guest,5c:a6:2d:86:6c:cb,-84,5600
+09:21:44,Bragg237,eduroam,5c:a6:2d:45:db:8c,-76,5620
+09:21:44,Bragg237,UoL-Guest,5c:a6:2d:45:db:8b,-76,5620
+09:21:44,Bragg237,,5c:a6:2d:45:db:8e,-76,5620
+09:21:44,Bragg237,,5c:a6:2d:af:8f:c9,-93,5260
+09:21:44,Bragg237,eduroam,5c:a6:2d:86:6c:cc,-84,5600
+09:21:44,Bragg237,,5c:a6:2d:af:8f:c6,-89,2412
+09:21:44,Bragg237,,5c:a6:2d:86:6c:ce,-83,5600
+09:21:44,Bragg237,govroam,5c:a6:2d:86:6c:cf,-85,5600
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:c7,-90,2412
+09:21:44,Bragg237,eduroam,5c:a6:2d:ce:bf:0c,-70,5580
+09:21:44,Bragg237,govroam,5c:a6:2d:ce:bf:0f,-70,5580
+09:21:44,Bragg237,,5c:a6:2d:86:69:e6,-91,2412
+09:21:44,Bragg237,,5c:a6:2d:ce:bf:0e,-71,5580
+09:21:44,Bragg237,eduroam,5c:a6:2d:af:8f:8c,-75,5260
+09:21:44,Bragg237,UoL-Guest,5c:a6:2d:af:8f:8b,-73,5260
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:69:e7,-91,2412
+09:21:44,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:07:fb:08,-86,5320
+09:21:44,Bragg237,eduroam-setup,5c:a6:2d:af:8f:8a,-73,5260
+09:21:44,Bragg237,eduroam,ac:3a:67:07:fb:03,-80,2462
+09:21:44,Bragg237,eduroam,5c:a6:2d:86:6a:23,-84,2437
+09:21:44,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6a:27,-84,2437
+09:21:44,Bragg237,UoL-Guest,5c:a6:2d:86:6a:24,-82,2437
+09:21:46,Bragg237,,5c:a6:2d:af:8f:6e,-84,5260
+09:21:46,Bragg237,eduroam-setup,ac:3a:67:07:fb:0a,-87,5320
+09:21:46,Bragg237,eduroam,ac:3a:67:07:fb:0c,-91,5320
+09:21:46,Bragg237,govroam,5c:a6:2d:af:8f:6f,-83,5260
+09:21:46,Bragg237,UoL-Guest,ac:3a:67:07:fb:0b,-86,5320
+09:21:46,Bragg237,eduroam-setup,5c:a6:2d:af:8f:6a,-80,5260
+09:21:46,Bragg237,,ac:3a:67:07:fb:0e,-87,5320
+09:21:46,Bragg237,eduroam,5c:a6:2d:af:8f:6c,-80,5260
+09:21:46,Bragg237,govroam,ac:3a:67:07:fb:0f,-88,5320
+09:21:46,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:07,-56,2462
+09:21:46,Bragg237,,5c:a6:2d:1e:09:06,-56,2462
+09:21:46,Bragg237,,5c:a6:2d:1e:09:09,-56,5680
+09:21:46,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:08,-56,5680
+09:21:46,Bragg237,govroam,5c:a6:2d:86:6a:40,-71,2437
+09:21:46,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6e:07,-78,2462
+09:21:46,Bragg237,UoL-Guest,5c:a6:2d:86:6a:44,-71,2437
+09:21:46,Bragg237,,5c:a6:2d:af:91:c9,-91,5580
+09:21:46,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:6b,-43,5320
+09:21:46,Bragg237,eduroam,5c:a6:2d:86:6a:43,-70,2437
+09:21:46,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:91:c8,-92,5580
+09:21:46,Bragg237,eduroam-setup,5c:a6:2d:ce:ac:6a,-43,5320
+09:21:46,Bragg237,govroam,5c:a6:2d:1e:09:00,-56,2462
+09:21:46,Bragg237,IoT,5c:a6:2d:86:6a:42,-71,2437
+09:21:46,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6e:08,-85,5620
+09:21:46,Bragg237,eduroam,5c:a6:2d:1e:09:03,-56,2462
+09:21:46,Bragg237,eduroam,5c:a6:2d:86:6e:03,-78,2462
+09:21:46,Bragg237,,5c:a6:2d:86:6a:49,-80,5180
+09:21:46,Bragg237,eduroam,5c:a6:2d:ce:ac:6c,-43,5320
+09:21:46,Bragg237,IoT,5c:a6:2d:1e:09:02,-56,2462
+09:21:46,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6a:48,-79,5180
+09:21:46,Bragg237,IoT,5c:a6:2d:86:6e:02,-79,2462
+09:21:46,Bragg237,govroam,5c:a6:2d:ce:ac:6f,-43,5320
+09:21:46,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6a:47,-71,2437
+09:21:46,Bragg237,,5c:a6:2d:ce:ac:6e,-43,5320
+09:21:46,Bragg237,UoL-Guest,5c:a6:2d:1e:09:04,-56,2462
+09:21:46,Bragg237,UoL-Guest,5c:a6:2d:86:6e:04,-78,2462
+09:21:46,Bragg237,govroam,5c:a6:2d:ce:b5:cf,-80,5540
+09:21:46,Bragg237,,5c:a6:2d:af:8f:86,-74,2437
+09:21:46,Bragg237,,5c:a6:2d:af:8f:89,-72,5260
+09:21:46,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:88,-71,5260
+09:21:46,Bragg237,eduroam,5c:a6:2d:af:8f:83,-75,2437
+09:21:46,Bragg237,IoT,5c:a6:2d:af:8f:82,-74,2437
+09:21:46,Bragg237,UoL-Guest,5c:a6:2d:af:8f:84,-74,2437
+09:21:46,Bragg237,govroam,ac:3a:67:08:28:2f,-87,5200
+09:21:46,Bragg237,eduroam,ac:3a:67:08:28:2c,-87,5200
+09:21:46,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:68,-43,5320
+09:21:46,Bragg237,UoL-Guest,ac:3a:67:08:28:2b,-86,5200
+09:21:46,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:67,-57,2412
+09:21:46,Bragg237,eduroam-setup,ac:3a:67:08:28:2a,-87,5200
+09:21:46,Bragg237,eduroam-setup,5c:a6:2d:86:6e:0a,-85,5620
+09:21:46,Bragg237,,5c:a6:2d:ce:ac:69,-45,5320
+09:21:46,Bragg237,govroam,5c:a6:2d:45:db:80,-80,2412
+09:21:46,Bragg237,eduroam,5c:a6:2d:45:db:83,-80,2412
+09:21:46,Bragg237,IoT,5c:a6:2d:45:db:82,-80,2412
+09:21:46,Bragg237,eduroam,5c:a6:2d:ce:b5:cc,-80,5540
+09:21:46,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:cb,-80,5540
+09:21:46,Bragg237,UoL-Guest,5c:a6:2d:45:db:84,-80,2412
+09:21:46,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:ca,-80,5540
+09:21:46,Bragg237,govroam,5c:a6:2d:af:90:af,-54,5540
+09:21:46,Bragg237,govroam,5c:a6:2d:ce:ac:60,-57,2412
+09:21:46,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:45:db:87,-80,2412
+09:21:46,Bragg237,IoT,5c:a6:2d:ce:ac:62,-57,2412
+09:21:46,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:45:db:88,-77,5620
+09:21:46,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:64,-57,2412
+09:21:46,Bragg237,eduroam,5c:a6:2d:86:6e:0c,-87,5620
+09:21:46,Bragg237,eduroam,5c:a6:2d:ce:ac:63,-57,2412
+09:21:46,Bragg237,UoL-Guest,5c:a6:2d:86:6e:0b,-85,5620
+09:21:46,Bragg237,,5c:a6:2d:ce:ac:66,-58,2412
+09:21:46,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c8,-80,5540
+09:21:46,Bragg237,,5c:a6:2d:ce:b5:0e,-82,5260
+09:21:46,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c7,-81,2437
+09:21:46,Bragg237,eduroam,5c:a6:2d:ce:b5:0c,-81,5260
+09:21:46,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:0b,-82,5260
+09:21:46,Bragg237,govroam,5c:a6:2d:ce:b5:0f,-76,5260
+09:21:46,Bragg237,govroam,5c:a6:2d:1e:09:0f,-55,5680
+09:21:46,Bragg237,eduroam-setup,5c:a6:2d:1e:09:0a,-55,5680
+09:21:46,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:28,-86,5200
+09:21:46,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:27,-75,2412
+09:21:46,Bragg237,eduroam,5c:a6:2d:1e:09:0c,-55,5680
+09:21:46,Bragg237,,ac:3a:67:08:28:26,-76,2412
+09:21:46,Bragg237,,5c:a6:2d:af:8f:69,-80,5260
+09:21:46,Bragg237,UoL-Guest,5c:a6:2d:1e:09:0b,-55,5680
+09:21:46,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:68,-80,5260
+09:21:46,Bragg237,,5c:a6:2d:1e:09:0e,-53,5680
+09:21:46,Bragg237,UoL-Guest,ac:3a:67:08:28:24,-75,2412
+09:21:46,Bragg237,eduroam,ac:3a:67:08:28:23,-75,2412
+09:21:46,Bragg237,IoT,ac:3a:67:08:28:22,-74,2412
+09:21:46,Bragg237,UoL-Guest,5c:a6:2d:af:8f:64,-72,2412
+09:21:46,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:67,-73,2412
+09:21:46,Bragg237,govroam,ac:3a:67:08:28:20,-75,2412
+09:21:46,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:0a,-77,5260
+09:21:46,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:c4,-81,2437
+09:21:46,Bragg237,govroam,5c:a6:2d:af:8f:60,-72,2412
+09:21:46,Bragg237,eduroam,5c:a6:2d:ce:b5:c3,-81,2437
+09:21:46,Bragg237,eduroam,5c:a6:2d:af:8f:63,-72,2412
+09:21:46,Bragg237,IoT,5c:a6:2d:ce:b5:c2,-81,2437
+09:21:46,Bragg237,IoT,5c:a6:2d:af:8f:62,-72,2412
+09:21:46,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a7,-59,2437
+09:21:46,Bragg237,govroam,5c:a6:2d:45:db:8f,-77,5620
+09:21:46,Bragg237,UoL-Guest,5c:a6:2d:af:90:a4,-59,2437
+09:21:46,Bragg237,govroam,5c:a6:2d:ce:bf:00,-72,2437
+09:21:46,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a8,-53,5540
+09:21:46,Bragg237,IoT,5c:a6:2d:ce:bf:02,-73,2437
+09:21:46,Bragg237,,5c:a6:2d:af:90:a9,-55,5540
+09:21:46,Bragg237,IoT,5c:a6:2d:86:6c:c2,-75,2462
+09:21:46,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c7,-75,2462
+09:21:46,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:04,-76,2462
+09:21:46,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c8,-82,5600
+09:21:46,Bragg237,eduroam,5c:a6:2d:ce:b5:03,-75,2462
+09:21:46,Bragg237,,5c:a6:2d:86:6c:c9,-79,5600
+09:21:46,Bragg237,IoT,5c:a6:2d:ce:b5:02,-76,2462
+09:21:46,Bragg237,eduroam,5c:a6:2d:86:6c:c3,-72,2462
+09:21:46,Bragg237,,5c:a6:2d:ce:b5:09,-81,5260
+09:21:46,Bragg237,UoL-Guest,5c:a6:2d:86:6c:c4,-75,2462
+09:21:46,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:08,-77,5260
+09:21:46,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:07,-76,2462
+09:21:46,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:04,-71,2437
+09:21:46,Bragg237,eduroam,5c:a6:2d:ce:bf:03,-73,2437
+09:21:46,Bragg237,IoT,5c:a6:2d:af:90:a2,-59,2437
+09:21:46,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:08,-74,5580
+09:21:46,Bragg237,eduroam,5c:a6:2d:af:90:a3,-59,2437
+09:21:46,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:07,-72,2437
+09:21:46,Bragg237,,5c:a6:2d:b5:ca:e6,-90,2437
+09:21:46,Bragg237,govroam,5c:a6:2d:af:90:a0,-59,2437
+09:21:46,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:b5:ca:e7,-90,2437
+09:21:46,Bragg237,,5c:a6:2d:ce:bf:09,-74,5580
+09:21:46,Bragg237,UoL-Guest,5c:a6:2d:af:90:ab,-54,5540
+09:21:46,Bragg237,eduroam,5c:a6:2d:af:90:ac,-54,5540
+09:21:46,Bragg237,govroam,5c:a6:2d:ce:b5:00,-76,2462
+09:21:46,Bragg237,eduroam-setup,5c:a6:2d:af:90:aa,-53,5540
+09:21:46,Bragg237,UoL-Guest,5c:a6:2d:ce:a3:c4,-91,2462
+09:21:46,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:0b,-75,5580
+09:21:46,Bragg237,eduroam-setup,5c:a6:2d:ce:bf:0a,-75,5580
+09:21:46,Bragg237,eduroam-setup,5c:a6:2d:45:db:8a,-77,5620
+09:21:46,Bragg237,eduroam-setup,5c:a6:2d:86:6c:ca,-79,5600
+09:21:46,Bragg237,UoL-Guest,5c:a6:2d:86:6c:cb,-79,5600
+09:21:46,Bragg237,eduroam,5c:a6:2d:45:db:8c,-77,5620
+09:21:46,Bragg237,UoL-Guest,5c:a6:2d:45:db:8b,-77,5620
+09:21:46,Bragg237,,5c:a6:2d:45:db:8e,-78,5620
+09:21:46,Bragg237,eduroam,5c:a6:2d:86:6c:cc,-78,5600
+09:21:46,Bragg237,,5c:a6:2d:86:6c:ce,-80,5600
+09:21:46,Bragg237,IoT,5c:a6:2d:86:69:e2,-90,2412
+09:21:46,Bragg237,govroam,5c:a6:2d:86:6c:cf,-82,5600
+09:21:46,Bragg237,UoL-Guest,5c:a6:2d:86:69:e4,-91,2412
+09:21:46,Bragg237,govroam,5c:a6:2d:af:8f:8f,-71,5260
+09:21:46,Bragg237,eduroam,5c:a6:2d:ce:bf:0c,-76,5580
+09:21:46,Bragg237,eduroam,5c:a6:2d:86:69:e3,-91,2412
+09:21:46,Bragg237,govroam,5c:a6:2d:ce:bf:0f,-76,5580
+09:21:46,Bragg237,,5c:a6:2d:ce:bf:0e,-76,5580
+09:21:46,Bragg237,eduroam,5c:a6:2d:af:8f:8c,-73,5260
+09:21:46,Bragg237,UoL-Guest,5c:a6:2d:af:8f:8b,-73,5260
+09:21:46,Bragg237,,ac:3a:67:07:fb:09,-87,5320
+09:21:46,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:07:fb:08,-89,5320
+09:21:46,Bragg237,eduroam-setup,5c:a6:2d:af:8f:8a,-73,5260
+09:21:46,Bragg237,eduroam,5c:a6:2d:86:6a:23,-87,2437
+09:21:46,Bragg237,IoT,5c:a6:2d:86:6a:22,-89,2437
+09:21:46,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6a:27,-88,2437
+09:21:46,Bragg237,,5c:a6:2d:86:6a:26,-90,2437
+09:21:46,Bragg237,UoL-Guest,5c:a6:2d:86:6a:24,-88,2437
+09:21:48,Bragg237,,5c:a6:2d:af:8f:6e,-85,5260
+09:21:48,Bragg237,govroam,5c:a6:2d:af:8f:6f,-84,5260
+09:21:48,Bragg237,eduroam-setup,5c:a6:2d:af:8f:6a,-87,5260
+09:21:48,Bragg237,eduroam,5c:a6:2d:af:8f:6c,-91,5260
+09:21:48,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:07,-61,2462
+09:21:48,Bragg237,,5c:a6:2d:1e:09:09,-58,5680
+09:21:48,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:08,-57,5680
+09:21:48,Bragg237,govroam,5c:a6:2d:86:6e:00,-83,2462
+09:21:48,Bragg237,govroam,5c:a6:2d:86:6a:40,-77,2437
+09:21:48,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6e:07,-83,2462
+09:21:48,Bragg237,UoL-Guest,5c:a6:2d:86:6a:44,-77,2437
+09:21:48,Bragg237,,5c:a6:2d:86:6e:06,-84,2462
+09:21:48,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:6b,-41,5320
+09:21:48,Bragg237,eduroam-setup,5c:a6:2d:ce:ac:6a,-41,5320
+09:21:48,Bragg237,govroam,5c:a6:2d:1e:09:00,-61,2462
+09:21:48,Bragg237,IoT,5c:a6:2d:86:6a:42,-76,2437
+09:21:48,Bragg237,eduroam,5c:a6:2d:1e:09:03,-61,2462
+09:21:48,Bragg237,eduroam,5c:a6:2d:86:6e:03,-83,2462
+09:21:48,Bragg237,eduroam,5c:a6:2d:ce:ac:6c,-41,5320
+09:21:48,Bragg237,IoT,5c:a6:2d:1e:09:02,-61,2462
+09:21:48,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6a:48,-83,5180
+09:21:48,Bragg237,IoT,5c:a6:2d:86:6e:02,-83,2462
+09:21:48,Bragg237,govroam,5c:a6:2d:ce:ac:6f,-41,5320
+09:21:48,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6a:47,-76,2437
+09:21:48,Bragg237,,5c:a6:2d:ce:ac:6e,-47,5320
+09:21:48,Bragg237,UoL-Guest,5c:a6:2d:1e:09:04,-61,2462
+09:21:48,Bragg237,UoL-Guest,5c:a6:2d:86:6e:04,-83,2462
+09:21:48,Bragg237,govroam,5c:a6:2d:ce:b5:cf,-80,5540
+09:21:48,Bragg237,,5c:a6:2d:ce:b5:ce,-80,5540
+09:21:48,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:87,-74,2437
+09:21:48,Bragg237,,5c:a6:2d:af:8f:89,-84,5260
+09:21:48,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:88,-77,5260
+09:21:48,Bragg237,eduroam,5c:a6:2d:af:8f:83,-74,2437
+09:21:48,Bragg237,IoT,5c:a6:2d:af:8f:82,-74,2437
+09:21:48,Bragg237,UoL-Guest,5c:a6:2d:af:8f:84,-74,2437
+09:21:48,Bragg237,govroam,ac:3a:67:08:28:2f,-86,5200
+09:21:48,Bragg237,,ac:3a:67:08:28:2e,-87,5200
+09:21:48,Bragg237,eduroam,ac:3a:67:08:28:2c,-86,5200
+09:21:48,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:68,-41,5320
+09:21:48,Bragg237,UoL-Guest,ac:3a:67:08:28:2b,-86,5200
+09:21:48,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:67,-45,2412
+09:21:48,Bragg237,eduroam-setup,ac:3a:67:08:28:2a,-88,5200
+09:21:48,Bragg237,,5c:a6:2d:ce:ac:69,-45,5320
+09:21:48,Bragg237,govroam,5c:a6:2d:45:db:80,-82,2412
+09:21:48,Bragg237,eduroam,5c:a6:2d:45:db:83,-82,2412
+09:21:48,Bragg237,eduroam-setup,5c:a6:2d:86:6a:4a,-83,5180
+09:21:48,Bragg237,eduroam,5c:a6:2d:ce:b5:cc,-80,5540
+09:21:48,Bragg237,IoT,5c:a6:2d:45:db:82,-82,2412
+09:21:48,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:cb,-80,5540
+09:21:48,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:ca,-80,5540
+09:21:48,Bragg237,govroam,5c:a6:2d:ce:ac:60,-46,2412
+09:21:48,Bragg237,govroam,5c:a6:2d:af:90:af,-54,5540
+09:21:48,Bragg237,IoT,5c:a6:2d:ce:ac:62,-46,2412
+09:21:48,Bragg237,,5c:a6:2d:45:db:89,-80,5620
+09:21:48,Bragg237,eduroam,5c:a6:2d:86:6a:4c,-83,5180
+09:21:48,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:45:db:88,-80,5620
+09:21:48,Bragg237,UoL-Guest,5c:a6:2d:86:6a:4b,-83,5180
+09:21:48,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:64,-45,2412
+09:21:48,Bragg237,eduroam,5c:a6:2d:ce:ac:63,-45,2412
+09:21:48,Bragg237,govroam,5c:a6:2d:86:6a:4f,-83,5180
+09:21:48,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c8,-80,5540
+09:21:48,Bragg237,,5c:a6:2d:ce:b5:0e,-85,5260
+09:21:48,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c7,-86,2437
+09:21:48,Bragg237,eduroam,5c:a6:2d:ce:b5:0c,-83,5260
+09:21:48,Bragg237,,5c:a6:2d:ce:b5:c6,-88,2437
+09:21:48,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:0b,-80,5260
+09:21:48,Bragg237,,5c:a6:2d:ce:b5:c9,-83,5540
+09:21:48,Bragg237,govroam,5c:a6:2d:ce:b5:0f,-84,5260
+09:21:48,Bragg237,govroam,5c:a6:2d:1e:09:0f,-60,5680
+09:21:48,Bragg237,eduroam-setup,5c:a6:2d:1e:09:0a,-61,5680
+09:21:48,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:28,-88,5200
+09:21:48,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:27,-80,2412
+09:21:48,Bragg237,eduroam,5c:a6:2d:1e:09:0c,-58,5680
+09:21:48,Bragg237,,5c:a6:2d:af:8f:69,-85,5260
+09:21:48,Bragg237,UoL-Guest,5c:a6:2d:1e:09:0b,-60,5680
+09:21:48,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:68,-87,5260
+09:21:48,Bragg237,,5c:a6:2d:1e:09:0e,-60,5680
+09:21:48,Bragg237,UoL-Guest,ac:3a:67:08:28:24,-81,2412
+09:21:48,Bragg237,eduroam,ac:3a:67:08:28:23,-81,2412
+09:21:48,Bragg237,IoT,ac:3a:67:08:28:22,-81,2412
+09:21:48,Bragg237,UoL-Guest,5c:a6:2d:af:8f:64,-75,2412
+09:21:48,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:67,-78,2412
+09:21:48,Bragg237,govroam,ac:3a:67:08:28:20,-80,2412
+09:21:48,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:0a,-81,5260
+09:21:48,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:c4,-86,2437
+09:21:48,Bragg237,govroam,5c:a6:2d:af:8f:60,-74,2412
+09:21:48,Bragg237,eduroam,5c:a6:2d:ce:b5:c3,-87,2437
+09:21:48,Bragg237,eduroam,5c:a6:2d:af:8f:63,-75,2412
+09:21:48,Bragg237,IoT,5c:a6:2d:ce:b5:c2,-86,2437
+09:21:48,Bragg237,IoT,5c:a6:2d:af:8f:62,-73,2412
+09:21:48,Bragg237,,5c:a6:2d:af:90:a6,-63,2437
+09:21:48,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a7,-62,2437
+09:21:48,Bragg237,govroam,5c:a6:2d:45:db:8f,-81,5620
+09:21:48,Bragg237,UoL-Guest,5c:a6:2d:af:90:a4,-62,2437
+09:21:48,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a8,-54,5540
+09:21:48,Bragg237,govroam,5c:a6:2d:86:6c:c0,-80,2462
+09:21:48,Bragg237,IoT,5c:a6:2d:86:6c:c2,-80,2462
+09:21:48,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c7,-79,2462
+09:21:48,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:04,-80,2462
+09:21:48,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c8,-81,5600
+09:21:48,Bragg237,eduroam,5c:a6:2d:ce:b5:03,-80,2462
+09:21:48,Bragg237,,5c:a6:2d:86:6c:c9,-85,5600
+09:21:48,Bragg237,IoT,5c:a6:2d:ce:b5:02,-81,2462
+09:21:48,Bragg237,,5c:a6:2d:ce:b5:09,-81,5260
+09:21:48,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:08,-81,5260
+09:21:48,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:07,-80,2462
+09:21:48,Bragg237,,5c:a6:2d:86:6c:c6,-80,2462
+09:21:48,Bragg237,,5c:a6:2d:ce:b5:06,-81,2462
+09:21:48,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:04,-81,2437
+09:21:48,Bragg237,eduroam,5c:a6:2d:ce:bf:03,-81,2437
+09:21:48,Bragg237,,5c:a6:2d:ce:bf:06,-81,2437
+09:21:48,Bragg237,IoT,5c:a6:2d:af:90:a2,-62,2437
+09:21:48,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:08,-82,5580
+09:21:48,Bragg237,eduroam,5c:a6:2d:af:90:a3,-62,2437
+09:21:48,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:07,-81,2437
+09:21:48,Bragg237,,5c:a6:2d:b5:ca:e6,-91,2437
+09:21:48,Bragg237,govroam,5c:a6:2d:af:90:a0,-62,2437
+09:21:48,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:b5:ca:e7,-92,2437
+09:21:48,Bragg237,,5c:a6:2d:ce:bf:09,-81,5580
+09:21:48,Bragg237,UoL-Guest,5c:a6:2d:af:90:ab,-54,5540
+09:21:48,Bragg237,eduroam,5c:a6:2d:af:90:ac,-54,5540
+09:21:48,Bragg237,govroam,5c:a6:2d:ce:b5:00,-80,2462
+09:21:48,Bragg237,eduroam-setup,5c:a6:2d:af:90:aa,-54,5540
+09:21:48,Bragg237,UoL-Guest,5c:a6:2d:ce:a3:c4,-91,2462
+09:21:48,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:0b,-83,5580
+09:21:48,Bragg237,,5c:a6:2d:ce:a3:c6,-91,2462
+09:21:48,Bragg237,eduroam-setup,5c:a6:2d:ce:bf:0a,-80,5580
+09:21:48,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:a3:c7,-91,2462
+09:21:48,Bragg237,eduroam-setup,5c:a6:2d:45:db:8a,-80,5620
+09:21:48,Bragg237,eduroam-setup,5c:a6:2d:86:6c:ca,-81,5600
+09:21:48,Bragg237,UoL-Guest,5c:a6:2d:86:6c:cb,-81,5600
+09:21:48,Bragg237,eduroam,5c:a6:2d:45:db:8c,-81,5620
+09:21:48,Bragg237,UoL-Guest,5c:a6:2d:45:db:8b,-80,5620
+09:21:48,Bragg237,eduroam,5c:a6:2d:86:6c:cc,-82,5600
+09:21:48,Bragg237,,5c:a6:2d:86:6c:ce,-83,5600
+09:21:48,Bragg237,govroam,5c:a6:2d:86:6c:cf,-81,5600
+09:21:48,Bragg237,UoL-Guest,5c:a6:2d:86:69:e4,-90,2412
+09:21:48,Bragg237,govroam,5c:a6:2d:af:8f:8f,-76,5260
+09:21:48,Bragg237,eduroam,5c:a6:2d:ce:bf:0c,-82,5580
+09:21:48,Bragg237,govroam,5c:a6:2d:ce:bf:0f,-82,5580
+09:21:48,Bragg237,,5c:a6:2d:ce:bf:0e,-86,5580
+09:21:48,Bragg237,eduroam,5c:a6:2d:af:8f:8c,-76,5260
+09:21:48,Bragg237,UoL-Guest,5c:a6:2d:af:8f:8b,-75,5260
+09:21:48,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:69:e7,-90,2412
+09:21:48,Bragg237,,5c:a6:2d:af:8f:8e,-81,5260
+09:21:48,Bragg237,eduroam-setup,5c:a6:2d:af:8f:8a,-77,5260
+09:21:50,Bragg237,,5c:a6:2d:af:8f:6e,-89,5260
+09:21:50,Bragg237,govroam,5c:a6:2d:af:8f:6f,-87,5260
+09:21:50,Bragg237,eduroam-setup,5c:a6:2d:af:8f:6a,-87,5260
+09:21:50,Bragg237,,ac:3a:67:07:fb:0e,-91,5320
+09:21:50,Bragg237,eduroam,5c:a6:2d:af:8f:6c,-89,5260
+09:21:50,Bragg237,govroam,ac:3a:67:07:fb:0f,-92,5320
+09:21:50,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:07,-62,2462
+09:21:50,Bragg237,,5c:a6:2d:1e:09:06,-61,2462
+09:21:50,Bragg237,,5c:a6:2d:1e:09:09,-58,5680
+09:21:50,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:08,-57,5680
+09:21:50,Bragg237,govroam,5c:a6:2d:86:6a:40,-71,2437
+09:21:50,Bragg237,UoL-Guest,5c:a6:2d:86:6a:44,-72,2437
+09:21:50,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:6b,-42,5320
+09:21:50,Bragg237,eduroam,5c:a6:2d:86:6a:43,-72,2437
+09:21:50,Bragg237,,5c:a6:2d:86:6e:09,-90,5620
+09:21:50,Bragg237,eduroam-setup,5c:a6:2d:ce:ac:6a,-42,5320
+09:21:50,Bragg237,govroam,5c:a6:2d:1e:09:00,-62,2462
+09:21:50,Bragg237,IoT,5c:a6:2d:86:6a:42,-71,2437
+09:21:50,Bragg237,eduroam,5c:a6:2d:1e:09:03,-62,2462
+09:21:50,Bragg237,eduroam,5c:a6:2d:ce:ac:6c,-42,5320
+09:21:50,Bragg237,IoT,5c:a6:2d:1e:09:02,-62,2462
+09:21:50,Bragg237,govroam,5c:a6:2d:ce:ac:6f,-42,5320
+09:21:50,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6a:47,-71,2437
+09:21:50,Bragg237,,5c:a6:2d:ce:ac:6e,-43,5320
+09:21:50,Bragg237,UoL-Guest,5c:a6:2d:1e:09:04,-61,2462
+09:21:50,Bragg237,govroam,5c:a6:2d:ce:b5:cf,-77,5540
+09:21:50,Bragg237,,5c:a6:2d:ce:b5:ce,-78,5540
+09:21:50,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:87,-74,2437
+09:21:50,Bragg237,,5c:a6:2d:af:8f:86,-74,2437
+09:21:50,Bragg237,,5c:a6:2d:af:8f:89,-80,5260
+09:21:50,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:88,-78,5260
+09:21:50,Bragg237,eduroam,5c:a6:2d:af:8f:83,-74,2437
+09:21:50,Bragg237,IoT,5c:a6:2d:af:8f:82,-76,2437
+09:21:50,Bragg237,UoL-Guest,5c:a6:2d:af:8f:84,-74,2437
+09:21:50,Bragg237,govroam,ac:3a:67:08:28:2f,-88,5200
+09:21:50,Bragg237,eduroam,ac:3a:67:08:28:2c,-88,5200
+09:21:50,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:68,-41,5320
+09:21:50,Bragg237,UoL-Guest,ac:3a:67:08:28:2b,-88,5200
+09:21:50,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:67,-53,2412
+09:21:50,Bragg237,eduroam-setup,ac:3a:67:08:28:2a,-88,5200
+09:21:50,Bragg237,,5c:a6:2d:ce:ac:69,-40,5320
+09:21:50,Bragg237,govroam,5c:a6:2d:45:db:80,-84,2412
+09:21:50,Bragg237,eduroam,5c:a6:2d:45:db:83,-85,2412
+09:21:50,Bragg237,eduroam,5c:a6:2d:ce:b5:cc,-77,5540
+09:21:50,Bragg237,IoT,5c:a6:2d:45:db:82,-82,2412
+09:21:50,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:cb,-76,5540
+09:21:50,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:ca,-77,5540
+09:21:50,Bragg237,UoL-Guest,5c:a6:2d:45:db:84,-83,2412
+09:21:50,Bragg237,govroam,5c:a6:2d:ce:ac:60,-53,2412
+09:21:50,Bragg237,govroam,5c:a6:2d:af:90:af,-58,5540
+09:21:50,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:45:db:87,-84,2412
+09:21:50,Bragg237,,5c:a6:2d:45:db:86,-84,2412
+09:21:50,Bragg237,IoT,5c:a6:2d:ce:ac:62,-53,2412
+09:21:50,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:64,-53,2412
+09:21:50,Bragg237,eduroam,5c:a6:2d:ce:ac:63,-53,2412
+09:21:50,Bragg237,,5c:a6:2d:ce:ac:66,-54,2412
+09:21:50,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c8,-77,5540
+09:21:50,Bragg237,,5c:a6:2d:ce:b5:0e,-87,5260
+09:21:50,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c7,-78,2437
+09:21:50,Bragg237,eduroam,5c:a6:2d:ce:b5:0c,-82,5260
+09:21:50,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:0b,-81,5260
+09:21:50,Bragg237,govroam,5c:a6:2d:ce:b5:0f,-82,5260
+09:21:50,Bragg237,govroam,5c:a6:2d:1e:09:0f,-57,5680
+09:21:50,Bragg237,eduroam-setup,5c:a6:2d:1e:09:0a,-57,5680
+09:21:50,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:28,-89,5200
+09:21:50,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:27,-80,2412
+09:21:50,Bragg237,eduroam,5c:a6:2d:1e:09:0c,-57,5680
+09:21:50,Bragg237,,5c:a6:2d:af:8f:69,-85,5260
+09:21:50,Bragg237,UoL-Guest,5c:a6:2d:1e:09:0b,-57,5680
+09:21:50,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:68,-86,5260
+09:21:50,Bragg237,,5c:a6:2d:1e:09:0e,-57,5680
+09:21:50,Bragg237,UoL-Guest,ac:3a:67:08:28:24,-80,2412
+09:21:50,Bragg237,eduroam,ac:3a:67:08:28:23,-81,2412
+09:21:50,Bragg237,IoT,ac:3a:67:08:28:22,-81,2412
+09:21:50,Bragg237,UoL-Guest,5c:a6:2d:af:8f:64,-79,2412
+09:21:50,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:67,-79,2412
+09:21:50,Bragg237,govroam,ac:3a:67:08:28:20,-81,2412
+09:21:50,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:c4,-78,2437
+09:21:50,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:0a,-82,5260
+09:21:50,Bragg237,eduroam,5c:a6:2d:ce:b5:c3,-78,2437
+09:21:50,Bragg237,govroam,5c:a6:2d:af:8f:60,-79,2412
+09:21:50,Bragg237,IoT,5c:a6:2d:ce:b5:c2,-78,2437
+09:21:50,Bragg237,eduroam,5c:a6:2d:af:8f:63,-79,2412
+09:21:50,Bragg237,IoT,5c:a6:2d:af:8f:62,-79,2412
+09:21:50,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a7,-62,2437
+09:21:50,Bragg237,govroam,5c:a6:2d:45:db:8f,-83,5620
+09:21:50,Bragg237,UoL-Guest,5c:a6:2d:af:90:a4,-62,2437
+09:21:50,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a8,-58,5540
+09:21:50,Bragg237,govroam,5c:a6:2d:86:6c:c0,-78,2462
+09:21:50,Bragg237,IoT,5c:a6:2d:86:6c:c2,-79,2462
+09:21:50,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c7,-79,2462
+09:21:50,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c8,-85,5600
+09:21:50,Bragg237,eduroam,5c:a6:2d:ce:b5:03,-80,2462
+09:21:50,Bragg237,,5c:a6:2d:86:6c:c9,-86,5600
+09:21:50,Bragg237,IoT,5c:a6:2d:ce:b5:02,-80,2462
+09:21:50,Bragg237,eduroam,5c:a6:2d:86:6c:c3,-78,2462
+09:21:50,Bragg237,,5c:a6:2d:ce:b5:09,-84,5260
+09:21:50,Bragg237,UoL-Guest,5c:a6:2d:86:6c:c4,-79,2462
+09:21:50,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:08,-82,5260
+09:21:50,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:07,-81,2462
+09:21:50,Bragg237,,5c:a6:2d:ce:b5:06,-81,2462
+09:21:50,Bragg237,IoT,5c:a6:2d:af:90:a2,-62,2437
+09:21:50,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:08,-83,5580
+09:21:50,Bragg237,eduroam,5c:a6:2d:af:90:a3,-62,2437
+09:21:50,Bragg237,govroam,5c:a6:2d:af:90:a0,-62,2437
+09:21:50,Bragg237,,5c:a6:2d:ce:bf:09,-82,5580
+09:21:50,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:25:c7,-93,2462
+09:21:50,Bragg237,eduroam,ac:3a:67:08:25:c3,-93,2462
+09:21:50,Bragg237,UoL-Guest,ac:3a:67:08:25:c4,-92,2462
+09:21:50,Bragg237,IoT,ac:3a:67:08:25:c2,-93,2462
+09:21:50,Bragg237,UoL-Guest,5c:a6:2d:af:90:ab,-58,5540
+09:21:50,Bragg237,eduroam,5c:a6:2d:af:90:ac,-58,5540
+09:21:50,Bragg237,govroam,5c:a6:2d:ce:b5:00,-81,2462
+09:21:50,Bragg237,eduroam-setup,5c:a6:2d:af:90:aa,-58,5540
+09:21:50,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:0b,-82,5580
+09:21:50,Bragg237,eduroam-setup,5c:a6:2d:ce:bf:0a,-82,5580
+09:21:50,Bragg237,eduroam-setup,5c:a6:2d:45:db:8a,-86,5620
+09:21:50,Bragg237,eduroam-setup,5c:a6:2d:86:6c:ca,-86,5600
+09:21:50,Bragg237,UoL-Guest,5c:a6:2d:86:6c:cb,-86,5600
+09:21:50,Bragg237,,5c:a6:2d:45:db:8e,-84,5620
+09:21:50,Bragg237,eduroam,5c:a6:2d:86:6c:cc,-87,5600
+09:21:50,Bragg237,,5c:a6:2d:86:6c:ce,-86,5600
+09:21:50,Bragg237,govroam,5c:a6:2d:86:6c:cf,-86,5600
+09:21:50,Bragg237,govroam,5c:a6:2d:af:8f:8f,-78,5260
+09:21:50,Bragg237,eduroam,5c:a6:2d:ce:bf:0c,-82,5580
+09:21:50,Bragg237,govroam,5c:a6:2d:ce:bf:0f,-82,5580
+09:21:50,Bragg237,,5c:a6:2d:86:69:e6,-90,2412
+09:21:50,Bragg237,,5c:a6:2d:ce:bf:0e,-83,5580
+09:21:50,Bragg237,eduroam,5c:a6:2d:af:8f:8c,-78,5260
+09:21:50,Bragg237,UoL-Guest,5c:a6:2d:af:8f:8b,-77,5260
+09:21:50,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:69:e7,-90,2412
+09:21:50,Bragg237,,5c:a6:2d:af:8f:8e,-83,5260
+09:21:50,Bragg237,eduroam-setup,5c:a6:2d:af:8f:8a,-78,5260
+09:21:52,Bragg237,UoL-Guest,ac:3a:67:07:fb:0b,-92,5320
+09:21:52,Bragg237,eduroam-setup,5c:a6:2d:af:8f:6a,-86,5260
+09:21:52,Bragg237,eduroam,5c:a6:2d:af:8f:6c,-86,5260
+09:21:52,Bragg237,UoL-Guest,5c:a6:2d:af:8f:6b,-86,5260
+09:21:52,Bragg237,govroam,ac:3a:67:07:fb:0f,-92,5320
+09:21:52,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:07,-69,2462
+09:21:52,Bragg237,,5c:a6:2d:1e:09:06,-68,2462
+09:21:52,Bragg237,,5c:a6:2d:1e:09:09,-59,5680
+09:21:52,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:08,-58,5680
+09:21:52,Bragg237,govroam,5c:a6:2d:86:6a:40,-74,2437
+09:21:52,Bragg237,UoL-Guest,5c:a6:2d:86:6a:44,-72,2437
+09:21:52,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:6b,-38,5320
+09:21:52,Bragg237,,5c:a6:2d:86:6e:09,-92,5620
+09:21:52,Bragg237,eduroam-setup,5c:a6:2d:ce:ac:6a,-38,5320
+09:21:52,Bragg237,govroam,5c:a6:2d:1e:09:00,-69,2462
+09:21:52,Bragg237,IoT,5c:a6:2d:86:6a:42,-74,2437
+09:21:52,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6e:08,-92,5620
+09:21:52,Bragg237,eduroam,5c:a6:2d:1e:09:03,-69,2462
+09:21:52,Bragg237,eduroam,5c:a6:2d:ce:ac:6c,-38,5320
+09:21:52,Bragg237,IoT,5c:a6:2d:1e:09:02,-69,2462
+09:21:52,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6a:48,-85,5180
+09:21:52,Bragg237,govroam,5c:a6:2d:ce:ac:6f,-38,5320
+09:21:52,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6a:47,-73,2437
+09:21:52,Bragg237,,5c:a6:2d:ce:ac:6e,-39,5320
+09:21:52,Bragg237,UoL-Guest,5c:a6:2d:1e:09:04,-69,2462
+09:21:52,Bragg237,govroam,5c:a6:2d:ce:b5:cf,-82,5540
+09:21:52,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:87,-76,2437
+09:21:52,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:88,-81,5260
+09:21:52,Bragg237,eduroam,5c:a6:2d:af:8f:83,-77,2437
+09:21:52,Bragg237,IoT,5c:a6:2d:af:8f:82,-77,2437
+09:21:52,Bragg237,UoL-Guest,5c:a6:2d:af:8f:84,-77,2437
+09:21:52,Bragg237,govroam,ac:3a:67:08:28:2f,-89,5200
+09:21:52,Bragg237,eduroam,ac:3a:67:08:28:2c,-90,5200
+09:21:52,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:68,-38,5320
+09:21:52,Bragg237,UoL-Guest,ac:3a:67:08:28:2b,-90,5200
+09:21:52,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:67,-47,2412
+09:21:52,Bragg237,eduroam-setup,ac:3a:67:08:28:2a,-90,5200
+09:21:52,Bragg237,eduroam-setup,5c:a6:2d:86:6e:0a,-92,5620
+09:21:52,Bragg237,,5c:a6:2d:ce:ac:69,-42,5320
+09:21:52,Bragg237,govroam,5c:a6:2d:45:db:80,-86,2412
+09:21:52,Bragg237,eduroam-setup,5c:a6:2d:86:6a:4a,-85,5180
+09:21:52,Bragg237,eduroam,5c:a6:2d:45:db:83,-86,2412
+09:21:52,Bragg237,eduroam,5c:a6:2d:ce:b5:cc,-82,5540
+09:21:52,Bragg237,IoT,5c:a6:2d:45:db:82,-86,2412
+09:21:52,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:cb,-82,5540
+09:21:52,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:ca,-82,5540
+09:21:52,Bragg237,UoL-Guest,5c:a6:2d:45:db:84,-83,2412
+09:21:52,Bragg237,govroam,5c:a6:2d:ce:ac:60,-47,2412
+09:21:52,Bragg237,govroam,5c:a6:2d:af:90:af,-58,5540
+09:21:52,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:45:db:87,-85,2412
+09:21:52,Bragg237,,5c:a6:2d:45:db:86,-85,2412
+09:21:52,Bragg237,govroam,5c:a6:2d:86:6e:0f,-91,5620
+09:21:52,Bragg237,IoT,5c:a6:2d:ce:ac:62,-46,2412
+09:21:52,Bragg237,eduroam,5c:a6:2d:86:6a:4c,-84,5180
+09:21:52,Bragg237,,5c:a6:2d:af:90:ae,-58,5540
+09:21:52,Bragg237,UoL-Guest,5c:a6:2d:86:6a:4b,-85,5180
+09:21:52,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:64,-47,2412
+09:21:52,Bragg237,eduroam,5c:a6:2d:ce:ac:63,-47,2412
+09:21:52,Bragg237,UoL-Guest,5c:a6:2d:86:6e:0b,-92,5620
+09:21:52,Bragg237,,5c:a6:2d:ce:ac:66,-46,2412
+09:21:52,Bragg237,,5c:a6:2d:86:6e:0e,-91,5620
+09:21:52,Bragg237,govroam,5c:a6:2d:86:6a:4f,-85,5180
+09:21:52,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c8,-82,5540
+09:21:52,Bragg237,,5c:a6:2d:ce:b5:0e,-86,5260
+09:21:52,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c7,-82,2437
+09:21:52,Bragg237,govroam,5c:a6:2d:1e:09:0f,-59,5680
+09:21:52,Bragg237,eduroam-setup,5c:a6:2d:1e:09:0a,-58,5680
+09:21:52,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:28,-90,5200
+09:21:52,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:27,-82,2412
+09:21:52,Bragg237,eduroam,5c:a6:2d:1e:09:0c,-58,5680
+09:21:52,Bragg237,,ac:3a:67:08:28:26,-82,2412
+09:21:52,Bragg237,UoL-Guest,5c:a6:2d:1e:09:0b,-58,5680
+09:21:52,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:68,-86,5260
+09:21:52,Bragg237,,5c:a6:2d:1e:09:0e,-58,5680
+09:21:52,Bragg237,UoL-Guest,ac:3a:67:08:28:24,-81,2412
+09:21:52,Bragg237,eduroam,ac:3a:67:08:28:23,-83,2412
+09:21:52,Bragg237,IoT,ac:3a:67:08:28:22,-83,2412
+09:21:52,Bragg237,UoL-Guest,5c:a6:2d:af:8f:64,-78,2412
+09:21:52,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:67,-78,2412
+09:21:52,Bragg237,govroam,ac:3a:67:08:28:20,-83,2412
+09:21:52,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:c4,-81,2437
+09:21:52,Bragg237,govroam,5c:a6:2d:af:8f:60,-79,2412
+09:21:52,Bragg237,eduroam,5c:a6:2d:af:8f:63,-79,2412
+09:21:52,Bragg237,IoT,5c:a6:2d:ce:b5:c2,-82,2437
+09:21:52,Bragg237,IoT,5c:a6:2d:af:8f:62,-80,2412
+09:21:52,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a7,-60,2437
+09:21:52,Bragg237,UoL-Guest,5c:a6:2d:af:90:a4,-60,2437
+09:21:52,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a8,-58,5540
+09:21:52,Bragg237,,5c:a6:2d:af:90:a9,-59,5540
+09:21:52,Bragg237,govroam,5c:a6:2d:86:6c:c0,-76,2462
+09:21:52,Bragg237,IoT,5c:a6:2d:86:6c:c2,-77,2462
+09:21:52,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c7,-77,2462
+09:21:52,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c8,-83,5600
+09:21:52,Bragg237,,5c:a6:2d:86:6c:c9,-84,5600
+09:21:52,Bragg237,IoT,5c:a6:2d:ce:b5:02,-81,2462
+09:21:52,Bragg237,eduroam,5c:a6:2d:86:6c:c3,-77,2462
+09:21:52,Bragg237,UoL-Guest,5c:a6:2d:86:6c:c4,-76,2462
+09:21:52,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:04,-75,2437
+09:21:52,Bragg237,IoT,5c:a6:2d:af:90:a2,-60,2437
+09:21:52,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:08,-80,5580
+09:21:52,Bragg237,eduroam,5c:a6:2d:af:90:a3,-60,2437
+09:21:52,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:07,-76,2437
+09:21:52,Bragg237,govroam,5c:a6:2d:af:90:a0,-60,2437
+09:21:52,Bragg237,,5c:a6:2d:ce:bf:09,-83,5580
+09:21:52,Bragg237,IoT,5c:a6:2d:ce:a3:c2,-91,2462
+09:21:52,Bragg237,UoL-Guest,5c:a6:2d:af:90:ab,-58,5540
+09:21:52,Bragg237,eduroam,5c:a6:2d:af:90:ac,-58,5540
+09:21:52,Bragg237,govroam,5c:a6:2d:ce:b5:00,-81,2462
+09:21:52,Bragg237,eduroam-setup,5c:a6:2d:af:90:aa,-58,5540
+09:21:52,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:0b,-80,5580
+09:21:52,Bragg237,eduroam-setup,5c:a6:2d:ce:bf:0a,-80,5580
+09:21:52,Bragg237,eduroam-setup,5c:a6:2d:86:6c:ca,-83,5600
+09:21:52,Bragg237,UoL-Guest,5c:a6:2d:86:6c:cb,-83,5600
+09:21:52,Bragg237,eduroam,5c:a6:2d:86:6c:cc,-83,5600
+09:21:52,Bragg237,,5c:a6:2d:86:6c:ce,-85,5600
+09:21:52,Bragg237,govroam,5c:a6:2d:86:6c:cf,-83,5600
+09:21:52,Bragg237,eduroam,5c:a6:2d:ce:bf:0c,-80,5580
+09:21:52,Bragg237,govroam,5c:a6:2d:af:8f:8f,-80,5260
+09:21:52,Bragg237,eduroam,5c:a6:2d:86:69:e3,-93,2412
+09:21:52,Bragg237,govroam,5c:a6:2d:ce:bf:0f,-80,5580
+09:21:52,Bragg237,,5c:a6:2d:86:69:e6,-93,2412
+09:21:52,Bragg237,,5c:a6:2d:ce:bf:0e,-80,5580
+09:21:52,Bragg237,eduroam,5c:a6:2d:af:8f:8c,-81,5260
+09:21:52,Bragg237,UoL-Guest,5c:a6:2d:af:8f:8b,-81,5260
+09:21:52,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:69:e7,-92,2412
+09:21:52,Bragg237,,5c:a6:2d:af:8f:8e,-82,5260
+09:21:52,Bragg237,eduroam-setup,5c:a6:2d:af:8f:8a,-81,5260
+09:21:53,Bragg237,govroam,5c:a6:2d:af:8f:6f,-83,5260
+09:21:53,Bragg237,eduroam-setup,5c:a6:2d:af:8f:6a,-81,5260
+09:21:53,Bragg237,eduroam,5c:a6:2d:af:8f:6c,-81,5260
+09:21:53,Bragg237,UoL-Guest,5c:a6:2d:af:8f:6b,-82,5260
+09:21:53,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:07,-65,2462
+09:21:53,Bragg237,,5c:a6:2d:1e:09:09,-55,5680
+09:21:53,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:08,-56,5680
+09:21:53,Bragg237,govroam,5c:a6:2d:86:6e:00,-88,2462
+09:21:53,Bragg237,govroam,5c:a6:2d:86:6a:40,-77,2437
+09:21:53,Bragg237,UoL-Guest,5c:a6:2d:86:6a:44,-77,2437
+09:21:53,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:6b,-42,5320
+09:21:53,Bragg237,eduroam-setup,5c:a6:2d:ce:ac:6a,-42,5320
+09:21:53,Bragg237,govroam,5c:a6:2d:1e:09:00,-65,2462
+09:21:53,Bragg237,eduroam,5c:a6:2d:1e:09:03,-65,2462
+09:21:53,Bragg237,eduroam,5c:a6:2d:86:6e:03,-87,2462
+09:21:53,Bragg237,,5c:a6:2d:86:6a:49,-89,5180
+09:21:53,Bragg237,eduroam,5c:a6:2d:ce:ac:6c,-42,5320
+09:21:53,Bragg237,IoT,5c:a6:2d:1e:09:02,-65,2462
+09:21:53,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6a:48,-90,5180
+09:21:53,Bragg237,govroam,5c:a6:2d:ce:ac:6f,-42,5320
+09:21:53,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6a:47,-75,2437
+09:21:53,Bragg237,UoL-Guest,5c:a6:2d:1e:09:04,-65,2462
+09:21:53,Bragg237,,5c:a6:2d:86:6a:46,-75,2437
+09:21:53,Bragg237,UoL-Guest,5c:a6:2d:86:6e:04,-86,2462
+09:21:53,Bragg237,govroam,5c:a6:2d:ce:b5:cf,-78,5540
+09:21:53,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:87,-79,2437
+09:21:53,Bragg237,,5c:a6:2d:af:8f:89,-84,5260
+09:21:53,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:88,-82,5260
+09:21:53,Bragg237,govroam,ac:3a:67:08:28:2f,-87,5200
+09:21:53,Bragg237,eduroam,ac:3a:67:08:28:2c,-87,5200
+09:21:53,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:68,-42,5320
+09:21:53,Bragg237,UoL-Guest,ac:3a:67:08:28:2b,-88,5200
+09:21:53,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:67,-51,2412
+09:21:53,Bragg237,eduroam-setup,ac:3a:67:08:28:2a,-88,5200
+09:21:53,Bragg237,,5c:a6:2d:ce:ac:69,-42,5320
+09:21:53,Bragg237,govroam,5c:a6:2d:45:db:80,-83,2412
+09:21:53,Bragg237,eduroam,5c:a6:2d:45:db:83,-83,2412
+09:21:53,Bragg237,eduroam-setup,5c:a6:2d:86:6a:4a,-90,5180
+09:21:53,Bragg237,eduroam,5c:a6:2d:ce:b5:cc,-78,5540
+09:21:53,Bragg237,IoT,5c:a6:2d:45:db:82,-83,2412
+09:21:53,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:cb,-78,5540
+09:21:53,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:ca,-78,5540
+09:21:53,Bragg237,UoL-Guest,5c:a6:2d:45:db:84,-81,2412
+09:21:53,Bragg237,govroam,5c:a6:2d:ce:ac:60,-51,2412
+09:21:53,Bragg237,govroam,5c:a6:2d:af:90:af,-56,5540
+09:21:53,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:45:db:87,-83,2412
+09:21:53,Bragg237,IoT,5c:a6:2d:ce:ac:62,-51,2412
+09:21:53,Bragg237,eduroam,5c:a6:2d:86:6a:4c,-90,5180
+09:21:53,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:45:db:88,-83,5620
+09:21:53,Bragg237,UoL-Guest,5c:a6:2d:86:6a:4b,-89,5180
+09:21:53,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:64,-51,2412
+09:21:53,Bragg237,eduroam,5c:a6:2d:ce:ac:63,-51,2412
+09:21:53,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c8,-78,5540
+09:21:53,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c7,-79,2437
+09:21:53,Bragg237,govroam,5c:a6:2d:ce:b5:0f,-84,5260
+09:21:53,Bragg237,govroam,5c:a6:2d:1e:09:0f,-56,5680
+09:21:53,Bragg237,,ac:3a:67:08:28:29,-88,5200
+09:21:53,Bragg237,eduroam-setup,5c:a6:2d:1e:09:0a,-56,5680
+09:21:53,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:28,-87,5200
+09:21:53,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:27,-80,2412
+09:21:53,Bragg237,eduroam,5c:a6:2d:1e:09:0c,-56,5680
+09:21:53,Bragg237,,5c:a6:2d:af:8f:69,-84,5260
+09:21:53,Bragg237,UoL-Guest,5c:a6:2d:1e:09:0b,-56,5680
+09:21:53,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:68,-82,5260
+09:21:53,Bragg237,,5c:a6:2d:1e:09:0e,-56,5680
+09:21:53,Bragg237,UoL-Guest,ac:3a:67:08:28:24,-80,2412
+09:21:53,Bragg237,eduroam,ac:3a:67:08:28:23,-80,2412
+09:21:53,Bragg237,IoT,ac:3a:67:08:28:22,-80,2412
+09:21:53,Bragg237,UoL-Guest,5c:a6:2d:af:8f:64,-83,2412
+09:21:53,Bragg237,govroam,ac:3a:67:08:28:20,-80,2412
+09:21:53,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:67,-83,2412
+09:21:53,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:c4,-78,2437
+09:21:53,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:0a,-86,5260
+09:21:53,Bragg237,govroam,5c:a6:2d:af:8f:60,-84,2412
+09:21:53,Bragg237,IoT,5c:a6:2d:ce:b5:c2,-79,2437
+09:21:53,Bragg237,eduroam,5c:a6:2d:af:8f:63,-83,2412
+09:21:53,Bragg237,IoT,5c:a6:2d:af:8f:62,-84,2412
+09:21:53,Bragg237,,5c:a6:2d:af:90:a6,-67,2437
+09:21:53,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a7,-66,2437
+09:21:53,Bragg237,govroam,5c:a6:2d:45:db:8f,-84,5620
+09:21:53,Bragg237,UoL-Guest,5c:a6:2d:af:90:a4,-66,2437
+09:21:53,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a8,-56,5540
+09:21:53,Bragg237,IoT,5c:a6:2d:ce:bf:02,-82,2437
+09:21:53,Bragg237,,5c:a6:2d:af:90:a9,-56,5540
+09:21:53,Bragg237,govroam,5c:a6:2d:86:6c:c0,-78,2462
+09:21:53,Bragg237,IoT,5c:a6:2d:86:6c:c2,-78,2462
+09:21:53,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c7,-78,2462
+09:21:53,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:04,-81,2462
+09:21:53,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c8,-84,5600
+09:21:53,Bragg237,eduroam,5c:a6:2d:ce:b5:03,-82,2462
+09:21:53,Bragg237,,5c:a6:2d:86:6c:c9,-84,5600
+09:21:53,Bragg237,IoT,5c:a6:2d:ce:b5:02,-81,2462
+09:21:53,Bragg237,eduroam,5c:a6:2d:86:6c:c3,-78,2462
+09:21:53,Bragg237,UoL-Guest,5c:a6:2d:86:6c:c4,-79,2462
+09:21:53,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:08,-85,5260
+09:21:53,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:07,-81,2462
+09:21:53,Bragg237,,5c:a6:2d:86:6c:c6,-78,2462
+09:21:53,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:04,-82,2437
+09:21:53,Bragg237,eduroam,5c:a6:2d:ce:bf:03,-81,2437
+09:21:53,Bragg237,IoT,5c:a6:2d:b5:ca:e2,-92,2437
+09:21:53,Bragg237,,5c:a6:2d:ce:bf:06,-82,2437
+09:21:53,Bragg237,IoT,5c:a6:2d:af:90:a2,-65,2437
+09:21:53,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:08,-84,5580
+09:21:53,Bragg237,eduroam,5c:a6:2d:af:90:a3,-66,2437
+09:21:53,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:07,-82,2437
+09:21:53,Bragg237,govroam,5c:a6:2d:af:90:a0,-65,2437
+09:21:53,Bragg237,,5c:a6:2d:ce:bf:09,-84,5580
+09:21:53,Bragg237,govroam,5c:a6:2d:ce:a3:c0,-88,2462
+09:21:53,Bragg237,IoT,5c:a6:2d:ce:a3:c2,-88,2462
+09:21:53,Bragg237,eduroam,5c:a6:2d:ce:a3:c3,-88,2462
+09:21:53,Bragg237,UoL-Guest,5c:a6:2d:af:90:ab,-55,5540
+09:21:53,Bragg237,eduroam,5c:a6:2d:af:90:ac,-56,5540
+09:21:53,Bragg237,eduroam-setup,5c:a6:2d:af:90:aa,-56,5540
+09:21:53,Bragg237,UoL-Guest,5c:a6:2d:ce:a3:c4,-88,2462
+09:21:53,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:0b,-84,5580
+09:21:53,Bragg237,,5c:a6:2d:ce:a3:c6,-88,2462
+09:21:53,Bragg237,eduroam-setup,5c:a6:2d:ce:bf:0a,-84,5580
+09:21:53,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:a3:c7,-88,2462
+09:21:53,Bragg237,eduroam-setup,5c:a6:2d:45:db:8a,-83,5620
+09:21:53,Bragg237,eduroam-setup,5c:a6:2d:86:6c:ca,-84,5600
+09:21:53,Bragg237,UoL-Guest,5c:a6:2d:86:6c:cb,-84,5600
+09:21:53,Bragg237,eduroam,5c:a6:2d:45:db:8c,-83,5620
+09:21:53,Bragg237,UoL-Guest,5c:a6:2d:45:db:8b,-83,5620
+09:21:53,Bragg237,eduroam,5c:a6:2d:86:6c:cc,-83,5600
+09:21:53,Bragg237,,5c:a6:2d:86:6c:ce,-84,5600
+09:21:53,Bragg237,govroam,5c:a6:2d:86:6c:cf,-84,5600
+09:21:53,Bragg237,eduroam,5c:a6:2d:ce:bf:0c,-84,5580
+09:21:53,Bragg237,govroam,5c:a6:2d:af:8f:8f,-84,5260
+09:21:53,Bragg237,govroam,5c:a6:2d:ce:bf:0f,-84,5580
+09:21:53,Bragg237,,5c:a6:2d:ce:bf:0e,-84,5580
+09:21:53,Bragg237,eduroam,5c:a6:2d:af:8f:8c,-82,5260
+09:21:53,Bragg237,UoL-Guest,5c:a6:2d:af:8f:8b,-82,5260
+09:21:53,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:07:fb:08,-89,5320
+09:21:53,Bragg237,eduroam-setup,5c:a6:2d:af:8f:8a,-84,5260
+09:21:55,Bragg237,,5c:a6:2d:af:8f:6e,-88,5260
+09:21:55,Bragg237,govroam,5c:a6:2d:af:8f:6f,-89,5260
+09:21:55,Bragg237,eduroam,5c:a6:2d:af:8f:6c,-89,5260
+09:21:55,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:07,-67,2462
+09:21:55,Bragg237,,5c:a6:2d:1e:09:09,-59,5680
+09:21:55,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:08,-59,5680
+09:21:55,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6e:07,-89,2462
+09:21:55,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:6b,-46,5320
+09:21:55,Bragg237,eduroam-setup,5c:a6:2d:ce:ac:6a,-46,5320
+09:21:55,Bragg237,govroam,5c:a6:2d:1e:09:00,-66,2462
+09:21:55,Bragg237,eduroam,5c:a6:2d:1e:09:03,-66,2462
+09:21:55,Bragg237,eduroam,5c:a6:2d:ce:ac:6c,-45,5320
+09:21:55,Bragg237,IoT,5c:a6:2d:1e:09:02,-67,2462
+09:21:55,Bragg237,govroam,5c:a6:2d:ce:ac:6f,-45,5320
+09:21:55,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6a:47,-82,2437
+09:21:55,Bragg237,,5c:a6:2d:ce:ac:6e,-48,5320
+09:21:55,Bragg237,UoL-Guest,5c:a6:2d:1e:09:04,-66,2462
+09:21:55,Bragg237,UoL-Guest,5c:a6:2d:86:6e:04,-89,2462
+09:21:55,Bragg237,govroam,5c:a6:2d:ce:b5:cf,-76,5540
+09:21:55,Bragg237,,5c:a6:2d:ce:b5:ce,-76,5540
+09:21:55,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:87,-75,2437
+09:21:55,Bragg237,,5c:a6:2d:af:8f:89,-88,5260
+09:21:55,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:88,-78,5260
+09:21:55,Bragg237,eduroam,5c:a6:2d:af:8f:83,-75,2437
+09:21:55,Bragg237,IoT,5c:a6:2d:af:8f:82,-77,2437
+09:21:55,Bragg237,UoL-Guest,5c:a6:2d:af:8f:84,-75,2437
+09:21:55,Bragg237,govroam,ac:3a:67:08:28:2f,-86,5200
+09:21:55,Bragg237,eduroam,ac:3a:67:08:28:2c,-86,5200
+09:21:55,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:68,-45,5320
+09:21:55,Bragg237,UoL-Guest,ac:3a:67:08:28:2b,-86,5200
+09:21:55,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:67,-50,2412
+09:21:55,Bragg237,eduroam-setup,ac:3a:67:08:28:2a,-86,5200
+09:21:55,Bragg237,,5c:a6:2d:ce:ac:69,-47,5320
+09:21:55,Bragg237,govroam,5c:a6:2d:45:db:80,-86,2412
+09:21:55,Bragg237,eduroam,5c:a6:2d:45:db:83,-86,2412
+09:21:55,Bragg237,eduroam,5c:a6:2d:ce:b5:cc,-76,5540
+09:21:55,Bragg237,IoT,5c:a6:2d:45:db:82,-86,2412
+09:21:55,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:cb,-76,5540
+09:21:55,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:ca,-76,5540
+09:21:55,Bragg237,UoL-Guest,5c:a6:2d:45:db:84,-85,2412
+09:21:55,Bragg237,govroam,5c:a6:2d:ce:ac:60,-50,2412
+09:21:55,Bragg237,govroam,5c:a6:2d:af:90:af,-55,5540
+09:21:55,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:45:db:87,-85,2412
+09:21:55,Bragg237,,5c:a6:2d:86:6a:4e,-85,5180
+09:21:55,Bragg237,,5c:a6:2d:45:db:86,-85,2412
+09:21:55,Bragg237,IoT,5c:a6:2d:ce:ac:62,-50,2412
+09:21:55,Bragg237,,5c:a6:2d:45:db:89,-88,5620
+09:21:55,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:45:db:88,-88,5620
+09:21:55,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:64,-50,2412
+09:21:55,Bragg237,eduroam,5c:a6:2d:ce:ac:63,-50,2412
+09:21:55,Bragg237,,5c:a6:2d:ce:ac:66,-50,2412
+09:21:55,Bragg237,govroam,5c:a6:2d:86:6a:4f,-86,5180
+09:21:55,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c8,-76,5540
+09:21:55,Bragg237,,5c:a6:2d:ce:b5:0e,-80,5260
+09:21:55,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c7,-83,2437
+09:21:55,Bragg237,eduroam,5c:a6:2d:ce:b5:0c,-82,5260
+09:21:55,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:0b,-81,5260
+09:21:55,Bragg237,,5c:a6:2d:ce:b5:c9,-77,5540
+09:21:55,Bragg237,govroam,5c:a6:2d:ce:b5:0f,-82,5260
+09:21:55,Bragg237,govroam,5c:a6:2d:1e:09:0f,-59,5680
+09:21:55,Bragg237,eduroam-setup,5c:a6:2d:1e:09:0a,-59,5680
+09:21:55,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:28,-86,5200
+09:21:55,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:27,-81,2412
+09:21:55,Bragg237,eduroam,5c:a6:2d:1e:09:0c,-59,5680
+09:21:55,Bragg237,,5c:a6:2d:af:8f:69,-91,5260
+09:21:55,Bragg237,UoL-Guest,5c:a6:2d:1e:09:0b,-59,5680
+09:21:55,Bragg237,,5c:a6:2d:1e:09:0e,-64,5680
+09:21:55,Bragg237,UoL-Guest,ac:3a:67:08:28:24,-81,2412
+09:21:55,Bragg237,eduroam,ac:3a:67:08:28:23,-81,2412
+09:21:55,Bragg237,IoT,ac:3a:67:08:28:22,-81,2412
+09:21:55,Bragg237,UoL-Guest,5c:a6:2d:af:8f:64,-80,2412
+09:21:55,Bragg237,govroam,ac:3a:67:08:28:20,-81,2412
+09:21:55,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:67,-81,2412
+09:21:55,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:c4,-82,2437
+09:21:55,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:0a,-87,5260
+09:21:55,Bragg237,eduroam,5c:a6:2d:ce:b5:c3,-81,2437
+09:21:55,Bragg237,govroam,5c:a6:2d:af:8f:60,-81,2412
+09:21:55,Bragg237,eduroam,5c:a6:2d:af:8f:63,-80,2412
+09:21:55,Bragg237,IoT,5c:a6:2d:af:8f:62,-81,2412
+09:21:55,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a7,-63,2437
+09:21:55,Bragg237,UoL-Guest,5c:a6:2d:af:90:a4,-63,2437
+09:21:55,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a8,-55,5540
+09:21:55,Bragg237,govroam,5c:a6:2d:86:6c:c0,-72,2462
+09:21:55,Bragg237,IoT,5c:a6:2d:86:6c:c2,-72,2462
+09:21:55,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c7,-73,2462
+09:21:55,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:04,-80,2462
+09:21:55,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c8,-80,5600
+09:21:55,Bragg237,,5c:a6:2d:86:6c:c9,-80,5600
+09:21:55,Bragg237,eduroam,5c:a6:2d:86:6c:c3,-73,2462
+09:21:55,Bragg237,,5c:a6:2d:ce:b5:09,-87,5260
+09:21:55,Bragg237,UoL-Guest,5c:a6:2d:86:6c:c4,-72,2462
+09:21:55,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:08,-85,5260
+09:21:55,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:07,-81,2462
+09:21:55,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:04,-82,2437
+09:21:55,Bragg237,IoT,5c:a6:2d:af:90:a2,-63,2437
+09:21:55,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:08,-87,5580
+09:21:55,Bragg237,eduroam,5c:a6:2d:af:90:a3,-63,2437
+09:21:55,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:07,-81,2437
+09:21:55,Bragg237,govroam,5c:a6:2d:af:90:a0,-63,2437
+09:21:55,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:b5:ca:e7,-88,2437
+09:21:55,Bragg237,,5c:a6:2d:ce:bf:09,-84,5580
+09:21:55,Bragg237,IoT,5c:a6:2d:ce:a3:c2,-89,2462
+09:21:55,Bragg237,eduroam,5c:a6:2d:ce:a3:c3,-89,2462
+09:21:55,Bragg237,UoL-Guest,5c:a6:2d:af:90:ab,-55,5540
+09:21:55,Bragg237,eduroam,5c:a6:2d:af:90:ac,-55,5540
+09:21:55,Bragg237,eduroam-setup,5c:a6:2d:af:90:aa,-55,5540
+09:21:55,Bragg237,UoL-Guest,5c:a6:2d:ce:a3:c4,-89,2462
+09:21:55,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:0b,-83,5580
+09:21:55,Bragg237,eduroam-setup,5c:a6:2d:ce:bf:0a,-83,5580
+09:21:55,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:a3:c7,-88,2462
+09:21:55,Bragg237,eduroam-setup,5c:a6:2d:86:6c:ca,-80,5600
+09:21:55,Bragg237,eduroam-setup,5c:a6:2d:45:db:8a,-88,5620
+09:21:55,Bragg237,UoL-Guest,5c:a6:2d:86:6c:cb,-80,5600
+09:21:55,Bragg237,eduroam,5c:a6:2d:45:db:8c,-86,5620
+09:21:55,Bragg237,UoL-Guest,5c:a6:2d:45:db:8b,-87,5620
+09:21:55,Bragg237,eduroam,5c:a6:2d:86:6c:cc,-80,5600
+09:21:55,Bragg237,,5c:a6:2d:86:6c:ce,-81,5600
+09:21:55,Bragg237,govroam,5c:a6:2d:86:6c:cf,-80,5600
+09:21:55,Bragg237,UoL-Guest,5c:a6:2d:86:69:e4,-91,2412
+09:21:55,Bragg237,govroam,5c:a6:2d:af:8f:8f,-81,5260
+09:21:55,Bragg237,eduroam,5c:a6:2d:ce:bf:0c,-87,5580
+09:21:55,Bragg237,govroam,5c:a6:2d:ce:bf:0f,-84,5580
+09:21:55,Bragg237,,5c:a6:2d:ce:bf:0e,-85,5580
+09:21:55,Bragg237,eduroam,5c:a6:2d:af:8f:8c,-81,5260
+09:21:55,Bragg237,UoL-Guest,5c:a6:2d:af:8f:8b,-88,5260
+09:21:55,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:69:e7,-92,2412
+09:21:55,Bragg237,,5c:a6:2d:af:8f:8e,-90,5260
+09:21:55,Bragg237,eduroam-setup,5c:a6:2d:af:8f:8a,-78,5260
+09:21:57,Bragg237,govroam,5c:a6:2d:af:8f:80,-77,2437
+09:21:57,Bragg237,eduroam,5c:a6:2d:af:8f:6c,-91,5260
+09:21:57,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:07,-59,2462
+09:21:57,Bragg237,,5c:a6:2d:1e:09:09,-58,5680
+09:21:57,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:08,-57,5680
+09:21:57,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6e:07,-85,2462
+09:21:57,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:6b,-48,5320
+09:21:57,Bragg237,,5c:a6:2d:86:6e:09,-91,5620
+09:21:57,Bragg237,eduroam-setup,5c:a6:2d:ce:ac:6a,-48,5320
+09:21:57,Bragg237,govroam,5c:a6:2d:1e:09:00,-59,2462
+09:21:57,Bragg237,IoT,5c:a6:2d:86:6a:42,-79,2437
+09:21:57,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6e:08,-91,5620
+09:21:57,Bragg237,eduroam,5c:a6:2d:1e:09:03,-59,2462
+09:21:57,Bragg237,eduroam,5c:a6:2d:ce:ac:6c,-48,5320
+09:21:57,Bragg237,IoT,5c:a6:2d:1e:09:02,-59,2462
+09:21:57,Bragg237,govroam,5c:a6:2d:ce:ac:6f,-48,5320
+09:21:57,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6a:47,-80,2437
+09:21:57,Bragg237,,5c:a6:2d:ce:ac:6e,-50,5320
+09:21:57,Bragg237,UoL-Guest,5c:a6:2d:1e:09:04,-59,2462
+09:21:57,Bragg237,govroam,5c:a6:2d:ce:b5:cf,-73,5540
+09:21:57,Bragg237,,5c:a6:2d:ce:b5:ce,-72,5540
+09:21:57,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:87,-79,2437
+09:21:57,Bragg237,,5c:a6:2d:af:8f:89,-80,5260
+09:21:57,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:88,-79,5260
+09:21:57,Bragg237,eduroam,5c:a6:2d:af:8f:83,-78,2437
+09:21:57,Bragg237,UoL-Guest,5c:a6:2d:af:8f:84,-79,2437
+09:21:57,Bragg237,govroam,ac:3a:67:08:28:2f,-87,5200
+09:21:57,Bragg237,eduroam,ac:3a:67:08:28:2c,-86,5200
+09:21:57,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:68,-48,5320
+09:21:57,Bragg237,UoL-Guest,ac:3a:67:08:28:2b,-87,5200
+09:21:57,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:67,-48,2412
+09:21:57,Bragg237,eduroam-setup,ac:3a:67:08:28:2a,-86,5200
+09:21:57,Bragg237,eduroam-setup,5c:a6:2d:86:6e:0a,-92,5620
+09:21:57,Bragg237,,5c:a6:2d:ce:ac:69,-51,5320
+09:21:57,Bragg237,govroam,5c:a6:2d:45:db:80,-79,2412
+09:21:57,Bragg237,eduroam,5c:a6:2d:ce:b5:cc,-73,5540
+09:21:57,Bragg237,IoT,5c:a6:2d:45:db:82,-79,2412
+09:21:57,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:cb,-73,5540
+09:21:57,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:ca,-73,5540
+09:21:57,Bragg237,UoL-Guest,5c:a6:2d:45:db:84,-79,2412
+09:21:57,Bragg237,govroam,5c:a6:2d:ce:ac:60,-49,2412
+09:21:57,Bragg237,govroam,5c:a6:2d:af:90:af,-60,5540
+09:21:57,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:45:db:87,-79,2412
+09:21:57,Bragg237,,5c:a6:2d:45:db:86,-80,2412
+09:21:57,Bragg237,IoT,5c:a6:2d:ce:ac:62,-49,2412
+09:21:57,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:64,-49,2412
+09:21:57,Bragg237,eduroam,5c:a6:2d:ce:ac:63,-49,2412
+09:21:57,Bragg237,,5c:a6:2d:ce:ac:66,-49,2412
+09:21:57,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c8,-73,5540
+09:21:57,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c7,-78,2437
+09:21:57,Bragg237,eduroam,5c:a6:2d:ce:b5:0c,-79,5260
+09:21:57,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:0b,-76,5260
+09:21:57,Bragg237,govroam,5c:a6:2d:ce:b5:0f,-79,5260
+09:21:57,Bragg237,govroam,5c:a6:2d:1e:09:0f,-57,5680
+09:21:57,Bragg237,eduroam-setup,5c:a6:2d:1e:09:0a,-57,5680
+09:21:57,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:28,-87,5200
+09:21:57,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:27,-83,2412
+09:21:57,Bragg237,eduroam,5c:a6:2d:1e:09:0c,-57,5680
+09:21:57,Bragg237,,5c:a6:2d:af:8f:69,-82,5260
+09:21:57,Bragg237,,ac:3a:67:08:28:26,-84,2412
+09:21:57,Bragg237,UoL-Guest,5c:a6:2d:1e:09:0b,-57,5680
+09:21:57,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:68,-84,5260
+09:21:57,Bragg237,,5c:a6:2d:1e:09:0e,-56,5680
+09:21:57,Bragg237,UoL-Guest,ac:3a:67:08:28:24,-83,2412
+09:21:57,Bragg237,eduroam,ac:3a:67:08:28:23,-82,2412
+09:21:57,Bragg237,UoL-Guest,ac:3a:67:08:25:cb,-90,5680
+09:21:57,Bragg237,IoT,ac:3a:67:08:28:22,-84,2412
+09:21:57,Bragg237,UoL-Guest,5c:a6:2d:af:8f:64,-80,2412
+09:21:57,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:67,-82,2412
+09:21:57,Bragg237,govroam,ac:3a:67:08:28:20,-83,2412
+09:21:57,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:c4,-78,2437
+09:21:57,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:0a,-90,5260
+09:21:57,Bragg237,govroam,5c:a6:2d:af:8f:60,-81,2412
+09:21:57,Bragg237,IoT,5c:a6:2d:af:8f:62,-81,2412
+09:21:57,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a7,-59,2437
+09:21:57,Bragg237,govroam,5c:a6:2d:45:db:8f,-82,5620
+09:21:57,Bragg237,UoL-Guest,5c:a6:2d:af:90:a4,-59,2437
+09:21:57,Bragg237,govroam,5c:a6:2d:ce:bf:00,-81,2437
+09:21:57,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a8,-60,5540
+09:21:57,Bragg237,,5c:a6:2d:af:90:a9,-60,5540
+09:21:57,Bragg237,govroam,5c:a6:2d:86:6c:c0,-76,2462
+09:21:57,Bragg237,IoT,5c:a6:2d:86:6c:c2,-75,2462
+09:21:57,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c7,-75,2462
+09:21:57,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c8,-78,5600
+09:21:57,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:04,-83,2462
+09:21:57,Bragg237,,5c:a6:2d:86:6c:c9,-77,5600
+09:21:57,Bragg237,eduroam,5c:a6:2d:ce:b5:03,-84,2462
+09:21:57,Bragg237,eduroam,5c:a6:2d:86:6c:c3,-76,2462
+09:21:57,Bragg237,,5c:a6:2d:ce:b5:09,-90,5260
+09:21:57,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:08,-78,5260
+09:21:57,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:07,-83,2462
+09:21:57,Bragg237,,5c:a6:2d:ce:b5:06,-83,2462
+09:21:57,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:04,-80,2437
+09:21:57,Bragg237,eduroam,5c:a6:2d:ce:bf:03,-81,2437
+09:21:57,Bragg237,IoT,5c:a6:2d:af:90:a2,-59,2437
+09:21:57,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:08,-84,5580
+09:21:57,Bragg237,eduroam,5c:a6:2d:af:90:a3,-59,2437
+09:21:57,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:07,-81,2437
+09:21:57,Bragg237,govroam,5c:a6:2d:af:90:a0,-59,2437
+09:21:57,Bragg237,,5c:a6:2d:ce:bf:09,-86,5580
+09:21:57,Bragg237,,ac:3a:67:08:25:c6,-89,2462
+09:21:57,Bragg237,eduroam,ac:3a:67:08:25:c3,-89,2462
+09:21:57,Bragg237,UoL-Guest,ac:3a:67:08:25:c4,-88,2462
+09:21:57,Bragg237,IoT,ac:3a:67:08:25:c2,-89,2462
+09:21:57,Bragg237,UoL-Guest,5c:a6:2d:af:90:ab,-59,5540
+09:21:57,Bragg237,eduroam,5c:a6:2d:af:90:ac,-60,5540
+09:21:57,Bragg237,eduroam-setup,5c:a6:2d:af:90:aa,-60,5540
+09:21:57,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:0b,-84,5580
+09:21:57,Bragg237,eduroam-setup,5c:a6:2d:ce:bf:0a,-84,5580
+09:21:57,Bragg237,eduroam-setup,5c:a6:2d:86:6c:ca,-77,5600
+09:21:57,Bragg237,UoL-Guest,5c:a6:2d:86:6c:cb,-78,5600
+09:21:57,Bragg237,eduroam,5c:a6:2d:45:db:8c,-83,5620
+09:21:57,Bragg237,UoL-Guest,5c:a6:2d:45:db:8b,-83,5620
+09:21:57,Bragg237,,5c:a6:2d:45:db:8e,-82,5620
+09:21:57,Bragg237,eduroam,5c:a6:2d:86:6c:cc,-78,5600
+09:21:57,Bragg237,,5c:a6:2d:86:6c:ce,-81,5600
+09:21:57,Bragg237,govroam,5c:a6:2d:86:6c:cf,-81,5600
+09:21:57,Bragg237,eduroam,5c:a6:2d:ce:bf:0c,-84,5580
+09:21:57,Bragg237,govroam,5c:a6:2d:af:8f:8f,-88,5260
+09:21:57,Bragg237,govroam,5c:a6:2d:ce:bf:0f,-84,5580
+09:21:57,Bragg237,,5c:a6:2d:ce:bf:0e,-82,5580
+09:21:57,Bragg237,eduroam,5c:a6:2d:af:8f:8c,-84,5260
+09:21:57,Bragg237,UoL-Guest,5c:a6:2d:af:8f:8b,-83,5260
+09:21:57,Bragg237,,5c:a6:2d:af:8f:8e,-87,5260
+09:21:57,Bragg237,eduroam-setup,5c:a6:2d:af:8f:8a,-80,5260
+09:21:59,Bragg237,govroam,5c:a6:2d:af:8f:80,-78,2437
+09:21:59,Bragg237,,5c:a6:2d:af:8f:6e,-88,5260
+09:21:59,Bragg237,eduroam,ac:3a:67:07:fb:0c,-89,5320
+09:21:59,Bragg237,govroam,5c:a6:2d:af:8f:6f,-79,5260
+09:21:59,Bragg237,eduroam-setup,5c:a6:2d:af:8f:6a,-79,5260
+09:21:59,Bragg237,,ac:3a:67:07:fb:0e,-89,5320
+09:21:59,Bragg237,eduroam,5c:a6:2d:af:8f:6c,-79,5260
+09:21:59,Bragg237,UoL-Guest,5c:a6:2d:af:8f:6b,-79,5260
+09:21:59,Bragg237,govroam,ac:3a:67:07:fb:0f,-89,5320
+09:21:59,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:07,-64,2462
+09:21:59,Bragg237,,5c:a6:2d:1e:09:09,-55,5680
+09:21:59,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:08,-56,5680
+09:21:59,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6e:07,-88,2462
+09:21:59,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:6b,-44,5320
+09:21:59,Bragg237,,5c:a6:2d:86:6e:09,-88,5620
+09:21:59,Bragg237,eduroam-setup,5c:a6:2d:ce:ac:6a,-44,5320
+09:21:59,Bragg237,govroam,5c:a6:2d:1e:09:00,-63,2462
+09:21:59,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6e:08,-89,5620
+09:21:59,Bragg237,eduroam,5c:a6:2d:1e:09:03,-64,2462
+09:21:59,Bragg237,,5c:a6:2d:86:6a:49,-82,5180
+09:21:59,Bragg237,eduroam,5c:a6:2d:86:6e:03,-88,2462
+09:21:59,Bragg237,eduroam,5c:a6:2d:ce:ac:6c,-44,5320
+09:21:59,Bragg237,IoT,5c:a6:2d:1e:09:02,-64,2462
+09:21:59,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6a:48,-82,5180
+09:21:59,Bragg237,IoT,5c:a6:2d:86:6e:02,-88,2462
+09:21:59,Bragg237,govroam,5c:a6:2d:ce:ac:6f,-46,5320
+09:21:59,Bragg237,,5c:a6:2d:ce:ac:6e,-46,5320
+09:21:59,Bragg237,UoL-Guest,5c:a6:2d:1e:09:04,-63,2462
+09:21:59,Bragg237,UoL-Guest,5c:a6:2d:86:6e:04,-87,2462
+09:21:59,Bragg237,govroam,5c:a6:2d:ce:b5:cf,-78,5540
+09:21:59,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:87,-78,2437
+09:21:59,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:88,-88,5260
+09:21:59,Bragg237,eduroam,5c:a6:2d:af:8f:83,-78,2437
+09:21:59,Bragg237,UoL-Guest,5c:a6:2d:af:8f:84,-78,2437
+09:21:59,Bragg237,govroam,ac:3a:67:08:28:2f,-88,5200
+09:21:59,Bragg237,eduroam,ac:3a:67:08:28:2c,-88,5200
+09:21:59,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:68,-45,5320
+09:21:59,Bragg237,UoL-Guest,ac:3a:67:08:28:2b,-88,5200
+09:21:59,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:67,-49,2412
+09:21:59,Bragg237,eduroam-setup,ac:3a:67:08:28:2a,-88,5200
+09:21:59,Bragg237,eduroam-setup,5c:a6:2d:86:6e:0a,-87,5620
+09:21:59,Bragg237,,5c:a6:2d:ce:ac:69,-44,5320
+09:21:59,Bragg237,govroam,5c:a6:2d:45:db:80,-83,2412
+09:21:59,Bragg237,eduroam-setup,5c:a6:2d:86:6a:4a,-81,5180
+09:21:59,Bragg237,eduroam,5c:a6:2d:45:db:83,-83,2412
+09:21:59,Bragg237,eduroam,5c:a6:2d:ce:b5:cc,-79,5540
+09:21:59,Bragg237,IoT,5c:a6:2d:45:db:82,-83,2412
+09:21:59,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:cb,-79,5540
+09:21:59,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:ca,-78,5540
+09:21:59,Bragg237,UoL-Guest,5c:a6:2d:45:db:84,-83,2412
+09:21:59,Bragg237,govroam,5c:a6:2d:ce:ac:60,-49,2412
+09:21:59,Bragg237,govroam,5c:a6:2d:af:90:af,-51,5540
+09:21:59,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:45:db:87,-83,2412
+09:21:59,Bragg237,govroam,5c:a6:2d:86:6e:0f,-89,5620
+09:21:59,Bragg237,IoT,5c:a6:2d:ce:ac:62,-49,2412
+09:21:59,Bragg237,eduroam,5c:a6:2d:86:6a:4c,-82,5180
+09:21:59,Bragg237,,5c:a6:2d:af:90:ae,-51,5540
+09:21:59,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:45:db:88,-79,5620
+09:21:59,Bragg237,UoL-Guest,5c:a6:2d:86:6a:4b,-81,5180
+09:21:59,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:64,-49,2412
+09:21:59,Bragg237,eduroam,5c:a6:2d:86:6e:0c,-89,5620
+09:21:59,Bragg237,eduroam,5c:a6:2d:ce:ac:63,-49,2412
+09:21:59,Bragg237,,5c:a6:2d:86:6e:0e,-91,5620
+09:21:59,Bragg237,govroam,5c:a6:2d:86:6a:4f,-82,5180
+09:21:59,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c8,-78,5540
+09:21:59,Bragg237,,5c:a6:2d:ce:b5:0e,-85,5260
+09:21:59,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c7,-75,2437
+09:21:59,Bragg237,eduroam,5c:a6:2d:ce:b5:0c,-84,5260
+09:21:59,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:0b,-83,5260
+09:21:59,Bragg237,govroam,5c:a6:2d:ce:b5:0f,-84,5260
+09:21:59,Bragg237,govroam,5c:a6:2d:1e:09:0f,-56,5680
+09:21:59,Bragg237,eduroam-setup,5c:a6:2d:1e:09:0a,-55,5680
+09:21:59,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:28,-88,5200
+09:21:59,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:27,-80,2412
+09:21:59,Bragg237,eduroam,5c:a6:2d:1e:09:0c,-56,5680
+09:21:59,Bragg237,,ac:3a:67:08:28:26,-79,2412
+09:21:59,Bragg237,,5c:a6:2d:af:8f:69,-79,5260
+09:21:59,Bragg237,UoL-Guest,5c:a6:2d:1e:09:0b,-56,5680
+09:21:59,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:68,-79,5260
+09:21:59,Bragg237,,5c:a6:2d:1e:09:0e,-59,5680
+09:21:59,Bragg237,UoL-Guest,ac:3a:67:08:28:24,-80,2412
+09:21:59,Bragg237,eduroam,ac:3a:67:08:28:23,-80,2412
+09:21:59,Bragg237,govroam,5c:a6:2d:ce:b5:c0,-75,2437
+09:21:59,Bragg237,IoT,ac:3a:67:08:28:22,-80,2412
+09:21:59,Bragg237,UoL-Guest,5c:a6:2d:af:8f:64,-77,2412
+09:21:59,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:67,-78,2412
+09:21:59,Bragg237,govroam,ac:3a:67:08:28:20,-80,2412
+09:21:59,Bragg237,,5c:a6:2d:af:8f:66,-78,2412
+09:21:59,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:c4,-75,2437
+09:21:59,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:0a,-83,5260
+09:21:59,Bragg237,eduroam,5c:a6:2d:ce:b5:c3,-76,2437
+09:21:59,Bragg237,govroam,5c:a6:2d:af:8f:60,-78,2412
+09:21:59,Bragg237,eduroam,5c:a6:2d:af:8f:63,-76,2412
+09:21:59,Bragg237,IoT,5c:a6:2d:af:8f:62,-77,2412
+09:21:59,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a7,-60,2437
+09:21:59,Bragg237,govroam,5c:a6:2d:45:db:8f,-79,5620
+09:21:59,Bragg237,UoL-Guest,5c:a6:2d:af:90:a4,-61,2437
+09:21:59,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a8,-51,5540
+09:21:59,Bragg237,,5c:a6:2d:af:90:a9,-52,5540
+09:21:59,Bragg237,govroam,5c:a6:2d:86:6c:c0,-73,2462
+09:21:59,Bragg237,IoT,5c:a6:2d:86:6c:c2,-73,2462
+09:21:59,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c7,-74,2462
+09:21:59,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c8,-80,5600
+09:21:59,Bragg237,,5c:a6:2d:86:6c:c9,-83,5600
+09:21:59,Bragg237,eduroam,5c:a6:2d:86:6c:c3,-73,2462
+09:21:59,Bragg237,,5c:a6:2d:ce:b5:09,-84,5260
+09:21:59,Bragg237,UoL-Guest,5c:a6:2d:86:6c:c4,-73,2462
+09:21:59,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:08,-84,5260
+09:21:59,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:07,-81,2462
+09:21:59,Bragg237,,5c:a6:2d:ce:b5:06,-81,2462
+09:21:59,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:04,-77,2437
+09:21:59,Bragg237,IoT,5c:a6:2d:af:90:a2,-61,2437
+09:21:59,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:08,-84,5580
+09:21:59,Bragg237,eduroam,5c:a6:2d:af:90:a3,-61,2437
+09:21:59,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:07,-77,2437
+09:21:59,Bragg237,govroam,5c:a6:2d:af:90:a0,-61,2437
+09:21:59,Bragg237,,5c:a6:2d:ce:bf:09,-84,5580
+09:21:59,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:25:c7,-85,2462
+09:21:59,Bragg237,UoL-Guest,5c:a6:2d:af:90:ab,-51,5540
+09:21:59,Bragg237,eduroam,5c:a6:2d:af:90:ac,-51,5540
+09:21:59,Bragg237,eduroam-setup,5c:a6:2d:af:90:aa,-51,5540
+09:21:59,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:0b,-85,5580
+09:21:59,Bragg237,eduroam-setup,5c:a6:2d:ce:bf:0a,-84,5580
+09:21:59,Bragg237,eduroam-setup,5c:a6:2d:45:db:8a,-79,5620
+09:21:59,Bragg237,eduroam-setup,5c:a6:2d:86:6c:ca,-80,5600
+09:21:59,Bragg237,UoL-Guest,5c:a6:2d:86:6c:cb,-77,5600
+09:21:59,Bragg237,eduroam,5c:a6:2d:45:db:8c,-79,5620
+09:21:59,Bragg237,UoL-Guest,5c:a6:2d:45:db:8b,-79,5620
+09:21:59,Bragg237,eduroam,5c:a6:2d:86:6c:cc,-77,5600
+09:21:59,Bragg237,,5c:a6:2d:86:6c:ce,-78,5600
+09:21:59,Bragg237,govroam,5c:a6:2d:86:6c:cf,-79,5600
+09:21:59,Bragg237,govroam,5c:a6:2d:af:8f:8f,-81,5260
+09:21:59,Bragg237,eduroam,5c:a6:2d:ce:bf:0c,-85,5580
+09:21:59,Bragg237,govroam,5c:a6:2d:ce:bf:0f,-82,5580
+09:21:59,Bragg237,,5c:a6:2d:ce:bf:0e,-83,5580
+09:21:59,Bragg237,UoL-Guest,5c:a6:2d:af:8f:8b,-79,5260
+09:21:59,Bragg237,,5c:a6:2d:af:8f:8e,-81,5260
+09:22:01,Bragg237,,5c:a6:2d:af:8f:6e,-85,5260
+09:22:01,Bragg237,eduroam-setup,ac:3a:67:07:fb:0a,-93,5320
+09:22:01,Bragg237,eduroam,ac:3a:67:07:fb:0c,-86,5320
+09:22:01,Bragg237,govroam,5c:a6:2d:af:8f:6f,-78,5260
+09:22:01,Bragg237,UoL-Guest,ac:3a:67:07:fb:0b,-87,5320
+09:22:01,Bragg237,eduroam-setup,5c:a6:2d:af:8f:6a,-79,5260
+09:22:01,Bragg237,,ac:3a:67:07:fb:0e,-87,5320
+09:22:01,Bragg237,eduroam,5c:a6:2d:af:8f:6c,-77,5260
+09:22:01,Bragg237,UoL-Guest,5c:a6:2d:af:8f:6b,-79,5260
+09:22:01,Bragg237,govroam,ac:3a:67:07:fb:0f,-87,5320
+09:22:01,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:84,-88,2462
+09:22:01,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:07,-56,2462
+09:22:01,Bragg237,,5c:a6:2d:1e:09:06,-58,2462
+09:22:01,Bragg237,,5c:a6:2d:1e:09:09,-56,5680
+09:22:01,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:08,-52,5680
+09:22:01,Bragg237,govroam,5c:a6:2d:86:6e:00,-84,2462
+09:22:01,Bragg237,govroam,5c:a6:2d:ce:ac:80,-91,2462
+09:22:01,Bragg237,,5c:a6:2d:86:6e:06,-85,2462
+09:22:01,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:6b,-44,5320
+09:22:01,Bragg237,,5c:a6:2d:86:6e:09,-89,5620
+09:22:01,Bragg237,eduroam-setup,5c:a6:2d:ce:ac:6a,-46,5320
+09:22:01,Bragg237,govroam,5c:a6:2d:1e:09:00,-56,2462
+09:22:01,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6e:08,-88,5620
+09:22:01,Bragg237,eduroam,5c:a6:2d:1e:09:03,-56,2462
+09:22:01,Bragg237,eduroam,5c:a6:2d:86:6e:03,-84,2462
+09:22:01,Bragg237,,5c:a6:2d:86:6a:49,-85,5180
+09:22:01,Bragg237,eduroam,5c:a6:2d:ce:ac:6c,-44,5320
+09:22:01,Bragg237,IoT,5c:a6:2d:1e:09:02,-56,2462
+09:22:01,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6a:48,-81,5180
+09:22:01,Bragg237,govroam,5c:a6:2d:ce:ac:6f,-44,5320
+09:22:01,Bragg237,,5c:a6:2d:ce:ac:6e,-46,5320
+09:22:01,Bragg237,UoL-Guest,5c:a6:2d:1e:09:04,-56,2462
+09:22:01,Bragg237,govroam,5c:a6:2d:ce:b5:cf,-78,5540
+09:22:01,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:87,-80,2437
+09:22:01,Bragg237,,5c:a6:2d:af:8f:86,-81,2437
+09:22:01,Bragg237,,5c:a6:2d:af:8f:89,-87,5260
+09:22:01,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:88,-81,5260
+09:22:01,Bragg237,UoL-Guest,5c:a6:2d:af:8f:84,-79,2437
+09:22:01,Bragg237,govroam,ac:3a:67:08:28:2f,-85,5200
+09:22:01,Bragg237,eduroam,ac:3a:67:08:28:2c,-85,5200
+09:22:01,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:68,-44,5320
+09:22:01,Bragg237,UoL-Guest,ac:3a:67:08:28:2b,-85,5200
+09:22:01,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:67,-55,2412
+09:22:01,Bragg237,eduroam-setup,ac:3a:67:08:28:2a,-85,5200
+09:22:01,Bragg237,,5c:a6:2d:ce:ac:69,-48,5320
+09:22:01,Bragg237,govroam,5c:a6:2d:45:db:80,-79,2412
+09:22:01,Bragg237,eduroam,5c:a6:2d:45:db:83,-78,2412
+09:22:01,Bragg237,eduroam-setup,5c:a6:2d:86:6a:4a,-82,5180
+09:22:01,Bragg237,IoT,5c:a6:2d:45:db:82,-79,2412
+09:22:01,Bragg237,eduroam,5c:a6:2d:ce:b5:cc,-79,5540
+09:22:01,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:cb,-78,5540
+09:22:01,Bragg237,UoL-Guest,5c:a6:2d:45:db:84,-78,2412
+09:22:01,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:ca,-78,5540
+09:22:01,Bragg237,govroam,5c:a6:2d:af:90:af,-45,5540
+09:22:01,Bragg237,govroam,5c:a6:2d:ce:ac:60,-54,2412
+09:22:01,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:45:db:87,-78,2412
+09:22:01,Bragg237,,5c:a6:2d:45:db:86,-78,2412
+09:22:01,Bragg237,IoT,5c:a6:2d:ce:ac:62,-53,2412
+09:22:01,Bragg237,eduroam,5c:a6:2d:86:6a:4c,-82,5180
+09:22:01,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:45:db:88,-77,5620
+09:22:01,Bragg237,UoL-Guest,5c:a6:2d:86:6a:4b,-82,5180
+09:22:01,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:64,-54,2412
+09:22:01,Bragg237,eduroam,5c:a6:2d:86:6e:0c,-87,5620
+09:22:01,Bragg237,eduroam,5c:a6:2d:ce:ac:63,-55,2412
+09:22:01,Bragg237,UoL-Guest,5c:a6:2d:86:6e:0b,-88,5620
+09:22:01,Bragg237,,5c:a6:2d:ce:ac:66,-55,2412
+09:22:01,Bragg237,govroam,5c:a6:2d:86:6a:4f,-82,5180
+09:22:01,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c8,-78,5540
+09:22:01,Bragg237,,5c:a6:2d:ce:b5:0e,-84,5260
+09:22:01,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c7,-76,2437
+09:22:01,Bragg237,,5c:a6:2d:ce:b5:c6,-76,2437
+09:22:01,Bragg237,eduroam,5c:a6:2d:ce:b5:0c,-84,5260
+09:22:01,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:0b,-84,5260
+09:22:01,Bragg237,govroam,5c:a6:2d:ce:b5:0f,-84,5260
+09:22:01,Bragg237,govroam,5c:a6:2d:1e:09:0f,-52,5680
+09:22:01,Bragg237,,ac:3a:67:08:28:29,-85,5200
+09:22:01,Bragg237,eduroam-setup,5c:a6:2d:1e:09:0a,-52,5680
+09:22:01,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:28,-84,5200
+09:22:01,Bragg237,,ac:3a:67:08:25:ce,-93,5680
+09:22:01,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:27,-75,2412
+09:22:01,Bragg237,govroam,ac:3a:67:08:25:cf,-93,5680
+09:22:01,Bragg237,eduroam,5c:a6:2d:1e:09:0c,-52,5680
+09:22:01,Bragg237,,ac:3a:67:08:28:26,-75,2412
+09:22:01,Bragg237,,5c:a6:2d:af:8f:69,-79,5260
+09:22:01,Bragg237,eduroam,ac:3a:67:08:25:cc,-92,5680
+09:22:01,Bragg237,UoL-Guest,5c:a6:2d:1e:09:0b,-52,5680
+09:22:01,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:68,-79,5260
+09:22:01,Bragg237,,5c:a6:2d:1e:09:0e,-52,5680
+09:22:01,Bragg237,UoL-Guest,ac:3a:67:08:28:24,-75,2412
+09:22:01,Bragg237,eduroam,ac:3a:67:08:28:23,-75,2412
+09:22:01,Bragg237,IoT,ac:3a:67:08:28:22,-75,2412
+09:22:01,Bragg237,govroam,5c:a6:2d:ce:b5:c0,-76,2437
+09:22:01,Bragg237,UoL-Guest,5c:a6:2d:af:8f:64,-72,2412
+09:22:01,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:67,-72,2412
+09:22:01,Bragg237,govroam,ac:3a:67:08:28:20,-75,2412
+09:22:01,Bragg237,,5c:a6:2d:af:8f:66,-74,2412
+09:22:01,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:c4,-75,2437
+09:22:01,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:0a,-85,5260
+09:22:01,Bragg237,govroam,5c:a6:2d:af:8f:60,-70,2412
+09:22:01,Bragg237,eduroam,5c:a6:2d:ce:b5:c3,-75,2437
+09:22:01,Bragg237,eduroam,5c:a6:2d:af:8f:63,-72,2412
+09:22:01,Bragg237,IoT,5c:a6:2d:af:8f:62,-70,2412
+09:22:01,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a7,-55,2437
+09:22:01,Bragg237,govroam,5c:a6:2d:45:db:8f,-77,5620
+09:22:01,Bragg237,UoL-Guest,5c:a6:2d:af:90:a4,-55,2437
+09:22:01,Bragg237,govroam,5c:a6:2d:ce:bf:00,-77,2437
+09:22:01,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a8,-45,5540
+09:22:01,Bragg237,,5c:a6:2d:af:90:a9,-50,5540
+09:22:01,Bragg237,IoT,5c:a6:2d:86:6c:c2,-80,2462
+09:22:01,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c7,-82,2462
+09:22:01,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:04,-78,2462
+09:22:01,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c8,-81,5600
+09:22:01,Bragg237,eduroam,5c:a6:2d:ce:b5:03,-78,2462
+09:22:01,Bragg237,,5c:a6:2d:86:6c:c9,-81,5600
+09:22:01,Bragg237,IoT,5c:a6:2d:ce:b5:02,-79,2462
+09:22:01,Bragg237,,5c:a6:2d:ce:b5:09,-87,5260
+09:22:01,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:08,-82,5260
+09:22:01,Bragg237,UoL-Guest,5c:a6:2d:86:6c:c4,-82,2462
+09:22:01,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:07,-78,2462
+09:22:01,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:04,-80,2437
+09:22:01,Bragg237,eduroam-setup,5c:a6:2d:ce:a3:ca,-91,5320
+09:22:01,Bragg237,,5c:a6:2d:ce:bf:06,-80,2437
+09:22:01,Bragg237,IoT,5c:a6:2d:af:90:a2,-55,2437
+09:22:01,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:08,-82,5580
+09:22:01,Bragg237,eduroam,5c:a6:2d:af:90:a3,-55,2437
+09:22:01,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:07,-80,2437
+09:22:01,Bragg237,,5c:a6:2d:b5:ca:e6,-91,2437
+09:22:01,Bragg237,govroam,5c:a6:2d:af:90:a0,-55,2437
+09:22:01,Bragg237,,5c:a6:2d:ce:bf:09,-82,5580
+09:22:01,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:25:c7,-83,2462
+09:22:01,Bragg237,eduroam,ac:3a:67:08:25:c3,-84,2462
+09:22:01,Bragg237,UoL-Guest,ac:3a:67:08:25:c4,-83,2462
+09:22:01,Bragg237,UoL-Guest,5c:a6:2d:af:90:ab,-44,5540
+09:22:01,Bragg237,eduroam,5c:a6:2d:af:90:ac,-44,5540
+09:22:01,Bragg237,govroam,5c:a6:2d:ce:b5:00,-80,2462
+09:22:01,Bragg237,eduroam-setup,5c:a6:2d:af:90:aa,-45,5540
+09:22:01,Bragg237,,5c:a6:2d:ce:a3:c9,-92,5320
+09:22:01,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:0b,-81,5580
+09:22:01,Bragg237,eduroam-setup,5c:a6:2d:ce:bf:0a,-81,5580
+09:22:01,Bragg237,eduroam-setup,5c:a6:2d:45:db:8a,-77,5620
+09:22:01,Bragg237,eduroam-setup,5c:a6:2d:86:6c:ca,-80,5600
+09:22:01,Bragg237,UoL-Guest,5c:a6:2d:86:6c:cb,-80,5600
+09:22:01,Bragg237,eduroam,5c:a6:2d:45:db:8c,-77,5620
+09:22:01,Bragg237,UoL-Guest,5c:a6:2d:45:db:8b,-77,5620
+09:22:01,Bragg237,eduroam,5c:a6:2d:86:6c:cc,-80,5600
+09:22:01,Bragg237,,5c:a6:2d:86:6c:ce,-79,5600
+09:22:01,Bragg237,govroam,5c:a6:2d:86:6c:cf,-80,5600
+09:22:01,Bragg237,govroam,5c:a6:2d:af:8f:8f,-75,5260
+09:22:01,Bragg237,eduroam,5c:a6:2d:ce:bf:0c,-80,5580
+09:22:01,Bragg237,eduroam-setup,5c:a6:2d:af:91:ca,-93,5580
+09:22:01,Bragg237,govroam,5c:a6:2d:ce:bf:0f,-81,5580
+09:22:01,Bragg237,,5c:a6:2d:ce:bf:0e,-81,5580
+09:22:01,Bragg237,eduroam,5c:a6:2d:af:8f:8c,-75,5260
+09:22:01,Bragg237,UoL-Guest,5c:a6:2d:af:8f:8b,-75,5260
+09:22:01,Bragg237,,5c:a6:2d:af:8f:8e,-80,5260
+09:22:01,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:07:fb:08,-93,5320
+09:22:01,Bragg237,eduroam-setup,5c:a6:2d:af:8f:8a,-81,5260
+09:22:01,Bragg237,IoT,5c:a6:2d:86:6a:22,-91,2437
+09:22:03,Bragg237,,5c:a6:2d:af:8f:6e,-70,5260
+09:22:03,Bragg237,eduroam-setup,ac:3a:67:07:fb:0a,-78,5320
+09:22:03,Bragg237,eduroam,ac:3a:67:07:fb:0c,-78,5320
+09:22:03,Bragg237,govroam,5c:a6:2d:af:8f:6f,-69,5260
+09:22:03,Bragg237,UoL-Guest,ac:3a:67:07:fb:0b,-78,5320
+09:22:03,Bragg237,eduroam-setup,5c:a6:2d:af:8f:6a,-69,5260
+09:22:03,Bragg237,,ac:3a:67:07:fb:0e,-86,5320
+09:22:03,Bragg237,eduroam,5c:a6:2d:af:8f:6c,-69,5260
+09:22:03,Bragg237,UoL-Guest,5c:a6:2d:af:8f:6b,-69,5260
+09:22:03,Bragg237,govroam,ac:3a:67:07:fb:0f,-78,5320
+09:22:03,Bragg237,eduroam,5c:a6:2d:ce:ac:83,-85,2462
+09:22:03,Bragg237,,5c:a6:2d:ce:ac:86,-88,2462
+09:22:03,Bragg237,govroam,5c:a6:2d:86:6a:2f,-92,5540
+09:22:03,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:88,-89,5320
+09:22:03,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:87,-85,2462
+09:22:03,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:07,-57,2462
+09:22:03,Bragg237,,5c:a6:2d:1e:09:06,-57,2462
+09:22:03,Bragg237,,5c:a6:2d:1e:09:09,-53,5680
+09:22:03,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:1e:09:08,-49,5680
+09:22:03,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6e:07,-83,2462
+09:22:03,Bragg237,UoL-Guest,5c:a6:2d:86:6a:44,-79,2437
+09:22:03,Bragg237,,5c:a6:2d:86:6e:06,-82,2462
+09:22:03,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:6b,-53,5320
+09:22:03,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:91:c8,-92,5580
+09:22:03,Bragg237,eduroam-setup,5c:a6:2d:ce:ac:6a,-52,5320
+09:22:03,Bragg237,govroam,5c:a6:2d:1e:09:00,-57,2462
+09:22:03,Bragg237,eduroam,5c:a6:2d:1e:09:03,-57,2462
+09:22:03,Bragg237,eduroam,5c:a6:2d:ce:ac:6c,-53,5320
+09:22:03,Bragg237,IoT,5c:a6:2d:1e:09:02,-56,2462
+09:22:03,Bragg237,govroam,5c:a6:2d:ce:ac:6f,-54,5320
+09:22:03,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6a:47,-79,2437
+09:22:03,Bragg237,,5c:a6:2d:ce:ac:6e,-54,5320
+09:22:03,Bragg237,UoL-Guest,5c:a6:2d:1e:09:04,-57,2462
+09:22:03,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:87,-81,2437
+09:22:03,Bragg237,govroam,ac:3a:67:08:28:2f,-81,5200
+09:22:03,Bragg237,,ac:3a:67:08:28:2e,-82,5200
+09:22:03,Bragg237,eduroam,ac:3a:67:08:28:2c,-81,5200
+09:22:03,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:68,-54,5320
+09:22:03,Bragg237,UoL-Guest,ac:3a:67:08:28:2b,-81,5200
+09:22:03,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:ac:67,-57,2412
+09:22:03,Bragg237,eduroam-setup,ac:3a:67:08:28:2a,-82,5200
+09:22:03,Bragg237,,5c:a6:2d:ce:ac:69,-53,5320
+09:22:03,Bragg237,govroam,5c:a6:2d:45:db:80,-66,2412
+09:22:03,Bragg237,eduroam,5c:a6:2d:45:db:83,-66,2412
+09:22:03,Bragg237,IoT,5c:a6:2d:45:db:82,-67,2412
+09:22:03,Bragg237,eduroam,5c:a6:2d:ce:b5:cc,-85,5540
+09:22:03,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:cb,-85,5540
+09:22:03,Bragg237,UoL-Guest,5c:a6:2d:45:db:84,-66,2412
+09:22:03,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:ca,-86,5540
+09:22:03,Bragg237,govroam,5c:a6:2d:af:90:af,-41,5540
+09:22:03,Bragg237,govroam,5c:a6:2d:ce:ac:60,-58,2412
+09:22:03,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:45:db:87,-66,2412
+09:22:03,Bragg237,govroam,5c:a6:2d:86:6e:0f,-85,5620
+09:22:03,Bragg237,IoT,5c:a6:2d:ce:ac:62,-58,2412
+09:22:03,Bragg237,,5c:a6:2d:45:db:89,-69,5620
+09:22:03,Bragg237,eduroam,5c:a6:2d:86:6a:4c,-91,5180
+09:22:03,Bragg237,,5c:a6:2d:af:90:ae,-42,5540
+09:22:03,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:45:db:88,-69,5620
+09:22:03,Bragg237,UoL-Guest,5c:a6:2d:86:6a:4b,-90,5180
+09:22:03,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:64,-57,2412
+09:22:03,Bragg237,eduroam,5c:a6:2d:ce:ac:63,-58,2412
+09:22:03,Bragg237,govroam,5c:a6:2d:86:6a:4f,-91,5180
+09:22:03,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:c8,-84,5540
+09:22:03,Bragg237,eduroam,5c:a6:2d:ce:b5:0c,-73,5260
+09:22:03,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:0b,-73,5260
+09:22:03,Bragg237,,5c:a6:2d:ce:b5:c9,-85,5540
+09:22:03,Bragg237,govroam,5c:a6:2d:1e:09:0f,-49,5680
+09:22:03,Bragg237,,ac:3a:67:08:28:29,-83,5200
+09:22:03,Bragg237,eduroam-setup,5c:a6:2d:1e:09:0a,-49,5680
+09:22:03,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:28,-81,5200
+09:22:03,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:08:28:27,-78,2412
+09:22:03,Bragg237,eduroam,5c:a6:2d:1e:09:0c,-49,5680
+09:22:03,Bragg237,UoL-Guest,5c:a6:2d:1e:09:0b,-49,5680
+09:22:03,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:68,-69,5260
+09:22:03,Bragg237,,5c:a6:2d:1e:09:0e,-55,5680
+09:22:03,Bragg237,eduroam,ac:3a:67:08:28:23,-74,2412
+09:22:03,Bragg237,IoT,ac:3a:67:08:28:22,-75,2412
+09:22:03,Bragg237,UoL-Guest,5c:a6:2d:af:8f:64,-75,2412
+09:22:03,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:67,-75,2412
+09:22:03,Bragg237,eduroam-setup,5c:a6:2d:ce:b5:0a,-73,5260
+09:22:03,Bragg237,govroam,5c:a6:2d:af:8f:60,-74,2412
+09:22:03,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a7,-47,2437
+09:22:03,Bragg237,govroam,5c:a6:2d:45:db:8f,-69,5620
+09:22:03,Bragg237,UoL-Guest,5c:a6:2d:af:90:a4,-47,2437
+09:22:03,Bragg237,govroam,5c:a6:2d:ce:bf:00,-75,2437
+09:22:03,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:90:a8,-41,5540
+09:22:03,Bragg237,IoT,5c:a6:2d:ce:bf:02,-73,2437
+09:22:03,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c7,-77,2462
+09:22:03,Bragg237,UoL-Guest,5c:a6:2d:ce:b5:04,-72,2462
+09:22:03,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:c8,-87,5600
+09:22:03,Bragg237,eduroam,5c:a6:2d:ce:b5:03,-72,2462
+09:22:03,Bragg237,,5c:a6:2d:86:6c:c9,-88,5600
+09:22:03,Bragg237,IoT,5c:a6:2d:ce:b5:02,-73,2462
+09:22:03,Bragg237,,5c:a6:2d:ce:b5:09,-74,5260
+09:22:03,Bragg237,eduroam,5c:a6:2d:86:6c:c3,-78,2462
+09:22:03,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:08,-73,5260
+09:22:03,Bragg237,UoL-Guest,5c:a6:2d:86:6c:c4,-78,2462
+09:22:03,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b5:07,-73,2462
+09:22:03,Bragg237,,5c:a6:2d:ce:b5:06,-72,2462
+09:22:03,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:04,-74,2437
+09:22:03,Bragg237,UoL-Guest,5c:a6:2d:ce:a3:cb,-90,5320
+09:22:03,Bragg237,eduroam,5c:a6:2d:ce:a3:cc,-89,5320
+09:22:03,Bragg237,IoT,5c:a6:2d:af:90:a2,-47,2437
+09:22:03,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:08,-75,5580
+09:22:03,Bragg237,eduroam,5c:a6:2d:af:90:a3,-47,2437
+09:22:03,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:bf:07,-74,2437
+09:22:03,Bragg237,govroam,5c:a6:2d:af:90:a0,-47,2437
+09:22:03,Bragg237,,5c:a6:2d:ce:bf:09,-75,5580
+09:22:03,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6c:28,-89,5680
+09:22:03,Bragg237,UoL-Guest,5c:a6:2d:af:90:ab,-41,5540
+09:22:03,Bragg237,eduroam,5c:a6:2d:af:90:ac,-41,5540
+09:22:03,Bragg237,eduroam-setup,5c:a6:2d:af:90:aa,-41,5540
+09:22:03,Bragg237,UoL-Guest,5c:a6:2d:ce:bf:0b,-75,5580
+09:22:03,Bragg237,eduroam-setup,5c:a6:2d:ce:bf:0a,-75,5580
+09:22:03,Bragg237,eduroam-setup,5c:a6:2d:45:db:8a,-69,5620
+09:22:03,Bragg237,eduroam-setup,5c:a6:2d:86:6c:ca,-89,5600
+09:22:03,Bragg237,UoL-Guest,5c:a6:2d:86:6c:cb,-88,5600
+09:22:03,Bragg237,eduroam,5c:a6:2d:45:db:8c,-69,5620
+09:22:03,Bragg237,UoL-Guest,5c:a6:2d:45:db:8b,-69,5620
+09:22:03,Bragg237,,5c:a6:2d:ce:b4:c6,-90,2462
+09:22:03,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:ce:b4:c7,-90,2462
+09:22:03,Bragg237,UoL-Guest,5c:a6:2d:ce:b4:c4,-89,2462
+09:22:03,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:86:6d:07,-86,2462
+09:22:03,Bragg237,IoT,5c:a6:2d:86:6d:02,-86,2462
+09:22:03,Bragg237,eduroam,5c:a6:2d:86:6c:cc,-89,5600
+09:22:03,Bragg237,,5c:a6:2d:86:6c:ce,-87,5600
+09:22:03,Bragg237,eduroam,5c:a6:2d:86:6d:03,-85,2462
+09:22:03,Bragg237,govroam,5c:a6:2d:86:6c:cf,-87,5600
+09:22:03,Bragg237,WiFi Setup - University of Leeds,5c:a6:2d:af:8f:c7,-90,2412
+09:22:03,Bragg237,UoL-Guest,5c:a6:2d:af:91:cb,-89,5580
+09:22:03,Bragg237,eduroam,5c:a6:2d:ce:bf:0c,-75,5580
+09:22:03,Bragg237,govroam,5c:a6:2d:ce:bf:0f,-75,5580
+09:22:03,Bragg237,UoL-Guest,5c:a6:2d:af:8f:c4,-90,2412
+09:22:03,Bragg237,,5c:a6:2d:ce:bf:0e,-78,5580
+09:22:03,Bragg237,,5c:a6:2d:af:91:ce,-90,5580
+09:22:03,Bragg237,eduroam,5c:a6:2d:af:91:cc,-90,5580
+09:22:03,Bragg237,,ac:3a:67:07:fb:09,-81,5320
+09:22:03,Bragg237,govroam,5c:a6:2d:86:6c:2f,-93,5680
+09:22:03,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:07:fb:08,-78,5320
+09:22:03,Bragg237,UoL-Guest,ac:3a:67:07:fb:04,-75,2462
+09:22:03,Bragg237,WiFi Setup - University of Leeds,ac:3a:67:07:fb:07,-75,2462
+09:22:03,Bragg237,UoL-Guest,5c:a6:2d:ce:ac:8b,-88,5320
+09:22:03,Bragg237,eduroam-setup,5c:a6:2d:ce:ac:8a,-88,5320
+09:22:03,Bragg237,eduroam,5c:a6:2d:ce:ac:8c,-88,5320
+09:22:03,Bragg237,,5c:a6:2d:ce:ac:8e,-89,5320

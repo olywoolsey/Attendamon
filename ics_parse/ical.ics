@@ -1,0 +1,4663 @@
+BEGIN:VCALENDAR
+PRODID:-//Eveoh//Eveoh iCalExporter 1.3//EN
+VERSION:2.0
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-TIMEZONE:Europe/London
+X-WR-CALNAME:University of Leeds - Personal timetable: Baran Dennis [sc22
+ hbd]
+X-WR-CALDESC:University of Leeds - Personal timetable: Baran Dennis [sc22
+ hbd]
+BEGIN:VTIMEZONE
+TZID:Europe/London
+LAST-MODIFIED:20220816T024022Z
+TZURL:http://tzurl.org/zoneinfo-outlook/Europe/London
+X-LIC-LOCATION:Europe/London
+BEGIN:DAYLIGHT
+TZNAME:BST
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+DTSTART:19700329T000000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZNAME:GMT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+DTSTART:19701025T010000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251117T100000
+DTEND;TZID=Europe/London:20251117T110000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 1/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACDB63-2025-W47-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251117T130000
+DTEND;TZID=Europe/London:20251117T140000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 1/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AC4DCB-2025-W47-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251117T160000
+DTEND;TZID=Europe/London:20251117T170000
+SUMMARY:COMP377101 - COMP377101/LEC 2/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE00F-2025-W47-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP377101\n\n
+ Module Name: User Adap Int Systems\n\nLocation(s):\nChemistry LT A (2.15
+ ): https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-lt-a-
+ 2-15\n\nStaff member(s): Prof Vania Dimitrova\n\nRecording status (appli
+ es to on-campus teaching only): Recording\n\nThis appointment is managed
+  by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251117T170000
+DTEND;TZID=Europe/London:20251117T180000
+SUMMARY:COMP321101 - COMP321101/LEC 1/01 <08-11\, 13-16\, 18>
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AC3941-2025-W47-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP321101\n\n
+ Module Name: Distributed Systems\n\nLocation(s):\nChemistry LT A (2.15):
+  https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-lt-a-2-
+ 15\n\nStaff member(s): Prof Karim Djemame\n\nRecording status (applies t
+ o on-campus teaching only): Recording\n\nThis appointment is managed by 
+ MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251118T150000
+DTEND;TZID=Europe/London:20251118T160000
+SUMMARY:COMP391101 - COMP391101/LEC 1/01
+LOCATION:Conference Auditorium 2 (GM.01)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACA1A7-2025-W47-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP391101\n\n
+ Module Name: Secure Computing\n\nLocation(s):\nConference Auditorium 2 (
+ GM.01): https://students.leeds.ac.uk/buildings-and-rooms/3450/conference
+ -auditorium-2-gm-01\n\nStaff member(s): Prof Arshad Jhumkha\n\nRecording
+  status (applies to on-campus teaching only): Recording\n\nThis appointm
+ ent is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:
+ 36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251118T160000
+DTEND;TZID=Europe/London:20251118T170000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 2/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACDB69-2025-W47-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251119T090000
+DTEND;TZID=Europe/London:20251119T110000
+SUMMARY:COMP381101 - COMP381101/LAB 1/02
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD75D7-2025-W47-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP381101\n
+ \nModule Name: Computer Graphics\n\nLocation(s):\nWilliam Bragg Computin
+ g UG teaching lab (2.05)\n\nStaff member(s): Dr Markus Billeter\n\nRecor
+ ding status (applies to on-campus teaching only): Not Recording\n\nThis 
+ appointment is managed by MyTimetable.\n\nLast synchronised on 2026-02-0
+ 7 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251119T110000
+DTEND;TZID=Europe/London:20251119T120000
+SUMMARY:COMP391101 - COMP391101/LEC 2/01 <08-11\, 13-17>
+LOCATION:Michael Sadler RBLT (LG.X04)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8065-2025-W47-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP391101\n\n
+ Module Name: Secure Computing\n\nLocation(s):\nMichael Sadler RBLT (LG.X
+ 04): https://students.leeds.ac.uk/buildings-and-rooms/3519/michael-sadle
+ r-rblt-lg-x04\n\nStaff member(s): Prof Arshad Jhumkha\n\nRecording statu
+ s (applies to on-campus teaching only): Recording\n\nThis appointment is
+  managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+ 
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251119T130000
+DTEND;TZID=Europe/London:20251119T140000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 2/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AC4DD3-2025-W47-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251120T090000
+DTEND;TZID=Europe/London:20251120T110000
+SUMMARY:COMP381101 - COMP381101/LEC 1/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD3149-2025-W47-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP381101\n\n
+ Module Name: Computer Graphics\n\nLocation(s):\nChemistry LT A (2.15): h
+ ttps://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-lt-a-2-15
+ \n\nStaff member(s): Dr Markus Billeter\n\nRecording status (applies to 
+ on-campus teaching only): Recording\n\nThis appointment is managed by My
+ Timetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251120T160000
+DTEND;TZID=Europe/London:20251120T170000
+SUMMARY:COMP321101 - COMP321101/LEC 2/01 <08-17>
+LOCATION:Michael Sadler RBLT (LG.X04)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD5E4B-2025-W47-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP321101\n\n
+ Module Name: Distributed Systems\n\nLocation(s):\nMichael Sadler RBLT (L
+ G.X04): https://students.leeds.ac.uk/buildings-and-rooms/3519/michael-sa
+ dler-rblt-lg-x04\n\nStaff member(s): Prof Karim Djemame\n\nRecording sta
+ tus (applies to on-campus teaching only): Recording\n\nThis appointment 
+ is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 G
+ MT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251121T090000
+DTEND;TZID=Europe/London:20251121T110000
+SUMMARY:COMP321101 - COMP3211/3611/3911/LAB 1/04 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2C5-2025-W47-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP321101\n
+ \nModule Name: Distributed Systems\n\nLocation(s):\nWilliam Bragg Comput
+ ing UG teaching lab (2.05)\n\nStaff member(s): Prof Arshad Jhumkha\, Pro
+ f Karim Djemame\n\nRecording status (applies to on-campus teaching only)
+ : Not Recording\n\nThis appointment is managed by MyTimetable.\n\nLast s
+ ynchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251121T090000
+DTEND;TZID=Europe/London:20251121T110000
+SUMMARY:COMP391101 - COMP3211/3611/3911/LAB 1/04 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2C1-2025-W47-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP391101\n
+ \nModule Name: Secure Computing\n\nLocation(s):\nWilliam Bragg Computing
+  UG teaching lab (2.05)\n\nStaff member(s): Prof Arshad Jhumkha\, Prof K
+ arim Djemame\n\nRecording status (applies to on-campus teaching only): N
+ ot Recording\n\nThis appointment is managed by MyTimetable.\n\nLast sync
+ hronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251121T140000
+DTEND;TZID=Europe/London:20251121T150000
+SUMMARY:COMP377101 - COMP377101/LEC 1/01
+LOCATION:Conference Auditorium 2 (GM.01)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD3973-2025-W47-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP377101\n\n
+ Module Name: User Adap Int Systems\n\nLocation(s):\nConference Auditoriu
+ m 2 (GM.01): https://students.leeds.ac.uk/buildings-and-rooms/3450/confe
+ rence-auditorium-2-gm-01\n\nStaff member(s): Prof Vania Dimitrova\n\nRec
+ ording status (applies to on-campus teaching only): Recording\n\nThis ap
+ pointment is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 
+ at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251124T100000
+DTEND;TZID=Europe/London:20251124T110000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 1/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACDB63-2025-W48-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251124T130000
+DTEND;TZID=Europe/London:20251124T140000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 1/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AC4DCB-2025-W48-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251124T160000
+DTEND;TZID=Europe/London:20251124T170000
+SUMMARY:COMP377101 - COMP377101/LEC 2/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE00F-2025-W48-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP377101\n\n
+ Module Name: User Adap Int Systems\n\nLocation(s):\nChemistry LT A (2.15
+ ): https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-lt-a-
+ 2-15\n\nStaff member(s): Prof Vania Dimitrova\n\nRecording status (appli
+ es to on-campus teaching only): Recording\n\nThis appointment is managed
+  by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251124T170000
+DTEND;TZID=Europe/London:20251124T180000
+SUMMARY:COMP321101 - COMP321101/LEC 1/01 <08-11\, 13-16\, 18>
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AC3941-2025-W48-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP321101\n\n
+ Module Name: Distributed Systems\n\nLocation(s):\nChemistry LT A (2.15):
+  https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-lt-a-2-
+ 15\n\nStaff member(s): Prof Karim Djemame\n\nRecording status (applies t
+ o on-campus teaching only): Recording\n\nThis appointment is managed by 
+ MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251125T150000
+DTEND;TZID=Europe/London:20251125T160000
+SUMMARY:COMP391101 - COMP391101/LEC 1/01
+LOCATION:Conference Auditorium 2 (GM.01)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACA1A7-2025-W48-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP391101\n\n
+ Module Name: Secure Computing\n\nLocation(s):\nConference Auditorium 2 (
+ GM.01): https://students.leeds.ac.uk/buildings-and-rooms/3450/conference
+ -auditorium-2-gm-01\n\nStaff member(s): Prof Arshad Jhumkha\n\nRecording
+  status (applies to on-campus teaching only): Recording\n\nThis appointm
+ ent is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:
+ 36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251125T160000
+DTEND;TZID=Europe/London:20251125T170000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 2/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACDB69-2025-W48-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251126T090000
+DTEND;TZID=Europe/London:20251126T110000
+SUMMARY:COMP381101 - COMP381101/LAB 1/02
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD75D7-2025-W48-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP381101\n
+ \nModule Name: Computer Graphics\n\nLocation(s):\nWilliam Bragg Computin
+ g UG teaching lab (2.05)\n\nStaff member(s): Dr Markus Billeter\n\nRecor
+ ding status (applies to on-campus teaching only): Not Recording\n\nThis 
+ appointment is managed by MyTimetable.\n\nLast synchronised on 2026-02-0
+ 7 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251126T110000
+DTEND;TZID=Europe/London:20251126T120000
+SUMMARY:COMP391101 - COMP391101/LEC 2/01 <08-11\, 13-17>
+LOCATION:Michael Sadler RBLT (LG.X04)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8065-2025-W48-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP391101\n\n
+ Module Name: Secure Computing\n\nLocation(s):\nMichael Sadler RBLT (LG.X
+ 04): https://students.leeds.ac.uk/buildings-and-rooms/3519/michael-sadle
+ r-rblt-lg-x04\n\nStaff member(s): Prof Arshad Jhumkha\n\nRecording statu
+ s (applies to on-campus teaching only): Recording\n\nThis appointment is
+  managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+ 
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251126T130000
+DTEND;TZID=Europe/London:20251126T140000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 2/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AC4DD3-2025-W48-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251127T090000
+DTEND;TZID=Europe/London:20251127T110000
+SUMMARY:COMP381101 - COMP381101/LEC 1/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD3149-2025-W48-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP381101\n\n
+ Module Name: Computer Graphics\n\nLocation(s):\nChemistry LT A (2.15): h
+ ttps://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-lt-a-2-15
+ \n\nStaff member(s): Dr Markus Billeter\n\nRecording status (applies to 
+ on-campus teaching only): Recording\n\nThis appointment is managed by My
+ Timetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251127T160000
+DTEND;TZID=Europe/London:20251127T170000
+SUMMARY:COMP321101 - COMP321101/LEC 2/01 <08-17>
+LOCATION:Michael Sadler RBLT (LG.X04)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD5E4B-2025-W48-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP321101\n\n
+ Module Name: Distributed Systems\n\nLocation(s):\nMichael Sadler RBLT (L
+ G.X04): https://students.leeds.ac.uk/buildings-and-rooms/3519/michael-sa
+ dler-rblt-lg-x04\n\nStaff member(s): Prof Karim Djemame\n\nRecording sta
+ tus (applies to on-campus teaching only): Recording\n\nThis appointment 
+ is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 G
+ MT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251128T090000
+DTEND;TZID=Europe/London:20251128T110000
+SUMMARY:COMP321101 - COMP3211/3611/3911/LAB 1/04 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2C5-2025-W48-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP321101\n
+ \nModule Name: Distributed Systems\n\nLocation(s):\nWilliam Bragg Comput
+ ing UG teaching lab (2.05)\n\nStaff member(s): Prof Arshad Jhumkha\, Pro
+ f Karim Djemame\n\nRecording status (applies to on-campus teaching only)
+ : Not Recording\n\nThis appointment is managed by MyTimetable.\n\nLast s
+ ynchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251128T090000
+DTEND;TZID=Europe/London:20251128T110000
+SUMMARY:COMP391101 - COMP3211/3611/3911/LAB 1/04 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2C1-2025-W48-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP391101\n
+ \nModule Name: Secure Computing\n\nLocation(s):\nWilliam Bragg Computing
+  UG teaching lab (2.05)\n\nStaff member(s): Prof Arshad Jhumkha\, Prof K
+ arim Djemame\n\nRecording status (applies to on-campus teaching only): N
+ ot Recording\n\nThis appointment is managed by MyTimetable.\n\nLast sync
+ hronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251128T140000
+DTEND;TZID=Europe/London:20251128T150000
+SUMMARY:COMP377101 - COMP377101/LEC 1/01
+LOCATION:Conference Auditorium 2 (GM.01)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD3973-2025-W48-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP377101\n\n
+ Module Name: User Adap Int Systems\n\nLocation(s):\nConference Auditoriu
+ m 2 (GM.01): https://students.leeds.ac.uk/buildings-and-rooms/3450/confe
+ rence-auditorium-2-gm-01\n\nStaff member(s): Prof Vania Dimitrova\n\nRec
+ ording status (applies to on-campus teaching only): Recording\n\nThis ap
+ pointment is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 
+ at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251201T100000
+DTEND;TZID=Europe/London:20251201T110000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 1/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACDB63-2025-W49-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251201T130000
+DTEND;TZID=Europe/London:20251201T140000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 1/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AC4DCB-2025-W49-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251201T160000
+DTEND;TZID=Europe/London:20251201T170000
+SUMMARY:COMP377101 - COMP377101/LEC 2/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE00F-2025-W49-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP377101\n\n
+ Module Name: User Adap Int Systems\n\nLocation(s):\nChemistry LT A (2.15
+ ): https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-lt-a-
+ 2-15\n\nStaff member(s): Prof Vania Dimitrova\n\nRecording status (appli
+ es to on-campus teaching only): Recording\n\nThis appointment is managed
+  by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251201T170000
+DTEND;TZID=Europe/London:20251201T180000
+SUMMARY:COMP321101 - COMP321101/LEC 1/01 <17>
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AC3941-2025-W49-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: ONLINE - via TEAMS\n\nModule code: COM
+ P321101\n\nModule Name: Distributed Systems\n\nStaff member(s): Prof Kar
+ im Djemame\n\nRecording status (applies to on-campus teaching only): Rec
+ ording\n\nOnline Teams link: https://teams.microsoft.com/l/message/19:60
+ f8f4ee-1462-46d5-98a1-e2e742ea5eee_71316cba-cf0b-4b27-ae8f-9979c59b69cf@
+ unq.gbl.spaces/1764151292205?context=%7B%22contextType%22%3A%22chat%22%7
+ D\n\nThis appointment is managed by MyTimetable.\n\nLast synchronised on
+  2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251202T150000
+DTEND;TZID=Europe/London:20251202T160000
+SUMMARY:COMP391101 - COMP391101/LEC 1/01
+LOCATION:Conference Auditorium 2 (GM.01)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACA1A7-2025-W49-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP391101\n\n
+ Module Name: Secure Computing\n\nLocation(s):\nConference Auditorium 2 (
+ GM.01): https://students.leeds.ac.uk/buildings-and-rooms/3450/conference
+ -auditorium-2-gm-01\n\nStaff member(s): Prof Arshad Jhumkha\n\nRecording
+  status (applies to on-campus teaching only): Recording\n\nThis appointm
+ ent is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:
+ 36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251202T160000
+DTEND;TZID=Europe/London:20251202T170000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 2/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACDB69-2025-W49-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251203T090000
+DTEND;TZID=Europe/London:20251203T110000
+SUMMARY:COMP381101 - COMP381101/LAB 1/02
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD75D7-2025-W49-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP381101\n
+ \nModule Name: Computer Graphics\n\nLocation(s):\nWilliam Bragg Computin
+ g UG teaching lab (2.05)\n\nStaff member(s): Dr Markus Billeter\n\nRecor
+ ding status (applies to on-campus teaching only): Not Recording\n\nThis 
+ appointment is managed by MyTimetable.\n\nLast synchronised on 2026-02-0
+ 7 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251203T110000
+DTEND;TZID=Europe/London:20251203T120000
+SUMMARY:COMP391101 - COMP391101/LEC 2/01 <08-11\, 13-17>
+LOCATION:Michael Sadler RBLT (LG.X04)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8065-2025-W49-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP391101\n\n
+ Module Name: Secure Computing\n\nLocation(s):\nMichael Sadler RBLT (LG.X
+ 04): https://students.leeds.ac.uk/buildings-and-rooms/3519/michael-sadle
+ r-rblt-lg-x04\n\nStaff member(s): Prof Arshad Jhumkha\n\nRecording statu
+ s (applies to on-campus teaching only): Recording\n\nThis appointment is
+  managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+ 
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251203T130000
+DTEND;TZID=Europe/London:20251203T140000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 2/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AC4DD3-2025-W49-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251204T090000
+DTEND;TZID=Europe/London:20251204T110000
+SUMMARY:COMP381101 - COMP381101/LEC 1/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD3149-2025-W49-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP381101\n\n
+ Module Name: Computer Graphics\n\nLocation(s):\nChemistry LT A (2.15): h
+ ttps://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-lt-a-2-15
+ \n\nStaff member(s): Dr Markus Billeter\n\nRecording status (applies to 
+ on-campus teaching only): Recording\n\nThis appointment is managed by My
+ Timetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251204T160000
+DTEND;TZID=Europe/London:20251204T170000
+SUMMARY:COMP321101 - COMP321101/LEC 2/01 <08-17>
+LOCATION:Michael Sadler RBLT (LG.X04)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD5E4B-2025-W49-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP321101\n\n
+ Module Name: Distributed Systems\n\nLocation(s):\nMichael Sadler RBLT (L
+ G.X04): https://students.leeds.ac.uk/buildings-and-rooms/3519/michael-sa
+ dler-rblt-lg-x04\n\nStaff member(s): Prof Karim Djemame\n\nRecording sta
+ tus (applies to on-campus teaching only): Recording\n\nThis appointment 
+ is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 G
+ MT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251205T090000
+DTEND;TZID=Europe/London:20251205T110000
+SUMMARY:COMP321101 - COMP3211/3611/3911/LAB 1/04 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2C5-2025-W49-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP321101\n
+ \nModule Name: Distributed Systems\n\nLocation(s):\nWilliam Bragg Comput
+ ing UG teaching lab (2.05)\n\nStaff member(s): Prof Arshad Jhumkha\, Pro
+ f Karim Djemame\n\nRecording status (applies to on-campus teaching only)
+ : Not Recording\n\nThis appointment is managed by MyTimetable.\n\nLast s
+ ynchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251205T090000
+DTEND;TZID=Europe/London:20251205T110000
+SUMMARY:COMP391101 - COMP3211/3611/3911/LAB 1/04 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2C1-2025-W49-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP391101\n
+ \nModule Name: Secure Computing\n\nLocation(s):\nWilliam Bragg Computing
+  UG teaching lab (2.05)\n\nStaff member(s): Prof Arshad Jhumkha\, Prof K
+ arim Djemame\n\nRecording status (applies to on-campus teaching only): N
+ ot Recording\n\nThis appointment is managed by MyTimetable.\n\nLast sync
+ hronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251205T140000
+DTEND;TZID=Europe/London:20251205T150000
+SUMMARY:COMP377101 - COMP377101/LEC 1/01
+LOCATION:Conference Auditorium 2 (GM.01)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD3973-2025-W49-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP377101\n\n
+ Module Name: User Adap Int Systems\n\nLocation(s):\nConference Auditoriu
+ m 2 (GM.01): https://students.leeds.ac.uk/buildings-and-rooms/3450/confe
+ rence-auditorium-2-gm-01\n\nStaff member(s): Prof Vania Dimitrova\n\nRec
+ ording status (applies to on-campus teaching only): Recording\n\nThis ap
+ pointment is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 
+ at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251208T100000
+DTEND;TZID=Europe/London:20251208T110000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 1/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACDB63-2025-W50-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251208T130000
+DTEND;TZID=Europe/London:20251208T140000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 1/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AC4DCB-2025-W50-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251208T160000
+DTEND;TZID=Europe/London:20251208T170000
+SUMMARY:COMP377101 - COMP377101/LEC 2/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE00F-2025-W50-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP377101\n\n
+ Module Name: User Adap Int Systems\n\nLocation(s):\nChemistry LT A (2.15
+ ): https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-lt-a-
+ 2-15\n\nStaff member(s): Prof Vania Dimitrova\n\nRecording status (appli
+ es to on-campus teaching only): Recording\n\nThis appointment is managed
+  by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251208T170000
+DTEND;TZID=Europe/London:20251208T180000
+SUMMARY:COMP321101 - COMP321101/LEC 1/01 <08-11\, 13-16\, 18>
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AC3941-2025-W50-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP321101\n\n
+ Module Name: Distributed Systems\n\nLocation(s):\nChemistry LT A (2.15):
+  https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-lt-a-2-
+ 15\n\nStaff member(s): Prof Karim Djemame\n\nRecording status (applies t
+ o on-campus teaching only): Recording\n\nThis appointment is managed by 
+ MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251209T150000
+DTEND;TZID=Europe/London:20251209T160000
+SUMMARY:COMP391101 - COMP391101/LEC 1/01
+LOCATION:Conference Auditorium 2 (GM.01)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACA1A7-2025-W50-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP391101\n\n
+ Module Name: Secure Computing\n\nLocation(s):\nConference Auditorium 2 (
+ GM.01): https://students.leeds.ac.uk/buildings-and-rooms/3450/conference
+ -auditorium-2-gm-01\n\nStaff member(s): Prof Arshad Jhumkha\n\nRecording
+  status (applies to on-campus teaching only): Recording\n\nThis appointm
+ ent is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:
+ 36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251209T160000
+DTEND;TZID=Europe/London:20251209T170000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 2/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACDB69-2025-W50-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251210T090000
+DTEND;TZID=Europe/London:20251210T110000
+SUMMARY:COMP381101 - COMP381101/LAB 1/02
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD75D7-2025-W50-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP381101\n
+ \nModule Name: Computer Graphics\n\nLocation(s):\nWilliam Bragg Computin
+ g UG teaching lab (2.05)\n\nStaff member(s): Dr Markus Billeter\n\nRecor
+ ding status (applies to on-campus teaching only): Not Recording\n\nThis 
+ appointment is managed by MyTimetable.\n\nLast synchronised on 2026-02-0
+ 7 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251210T110000
+DTEND;TZID=Europe/London:20251210T120000
+SUMMARY:COMP391101 - COMP391101/LEC 2/01 <18>
+LOCATION:Conference Auditorium 2 (GM.01)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8065-2025-W50-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP391101\n\n
+ Module Name: Secure Computing\n\nLocation(s):\nConference Auditorium 2 (
+ GM.01): https://students.leeds.ac.uk/buildings-and-rooms/3450/conference
+ -auditorium-2-gm-01\n\nStaff member(s): Prof Arshad Jhumkha\n\nRecording
+  status (applies to on-campus teaching only): Recording\n\nThis appointm
+ ent is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:
+ 36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251210T130000
+DTEND;TZID=Europe/London:20251210T140000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 2/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AC4DD3-2025-W50-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251211T090000
+DTEND;TZID=Europe/London:20251211T110000
+SUMMARY:COMP381101 - COMP381101/LEC 1/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD3149-2025-W50-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP381101\n\n
+ Module Name: Computer Graphics\n\nLocation(s):\nChemistry LT A (2.15): h
+ ttps://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-lt-a-2-15
+ \n\nStaff member(s): Dr Markus Billeter\n\nRecording status (applies to 
+ on-campus teaching only): Recording\n\nThis appointment is managed by My
+ Timetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251211T160000
+DTEND;TZID=Europe/London:20251211T170000
+SUMMARY:COMP321101 - COMP321101/LEC 2/01 <18>
+LOCATION:Conference Auditorium 2 (GM.01)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD5E4B-2025-W50-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP321101\n\n
+ Module Name: Distributed Systems\n\nLocation(s):\nConference Auditorium 
+ 2 (GM.01): https://students.leeds.ac.uk/buildings-and-rooms/3450/confere
+ nce-auditorium-2-gm-01\n\nStaff member(s): Prof Karim Djemame\n\nRecordi
+ ng status (applies to on-campus teaching only): Recording\n\nThis appoin
+ tment is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 1
+ 9:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251212T090000
+DTEND;TZID=Europe/London:20251212T110000
+SUMMARY:COMP321101 - COMP3211/3611/3911/LAB 1/04 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2C5-2025-W50-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP321101\n
+ \nModule Name: Distributed Systems\n\nLocation(s):\nWilliam Bragg Comput
+ ing UG teaching lab (2.05)\n\nStaff member(s): Prof Arshad Jhumkha\, Pro
+ f Karim Djemame\n\nRecording status (applies to on-campus teaching only)
+ : Not Recording\n\nThis appointment is managed by MyTimetable.\n\nLast s
+ ynchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251212T090000
+DTEND;TZID=Europe/London:20251212T110000
+SUMMARY:COMP391101 - COMP3211/3611/3911/LAB 1/04 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2C1-2025-W50-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP391101\n
+ \nModule Name: Secure Computing\n\nLocation(s):\nWilliam Bragg Computing
+  UG teaching lab (2.05)\n\nStaff member(s): Prof Arshad Jhumkha\, Prof K
+ arim Djemame\n\nRecording status (applies to on-campus teaching only): N
+ ot Recording\n\nThis appointment is managed by MyTimetable.\n\nLast sync
+ hronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20251212T140000
+DTEND;TZID=Europe/London:20251212T150000
+SUMMARY:COMP377101 - COMP377101/LEC 1/01
+LOCATION:Conference Auditorium 2 (GM.01)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD3973-2025-W50-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP377101\n\n
+ Module Name: User Adap Int Systems\n\nLocation(s):\nConference Auditoriu
+ m 2 (GM.01): https://students.leeds.ac.uk/buildings-and-rooms/3450/confe
+ rence-auditorium-2-gm-01\n\nStaff member(s): Prof Vania Dimitrova\n\nRec
+ ording status (applies to on-campus teaching only): Recording\n\nThis ap
+ pointment is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 
+ at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260126T140000
+DTEND;TZID=Europe/London:20260126T150000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 3/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE6B1-2026-W05-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260127T100000
+DTEND;TZID=Europe/London:20260127T110000
+SUMMARY:COMP322101 - COMP322101/LEC 1/01
+LOCATION:Chemistry LT B (2.17)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD5581-2026-W05-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP322101\n\n
+ Module Name: Parallel Computation\n\nLocation(s):\nChemistry LT B (2.17)
+ : https://students.leeds.ac.uk/buildings-and-rooms/3431/chemistry-lt-b-2
+ -17\n\nStaff member(s): Dr David Head\n\nRecording status (applies to on
+ -campus teaching only): Recording\n\nThis appointment is managed by MyTi
+ metable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260127T120000
+DTEND;TZID=Europe/London:20260127T130000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 4/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACD093-2026-W05-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260127T130000
+DTEND;TZID=Europe/London:20260127T140000
+SUMMARY:COMP363101 - COMP363101/LEC 2/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB1-2026-W05-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260127T170000
+DTEND;TZID=Europe/London:20260127T180000
+SUMMARY:COMP393101 - COMP3931/3932/LEC 2/01 JA
+LOCATION:Conference Auditorium 1 (GM.03)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACFE93-2026-W05-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP393101\n\n
+ Module Name: Individual Project\n\nLocation(s):\nConference Auditorium 1
+  (GM.03): https://students.leeds.ac.uk/buildings-and-rooms/3449/conferen
+ ce-auditorium-1-gm-03\n\nStaff member(s): Dr Mark Walkley\n\nRecording s
+ tatus (applies to on-campus teaching only): Recording\n\nThis appointmen
+ t is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36
+  GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260128T090000
+DTEND;TZID=Europe/London:20260128T100000
+SUMMARY:COMP301101 - COMP301101/LEC 2/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD4A7F-2026-W05-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP301101\n\n
+ Module Name: Web Services and Web Data\n\nLocation(s):\nChemistry LT A (
+ 2.15): https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-l
+ t-a-2-15\n\nStaff member(s): Dr Mohammad Ammar Alsalka\n\nRecording stat
+ us (applies to on-campus teaching only): Recording\n\nThis appointment i
+ s managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GM
+ T
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260128T110000
+DTEND;TZID=Europe/London:20260128T120000
+SUMMARY:COMP363101 - COMP363101/LEC 3/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB3-2026-W05-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260128T130000
+DTEND;TZID=Europe/London:20260128T140000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 3/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACD08B-2026-W05-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260129T090000
+DTEND;TZID=Europe/London:20260129T100000
+SUMMARY:COMP363101 - COMP363101/LEC 1/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD5565-2026-W05-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260129T100000
+DTEND;TZID=Europe/London:20260129T110000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 4/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE6B7-2026-W05-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260129T130000
+DTEND;TZID=Europe/London:20260129T150000
+SUMMARY:COMP363101 - COMP363101/LAB 1/02
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACF609-2026-W05-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP363101\n
+ \nModule Name: Robotics\n\nLocation(s):\nWilliam Bragg Computing UG teac
+ hing lab (2.05)\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang
+ \n\nRecording status (applies to on-campus teaching only): Not Recording
+ \n\nThis appointment is managed by MyTimetable.\n\nLast synchronised on 
+ 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260129T150000
+DTEND;TZID=Europe/London:20260129T160000
+SUMMARY:COMP322101 - COMP322101/LEC 2/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD4679-2026-W05-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP322101\n\n
+ Module Name: Parallel Computation\n\nLocation(s):\nChemistry West Block 
+ LT F (G.74): https://students.leeds.ac.uk/buildings-and-rooms/3434/chemi
+ stry-west-block-lt-f-g-74\n\nStaff member(s): Dr David Head\n\nRecording
+  status (applies to on-campus teaching only): Recording\n\nThis appointm
+ ent is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:
+ 36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260130T090000
+DTEND;TZID=Europe/London:20260130T100000
+SUMMARY:COMP301101 - COMP301101/LEC 1/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD6223-2026-W05-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP301101\n\n
+ Module Name: Web Services and Web Data\n\nLocation(s):\nChemistry LT A (
+ 2.15): https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-l
+ t-a-2-15\n\nStaff member(s): Dr Mohammad Ammar Alsalka\n\nRecording stat
+ us (applies to on-campus teaching only): Recording\n\nThis appointment i
+ s managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GM
+ T
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260130T100000
+DTEND;TZID=Europe/London:20260130T110000
+SUMMARY:COMP363101 - COMP363101/LEC 4/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB5-2026-W05-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260130T130000
+DTEND;TZID=Europe/London:20260130T150000
+SUMMARY:COMP301101 - COMP3011/3221/LAB 1/02 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2A7-2026-W05-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP301101\n
+ \nModule Name: Web Services and Web Data\n\nLocation(s):\nWilliam Bragg 
+ Computing UG teaching lab (2.05)\n\nStaff member(s): Dr David Head\, Dr 
+ Mohammad Ammar Alsalka\n\nRecording status (applies to on-campus teachin
+ g only): Not Recording\n\nThis appointment is managed by MyTimetable.\n\
+ nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260130T130000
+DTEND;TZID=Europe/London:20260130T150000
+SUMMARY:COMP322101 - COMP3011/3221/LAB 1/02 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2A5-2026-W05-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP322101\n
+ \nModule Name: Parallel Computation\n\nLocation(s):\nWilliam Bragg Compu
+ ting UG teaching lab (2.05)\n\nStaff member(s): Dr David Head\, Dr Moham
+ mad Ammar Alsalka\n\nRecording status (applies to on-campus teaching onl
+ y): Not Recording\n\nThis appointment is managed by MyTimetable.\n\nLast
+  synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260202T140000
+DTEND;TZID=Europe/London:20260202T150000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 3/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE6B1-2026-W06-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260203T100000
+DTEND;TZID=Europe/London:20260203T110000
+SUMMARY:COMP322101 - COMP322101/LEC 1/01
+LOCATION:Chemistry LT B (2.17)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD5581-2026-W06-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP322101\n\n
+ Module Name: Parallel Computation\n\nLocation(s):\nChemistry LT B (2.17)
+ : https://students.leeds.ac.uk/buildings-and-rooms/3431/chemistry-lt-b-2
+ -17\n\nStaff member(s): Dr David Head\n\nRecording status (applies to on
+ -campus teaching only): Recording\n\nThis appointment is managed by MyTi
+ metable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260203T120000
+DTEND;TZID=Europe/London:20260203T130000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 4/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACD093-2026-W06-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260203T130000
+DTEND;TZID=Europe/London:20260203T140000
+SUMMARY:COMP363101 - COMP363101/LEC 2/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB1-2026-W06-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260203T170000
+DTEND;TZID=Europe/London:20260203T180000
+SUMMARY:COMP393101 - COMP3931/3932/LEC 2/01 JA
+LOCATION:Conference Auditorium 1 (GM.03)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACFE93-2026-W06-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP393101\n\n
+ Module Name: Individual Project\n\nLocation(s):\nConference Auditorium 1
+  (GM.03): https://students.leeds.ac.uk/buildings-and-rooms/3449/conferen
+ ce-auditorium-1-gm-03\n\nStaff member(s): Dr Mark Walkley\n\nRecording s
+ tatus (applies to on-campus teaching only): Recording\n\nThis appointmen
+ t is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36
+  GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260204T090000
+DTEND;TZID=Europe/London:20260204T100000
+SUMMARY:COMP301101 - COMP301101/LEC 2/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD4A7F-2026-W06-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP301101\n\n
+ Module Name: Web Services and Web Data\n\nLocation(s):\nChemistry LT A (
+ 2.15): https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-l
+ t-a-2-15\n\nStaff member(s): Dr Mohammad Ammar Alsalka\n\nRecording stat
+ us (applies to on-campus teaching only): Recording\n\nThis appointment i
+ s managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GM
+ T
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260204T110000
+DTEND;TZID=Europe/London:20260204T120000
+SUMMARY:COMP363101 - COMP363101/LEC 3/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB3-2026-W06-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260204T130000
+DTEND;TZID=Europe/London:20260204T140000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 3/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACD08B-2026-W06-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260205T090000
+DTEND;TZID=Europe/London:20260205T100000
+SUMMARY:COMP363101 - COMP363101/LEC 1/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD5565-2026-W06-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260205T100000
+DTEND;TZID=Europe/London:20260205T110000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 4/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE6B7-2026-W06-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260205T130000
+DTEND;TZID=Europe/London:20260205T150000
+SUMMARY:COMP363101 - COMP363101/LAB 1/02
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACF609-2026-W06-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP363101\n
+ \nModule Name: Robotics\n\nLocation(s):\nWilliam Bragg Computing UG teac
+ hing lab (2.05)\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang
+ \n\nRecording status (applies to on-campus teaching only): Not Recording
+ \n\nThis appointment is managed by MyTimetable.\n\nLast synchronised on 
+ 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260205T150000
+DTEND;TZID=Europe/London:20260205T160000
+SUMMARY:COMP322101 - COMP322101/LEC 2/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD4679-2026-W06-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP322101\n\n
+ Module Name: Parallel Computation\n\nLocation(s):\nChemistry West Block 
+ LT F (G.74): https://students.leeds.ac.uk/buildings-and-rooms/3434/chemi
+ stry-west-block-lt-f-g-74\n\nStaff member(s): Dr David Head\n\nRecording
+  status (applies to on-campus teaching only): Recording\n\nThis appointm
+ ent is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:
+ 36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260206T090000
+DTEND;TZID=Europe/London:20260206T100000
+SUMMARY:COMP301101 - COMP301101/LEC 1/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD6223-2026-W06-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP301101\n\n
+ Module Name: Web Services and Web Data\n\nLocation(s):\nChemistry LT A (
+ 2.15): https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-l
+ t-a-2-15\n\nStaff member(s): Dr Mohammad Ammar Alsalka\n\nRecording stat
+ us (applies to on-campus teaching only): Recording\n\nThis appointment i
+ s managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GM
+ T
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260206T100000
+DTEND;TZID=Europe/London:20260206T110000
+SUMMARY:COMP363101 - COMP363101/LEC 4/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB5-2026-W06-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260206T130000
+DTEND;TZID=Europe/London:20260206T150000
+SUMMARY:COMP301101 - COMP3011/3221/LAB 1/02 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2A7-2026-W06-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP301101\n
+ \nModule Name: Web Services and Web Data\n\nLocation(s):\nWilliam Bragg 
+ Computing UG teaching lab (2.05)\n\nStaff member(s): Dr David Head\, Dr 
+ Mohammad Ammar Alsalka\n\nRecording status (applies to on-campus teachin
+ g only): Not Recording\n\nThis appointment is managed by MyTimetable.\n\
+ nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260206T130000
+DTEND;TZID=Europe/London:20260206T150000
+SUMMARY:COMP322101 - COMP3011/3221/LAB 1/02 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2A5-2026-W06-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP322101\n
+ \nModule Name: Parallel Computation\n\nLocation(s):\nWilliam Bragg Compu
+ ting UG teaching lab (2.05)\n\nStaff member(s): Dr David Head\, Dr Moham
+ mad Ammar Alsalka\n\nRecording status (applies to on-campus teaching onl
+ y): Not Recording\n\nThis appointment is managed by MyTimetable.\n\nLast
+  synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260209T140000
+DTEND;TZID=Europe/London:20260209T150000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 3/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE6B1-2026-W07-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260210T100000
+DTEND;TZID=Europe/London:20260210T110000
+SUMMARY:COMP322101 - COMP322101/LEC 1/01
+LOCATION:Chemistry LT B (2.17)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD5581-2026-W07-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP322101\n\n
+ Module Name: Parallel Computation\n\nLocation(s):\nChemistry LT B (2.17)
+ : https://students.leeds.ac.uk/buildings-and-rooms/3431/chemistry-lt-b-2
+ -17\n\nStaff member(s): Dr David Head\n\nRecording status (applies to on
+ -campus teaching only): Recording\n\nThis appointment is managed by MyTi
+ metable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260210T120000
+DTEND;TZID=Europe/London:20260210T130000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 4/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACD093-2026-W07-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260210T130000
+DTEND;TZID=Europe/London:20260210T140000
+SUMMARY:COMP363101 - COMP363101/LEC 2/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB1-2026-W07-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260210T170000
+DTEND;TZID=Europe/London:20260210T180000
+SUMMARY:COMP393101 - COMP3931/3932/LEC 2/01 JA
+LOCATION:Conference Auditorium 1 (GM.03)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACFE93-2026-W07-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP393101\n\n
+ Module Name: Individual Project\n\nLocation(s):\nConference Auditorium 1
+  (GM.03): https://students.leeds.ac.uk/buildings-and-rooms/3449/conferen
+ ce-auditorium-1-gm-03\n\nStaff member(s): Dr Mark Walkley\n\nRecording s
+ tatus (applies to on-campus teaching only): Recording\n\nThis appointmen
+ t is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36
+  GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260211T090000
+DTEND;TZID=Europe/London:20260211T100000
+SUMMARY:COMP301101 - COMP301101/LEC 2/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD4A7F-2026-W07-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP301101\n\n
+ Module Name: Web Services and Web Data\n\nLocation(s):\nChemistry LT A (
+ 2.15): https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-l
+ t-a-2-15\n\nStaff member(s): Dr Mohammad Ammar Alsalka\n\nRecording stat
+ us (applies to on-campus teaching only): Recording\n\nThis appointment i
+ s managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GM
+ T
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260211T110000
+DTEND;TZID=Europe/London:20260211T120000
+SUMMARY:COMP363101 - COMP363101/LEC 3/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB3-2026-W07-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260211T130000
+DTEND;TZID=Europe/London:20260211T140000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 3/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACD08B-2026-W07-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260212T090000
+DTEND;TZID=Europe/London:20260212T100000
+SUMMARY:COMP363101 - COMP363101/LEC 1/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD5565-2026-W07-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260212T100000
+DTEND;TZID=Europe/London:20260212T110000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 4/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE6B7-2026-W07-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260212T130000
+DTEND;TZID=Europe/London:20260212T150000
+SUMMARY:COMP363101 - COMP363101/LAB 1/02
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACF609-2026-W07-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP363101\n
+ \nModule Name: Robotics\n\nLocation(s):\nWilliam Bragg Computing UG teac
+ hing lab (2.05)\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang
+ \n\nRecording status (applies to on-campus teaching only): Not Recording
+ \n\nThis appointment is managed by MyTimetable.\n\nLast synchronised on 
+ 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260212T150000
+DTEND;TZID=Europe/London:20260212T160000
+SUMMARY:COMP322101 - COMP322101/LEC 2/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD4679-2026-W07-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP322101\n\n
+ Module Name: Parallel Computation\n\nLocation(s):\nChemistry West Block 
+ LT F (G.74): https://students.leeds.ac.uk/buildings-and-rooms/3434/chemi
+ stry-west-block-lt-f-g-74\n\nStaff member(s): Dr David Head\n\nRecording
+  status (applies to on-campus teaching only): Recording\n\nThis appointm
+ ent is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:
+ 36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260213T090000
+DTEND;TZID=Europe/London:20260213T100000
+SUMMARY:COMP301101 - COMP301101/LEC 1/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD6223-2026-W07-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP301101\n\n
+ Module Name: Web Services and Web Data\n\nLocation(s):\nChemistry LT A (
+ 2.15): https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-l
+ t-a-2-15\n\nStaff member(s): Dr Mohammad Ammar Alsalka\n\nRecording stat
+ us (applies to on-campus teaching only): Recording\n\nThis appointment i
+ s managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GM
+ T
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260213T100000
+DTEND;TZID=Europe/London:20260213T110000
+SUMMARY:COMP363101 - COMP363101/LEC 4/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB5-2026-W07-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260213T110000
+DTEND;TZID=Europe/London:20260213T120000
+SUMMARY:COMP Level 3 Students <Penultimate> - COMP Employability Level 3 
+ Session 2/01 <Penultimate>
+LOCATION:Baines Wing SR (G.40)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!0CEE5D0E19F3EE81996413E31B1565E9-2026-W07-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP Level 3 S
+ tudents <Penultimate>\n\nLocation(s):\nBaines Wing SR (G.40): https://st
+ udents.leeds.ac.uk/buildings-and-rooms/3398/baines-wing-sr-g-40\n\nStaff
+  member(s): Judah Chandra\, Lynn Johnson\, Olivia Henderson\, Poppy Beac
+ ock\n\nRecording status (applies to on-campus teaching only): Recording\
+ n\nThis appointment is managed by MyTimetable.\n\nLast synchronised on 2
+ 026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260213T130000
+DTEND;TZID=Europe/London:20260213T150000
+SUMMARY:COMP301101 - COMP3011/3221/LAB 1/02 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2A7-2026-W07-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP301101\n
+ \nModule Name: Web Services and Web Data\n\nLocation(s):\nWilliam Bragg 
+ Computing UG teaching lab (2.05)\n\nStaff member(s): Dr David Head\, Dr 
+ Mohammad Ammar Alsalka\n\nRecording status (applies to on-campus teachin
+ g only): Not Recording\n\nThis appointment is managed by MyTimetable.\n\
+ nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260213T130000
+DTEND;TZID=Europe/London:20260213T150000
+SUMMARY:COMP322101 - COMP3011/3221/LAB 1/02 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2A5-2026-W07-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP322101\n
+ \nModule Name: Parallel Computation\n\nLocation(s):\nWilliam Bragg Compu
+ ting UG teaching lab (2.05)\n\nStaff member(s): Dr David Head\, Dr Moham
+ mad Ammar Alsalka\n\nRecording status (applies to on-campus teaching onl
+ y): Not Recording\n\nThis appointment is managed by MyTimetable.\n\nLast
+  synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260216T140000
+DTEND;TZID=Europe/London:20260216T150000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 3/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE6B1-2026-W08-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260217T100000
+DTEND;TZID=Europe/London:20260217T110000
+SUMMARY:COMP322101 - COMP322101/LEC 1/01
+LOCATION:Chemistry LT B (2.17)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD5581-2026-W08-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP322101\n\n
+ Module Name: Parallel Computation\n\nLocation(s):\nChemistry LT B (2.17)
+ : https://students.leeds.ac.uk/buildings-and-rooms/3431/chemistry-lt-b-2
+ -17\n\nStaff member(s): Dr David Head\n\nRecording status (applies to on
+ -campus teaching only): Recording\n\nThis appointment is managed by MyTi
+ metable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260217T120000
+DTEND;TZID=Europe/London:20260217T130000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 4/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACD093-2026-W08-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260217T130000
+DTEND;TZID=Europe/London:20260217T140000
+SUMMARY:COMP363101 - COMP363101/LEC 2/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB1-2026-W08-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260217T170000
+DTEND;TZID=Europe/London:20260217T180000
+SUMMARY:COMP393101 - COMP3931/3932/LEC 2/01 JA
+LOCATION:Conference Auditorium 1 (GM.03)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACFE93-2026-W08-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP393101\n\n
+ Module Name: Individual Project\n\nLocation(s):\nConference Auditorium 1
+  (GM.03): https://students.leeds.ac.uk/buildings-and-rooms/3449/conferen
+ ce-auditorium-1-gm-03\n\nStaff member(s): Dr Mark Walkley\n\nRecording s
+ tatus (applies to on-campus teaching only): Recording\n\nThis appointmen
+ t is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36
+  GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260218T090000
+DTEND;TZID=Europe/London:20260218T100000
+SUMMARY:COMP301101 - COMP301101/LEC 2/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD4A7F-2026-W08-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP301101\n\n
+ Module Name: Web Services and Web Data\n\nLocation(s):\nChemistry LT A (
+ 2.15): https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-l
+ t-a-2-15\n\nStaff member(s): Dr Mohammad Ammar Alsalka\n\nRecording stat
+ us (applies to on-campus teaching only): Recording\n\nThis appointment i
+ s managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GM
+ T
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260218T110000
+DTEND;TZID=Europe/London:20260218T120000
+SUMMARY:COMP363101 - COMP363101/LEC 3/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB3-2026-W08-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260218T130000
+DTEND;TZID=Europe/London:20260218T140000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 3/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACD08B-2026-W08-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260219T090000
+DTEND;TZID=Europe/London:20260219T100000
+SUMMARY:COMP363101 - COMP363101/LEC 1/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD5565-2026-W08-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260219T100000
+DTEND;TZID=Europe/London:20260219T110000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 4/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE6B7-2026-W08-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260219T130000
+DTEND;TZID=Europe/London:20260219T150000
+SUMMARY:COMP363101 - COMP363101/LAB 1/02
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACF609-2026-W08-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP363101\n
+ \nModule Name: Robotics\n\nLocation(s):\nWilliam Bragg Computing UG teac
+ hing lab (2.05)\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang
+ \n\nRecording status (applies to on-campus teaching only): Not Recording
+ \n\nThis appointment is managed by MyTimetable.\n\nLast synchronised on 
+ 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260219T150000
+DTEND;TZID=Europe/London:20260219T160000
+SUMMARY:COMP322101 - COMP322101/LEC 2/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD4679-2026-W08-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP322101\n\n
+ Module Name: Parallel Computation\n\nLocation(s):\nChemistry West Block 
+ LT F (G.74): https://students.leeds.ac.uk/buildings-and-rooms/3434/chemi
+ stry-west-block-lt-f-g-74\n\nStaff member(s): Dr David Head\n\nRecording
+  status (applies to on-campus teaching only): Recording\n\nThis appointm
+ ent is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:
+ 36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260220T090000
+DTEND;TZID=Europe/London:20260220T100000
+SUMMARY:COMP301101 - COMP301101/LEC 1/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD6223-2026-W08-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP301101\n\n
+ Module Name: Web Services and Web Data\n\nLocation(s):\nChemistry LT A (
+ 2.15): https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-l
+ t-a-2-15\n\nStaff member(s): Dr Mohammad Ammar Alsalka\n\nRecording stat
+ us (applies to on-campus teaching only): Recording\n\nThis appointment i
+ s managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GM
+ T
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260220T100000
+DTEND;TZID=Europe/London:20260220T110000
+SUMMARY:COMP363101 - COMP363101/LEC 4/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB5-2026-W08-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260220T130000
+DTEND;TZID=Europe/London:20260220T150000
+SUMMARY:COMP301101 - COMP3011/3221/LAB 1/02 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2A7-2026-W08-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP301101\n
+ \nModule Name: Web Services and Web Data\n\nLocation(s):\nWilliam Bragg 
+ Computing UG teaching lab (2.05)\n\nStaff member(s): Dr David Head\, Dr 
+ Mohammad Ammar Alsalka\n\nRecording status (applies to on-campus teachin
+ g only): Not Recording\n\nThis appointment is managed by MyTimetable.\n\
+ nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260220T130000
+DTEND;TZID=Europe/London:20260220T150000
+SUMMARY:COMP322101 - COMP3011/3221/LAB 1/02 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2A5-2026-W08-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP322101\n
+ \nModule Name: Parallel Computation\n\nLocation(s):\nWilliam Bragg Compu
+ ting UG teaching lab (2.05)\n\nStaff member(s): Dr David Head\, Dr Moham
+ mad Ammar Alsalka\n\nRecording status (applies to on-campus teaching onl
+ y): Not Recording\n\nThis appointment is managed by MyTimetable.\n\nLast
+  synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260223T140000
+DTEND;TZID=Europe/London:20260223T150000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 3/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE6B1-2026-W09-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260224T100000
+DTEND;TZID=Europe/London:20260224T110000
+SUMMARY:COMP322101 - COMP322101/LEC 1/01
+LOCATION:Chemistry LT B (2.17)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD5581-2026-W09-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP322101\n\n
+ Module Name: Parallel Computation\n\nLocation(s):\nChemistry LT B (2.17)
+ : https://students.leeds.ac.uk/buildings-and-rooms/3431/chemistry-lt-b-2
+ -17\n\nStaff member(s): Dr David Head\n\nRecording status (applies to on
+ -campus teaching only): Recording\n\nThis appointment is managed by MyTi
+ metable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260224T120000
+DTEND;TZID=Europe/London:20260224T130000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 4/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACD093-2026-W09-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260224T130000
+DTEND;TZID=Europe/London:20260224T140000
+SUMMARY:COMP363101 - COMP363101/LEC 2/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB1-2026-W09-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260224T170000
+DTEND;TZID=Europe/London:20260224T180000
+SUMMARY:COMP393101 - COMP3931/3932/LIB 2/01 JA
+LOCATION:Conference Auditorium 1 (GM.03)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE651-2026-W09-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Library\n\nModule code: COMP393101\n\n
+ Module Name: Individual Project\n\nLocation(s):\nConference Auditorium 1
+  (GM.03): https://students.leeds.ac.uk/buildings-and-rooms/3449/conferen
+ ce-auditorium-1-gm-03\n\nStaff member(s): Dr Mark Walkley\, Nadia Knifto
+ n\, Prof Andrew Bulpitt\n\nRecording status (applies to on-campus teachi
+ ng only): Recording\n\nThis appointment is managed by MyTimetable.\n\nLa
+ st synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260225T090000
+DTEND;TZID=Europe/London:20260225T100000
+SUMMARY:COMP301101 - COMP301101/LEC 2/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD4A7F-2026-W09-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP301101\n\n
+ Module Name: Web Services and Web Data\n\nLocation(s):\nChemistry LT A (
+ 2.15): https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-l
+ t-a-2-15\n\nStaff member(s): Dr Mohammad Ammar Alsalka\n\nRecording stat
+ us (applies to on-campus teaching only): Recording\n\nThis appointment i
+ s managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GM
+ T
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260225T110000
+DTEND;TZID=Europe/London:20260225T120000
+SUMMARY:COMP363101 - COMP363101/LEC 3/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB3-2026-W09-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260225T130000
+DTEND;TZID=Europe/London:20260225T140000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 3/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACD08B-2026-W09-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260226T090000
+DTEND;TZID=Europe/London:20260226T100000
+SUMMARY:COMP363101 - COMP363101/LEC 1/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD5565-2026-W09-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260226T100000
+DTEND;TZID=Europe/London:20260226T110000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 4/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE6B7-2026-W09-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260226T130000
+DTEND;TZID=Europe/London:20260226T150000
+SUMMARY:COMP363101 - COMP363101/LAB 1/02
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACF609-2026-W09-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP363101\n
+ \nModule Name: Robotics\n\nLocation(s):\nWilliam Bragg Computing UG teac
+ hing lab (2.05)\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang
+ \n\nRecording status (applies to on-campus teaching only): Not Recording
+ \n\nThis appointment is managed by MyTimetable.\n\nLast synchronised on 
+ 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260226T150000
+DTEND;TZID=Europe/London:20260226T160000
+SUMMARY:COMP322101 - COMP322101/LEC 2/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD4679-2026-W09-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP322101\n\n
+ Module Name: Parallel Computation\n\nLocation(s):\nChemistry West Block 
+ LT F (G.74): https://students.leeds.ac.uk/buildings-and-rooms/3434/chemi
+ stry-west-block-lt-f-g-74\n\nStaff member(s): Dr David Head\n\nRecording
+  status (applies to on-campus teaching only): Recording\n\nThis appointm
+ ent is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:
+ 36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260227T090000
+DTEND;TZID=Europe/London:20260227T100000
+SUMMARY:COMP301101 - COMP301101/LEC 1/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD6223-2026-W09-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP301101\n\n
+ Module Name: Web Services and Web Data\n\nLocation(s):\nChemistry LT A (
+ 2.15): https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-l
+ t-a-2-15\n\nStaff member(s): Dr Mohammad Ammar Alsalka\n\nRecording stat
+ us (applies to on-campus teaching only): Recording\n\nThis appointment i
+ s managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GM
+ T
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260227T100000
+DTEND;TZID=Europe/London:20260227T110000
+SUMMARY:COMP363101 - COMP363101/LEC 4/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB5-2026-W09-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260227T130000
+DTEND;TZID=Europe/London:20260227T150000
+SUMMARY:COMP301101 - COMP3011/3221/LAB 1/02 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2A7-2026-W09-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP301101\n
+ \nModule Name: Web Services and Web Data\n\nLocation(s):\nWilliam Bragg 
+ Computing UG teaching lab (2.05)\n\nStaff member(s): Dr David Head\, Dr 
+ Mohammad Ammar Alsalka\n\nRecording status (applies to on-campus teachin
+ g only): Not Recording\n\nThis appointment is managed by MyTimetable.\n\
+ nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260227T130000
+DTEND;TZID=Europe/London:20260227T150000
+SUMMARY:COMP322101 - COMP3011/3221/LAB 1/02 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2A5-2026-W09-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP322101\n
+ \nModule Name: Parallel Computation\n\nLocation(s):\nWilliam Bragg Compu
+ ting UG teaching lab (2.05)\n\nStaff member(s): Dr David Head\, Dr Moham
+ mad Ammar Alsalka\n\nRecording status (applies to on-campus teaching onl
+ y): Not Recording\n\nThis appointment is managed by MyTimetable.\n\nLast
+  synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260302T090000
+DTEND;TZID=Europe/London:20260302T110000
+SUMMARY:COMP363101 - COMP363101/LAB 2/01
+LOCATION:William Bragg Flexible Physical Computing (2.07)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACF60B-2026-W10-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP363101\n
+ \nModule Name: Robotics\n\nLocation(s):\nWilliam Bragg Flexible Physical
+  Computing (2.07)\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Hua
+ ng\n\nRecording status (applies to on-campus teaching only): Not Recordi
+ ng\n\nThis appointment is managed by MyTimetable.\n\nLast synchronised o
+ n 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260302T140000
+DTEND;TZID=Europe/London:20260302T150000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 3/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE6B1-2026-W10-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260303T100000
+DTEND;TZID=Europe/London:20260303T110000
+SUMMARY:COMP322101 - COMP322101/LEC 1/01
+LOCATION:Chemistry LT B (2.17)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD5581-2026-W10-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP322101\n\n
+ Module Name: Parallel Computation\n\nLocation(s):\nChemistry LT B (2.17)
+ : https://students.leeds.ac.uk/buildings-and-rooms/3431/chemistry-lt-b-2
+ -17\n\nStaff member(s): Dr David Head\n\nRecording status (applies to on
+ -campus teaching only): Recording\n\nThis appointment is managed by MyTi
+ metable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260303T120000
+DTEND;TZID=Europe/London:20260303T130000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 4/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACD093-2026-W10-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260303T130000
+DTEND;TZID=Europe/London:20260303T140000
+SUMMARY:COMP363101 - COMP363101/LEC 2/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB1-2026-W10-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260304T090000
+DTEND;TZID=Europe/London:20260304T100000
+SUMMARY:COMP301101 - COMP301101/LEC 2/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD4A7F-2026-W10-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP301101\n\n
+ Module Name: Web Services and Web Data\n\nLocation(s):\nChemistry LT A (
+ 2.15): https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-l
+ t-a-2-15\n\nStaff member(s): Dr Mohammad Ammar Alsalka\n\nRecording stat
+ us (applies to on-campus teaching only): Recording\n\nThis appointment i
+ s managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GM
+ T
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260304T110000
+DTEND;TZID=Europe/London:20260304T120000
+SUMMARY:COMP363101 - COMP363101/LEC 3/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB3-2026-W10-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260304T130000
+DTEND;TZID=Europe/London:20260304T140000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 3/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACD08B-2026-W10-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260305T090000
+DTEND;TZID=Europe/London:20260305T100000
+SUMMARY:COMP363101 - COMP363101/LEC 1/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD5565-2026-W10-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260305T100000
+DTEND;TZID=Europe/London:20260305T110000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 4/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE6B7-2026-W10-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260305T130000
+DTEND;TZID=Europe/London:20260305T150000
+SUMMARY:COMP363101 - COMP363101/LAB 1/02
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACF609-2026-W10-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP363101\n
+ \nModule Name: Robotics\n\nLocation(s):\nWilliam Bragg Computing UG teac
+ hing lab (2.05)\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang
+ \n\nRecording status (applies to on-campus teaching only): Not Recording
+ \n\nThis appointment is managed by MyTimetable.\n\nLast synchronised on 
+ 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260305T150000
+DTEND;TZID=Europe/London:20260305T160000
+SUMMARY:COMP322101 - COMP322101/LEC 2/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD4679-2026-W10-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP322101\n\n
+ Module Name: Parallel Computation\n\nLocation(s):\nChemistry West Block 
+ LT F (G.74): https://students.leeds.ac.uk/buildings-and-rooms/3434/chemi
+ stry-west-block-lt-f-g-74\n\nStaff member(s): Dr David Head\n\nRecording
+  status (applies to on-campus teaching only): Recording\n\nThis appointm
+ ent is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:
+ 36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260306T090000
+DTEND;TZID=Europe/London:20260306T100000
+SUMMARY:COMP301101 - COMP301101/LEC 1/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD6223-2026-W10-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP301101\n\n
+ Module Name: Web Services and Web Data\n\nLocation(s):\nChemistry LT A (
+ 2.15): https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-l
+ t-a-2-15\n\nStaff member(s): Dr Mohammad Ammar Alsalka\n\nRecording stat
+ us (applies to on-campus teaching only): Recording\n\nThis appointment i
+ s managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GM
+ T
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260306T100000
+DTEND;TZID=Europe/London:20260306T110000
+SUMMARY:COMP363101 - COMP363101/LEC 4/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB5-2026-W10-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260306T130000
+DTEND;TZID=Europe/London:20260306T150000
+SUMMARY:COMP301101 - COMP3011/3221/LAB 1/02 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2A7-2026-W10-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP301101\n
+ \nModule Name: Web Services and Web Data\n\nLocation(s):\nWilliam Bragg 
+ Computing UG teaching lab (2.05)\n\nStaff member(s): Dr David Head\, Dr 
+ Mohammad Ammar Alsalka\n\nRecording status (applies to on-campus teachin
+ g only): Not Recording\n\nThis appointment is managed by MyTimetable.\n\
+ nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260306T130000
+DTEND;TZID=Europe/London:20260306T150000
+SUMMARY:COMP322101 - COMP3011/3221/LAB 1/02 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2A5-2026-W10-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP322101\n
+ \nModule Name: Parallel Computation\n\nLocation(s):\nWilliam Bragg Compu
+ ting UG teaching lab (2.05)\n\nStaff member(s): Dr David Head\, Dr Moham
+ mad Ammar Alsalka\n\nRecording status (applies to on-campus teaching onl
+ y): Not Recording\n\nThis appointment is managed by MyTimetable.\n\nLast
+  synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260309T140000
+DTEND;TZID=Europe/London:20260309T150000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 3/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE6B1-2026-W11-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260310T100000
+DTEND;TZID=Europe/London:20260310T110000
+SUMMARY:COMP322101 - COMP322101/LEC 1/01
+LOCATION:Chemistry LT B (2.17)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD5581-2026-W11-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP322101\n\n
+ Module Name: Parallel Computation\n\nLocation(s):\nChemistry LT B (2.17)
+ : https://students.leeds.ac.uk/buildings-and-rooms/3431/chemistry-lt-b-2
+ -17\n\nStaff member(s): Dr David Head\n\nRecording status (applies to on
+ -campus teaching only): Recording\n\nThis appointment is managed by MyTi
+ metable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260310T120000
+DTEND;TZID=Europe/London:20260310T130000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 4/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACD093-2026-W11-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260310T130000
+DTEND;TZID=Europe/London:20260310T140000
+SUMMARY:COMP363101 - COMP363101/LEC 2/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB1-2026-W11-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260311T090000
+DTEND;TZID=Europe/London:20260311T100000
+SUMMARY:COMP301101 - COMP301101/LEC 2/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD4A7F-2026-W11-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP301101\n\n
+ Module Name: Web Services and Web Data\n\nLocation(s):\nChemistry LT A (
+ 2.15): https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-l
+ t-a-2-15\n\nStaff member(s): Dr Mohammad Ammar Alsalka\n\nRecording stat
+ us (applies to on-campus teaching only): Recording\n\nThis appointment i
+ s managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GM
+ T
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260311T110000
+DTEND;TZID=Europe/London:20260311T120000
+SUMMARY:COMP363101 - COMP363101/LEC 3/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB3-2026-W11-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260311T130000
+DTEND;TZID=Europe/London:20260311T140000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 3/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACD08B-2026-W11-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260312T090000
+DTEND;TZID=Europe/London:20260312T100000
+SUMMARY:COMP363101 - COMP363101/LEC 1/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD5565-2026-W11-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260312T100000
+DTEND;TZID=Europe/London:20260312T110000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 4/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE6B7-2026-W11-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260312T130000
+DTEND;TZID=Europe/London:20260312T150000
+SUMMARY:COMP363101 - COMP363101/LAB 1/02
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACF609-2026-W11-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP363101\n
+ \nModule Name: Robotics\n\nLocation(s):\nWilliam Bragg Computing UG teac
+ hing lab (2.05)\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang
+ \n\nRecording status (applies to on-campus teaching only): Not Recording
+ \n\nThis appointment is managed by MyTimetable.\n\nLast synchronised on 
+ 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260312T150000
+DTEND;TZID=Europe/London:20260312T160000
+SUMMARY:COMP322101 - COMP322101/LEC 2/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD4679-2026-W11-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP322101\n\n
+ Module Name: Parallel Computation\n\nLocation(s):\nChemistry West Block 
+ LT F (G.74): https://students.leeds.ac.uk/buildings-and-rooms/3434/chemi
+ stry-west-block-lt-f-g-74\n\nStaff member(s): Dr David Head\n\nRecording
+  status (applies to on-campus teaching only): Recording\n\nThis appointm
+ ent is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:
+ 36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260313T090000
+DTEND;TZID=Europe/London:20260313T100000
+SUMMARY:COMP301101 - COMP301101/LEC 1/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD6223-2026-W11-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP301101\n\n
+ Module Name: Web Services and Web Data\n\nLocation(s):\nChemistry LT A (
+ 2.15): https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-l
+ t-a-2-15\n\nStaff member(s): Dr Mohammad Ammar Alsalka\n\nRecording stat
+ us (applies to on-campus teaching only): Recording\n\nThis appointment i
+ s managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GM
+ T
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260313T100000
+DTEND;TZID=Europe/London:20260313T110000
+SUMMARY:COMP363101 - COMP363101/LEC 4/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB5-2026-W11-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260313T130000
+DTEND;TZID=Europe/London:20260313T150000
+SUMMARY:COMP301101 - COMP3011/3221/LAB 1/02 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2A7-2026-W11-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP301101\n
+ \nModule Name: Web Services and Web Data\n\nLocation(s):\nWilliam Bragg 
+ Computing UG teaching lab (2.05)\n\nStaff member(s): Dr David Head\, Dr 
+ Mohammad Ammar Alsalka\n\nRecording status (applies to on-campus teachin
+ g only): Not Recording\n\nThis appointment is managed by MyTimetable.\n\
+ nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260313T130000
+DTEND;TZID=Europe/London:20260313T150000
+SUMMARY:COMP322101 - COMP3011/3221/LAB 1/02 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2A5-2026-W11-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP322101\n
+ \nModule Name: Parallel Computation\n\nLocation(s):\nWilliam Bragg Compu
+ ting UG teaching lab (2.05)\n\nStaff member(s): Dr David Head\, Dr Moham
+ mad Ammar Alsalka\n\nRecording status (applies to on-campus teaching onl
+ y): Not Recording\n\nThis appointment is managed by MyTimetable.\n\nLast
+  synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260316T140000
+DTEND;TZID=Europe/London:20260316T150000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 3/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE6B1-2026-W12-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260317T100000
+DTEND;TZID=Europe/London:20260317T110000
+SUMMARY:COMP322101 - COMP322101/LEC 1/01
+LOCATION:Chemistry LT B (2.17)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD5581-2026-W12-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP322101\n\n
+ Module Name: Parallel Computation\n\nLocation(s):\nChemistry LT B (2.17)
+ : https://students.leeds.ac.uk/buildings-and-rooms/3431/chemistry-lt-b-2
+ -17\n\nStaff member(s): Dr David Head\n\nRecording status (applies to on
+ -campus teaching only): Recording\n\nThis appointment is managed by MyTi
+ metable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260317T120000
+DTEND;TZID=Europe/London:20260317T130000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 4/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACD093-2026-W12-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260317T130000
+DTEND;TZID=Europe/London:20260317T140000
+SUMMARY:COMP363101 - COMP363101/LEC 2/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB1-2026-W12-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260318T090000
+DTEND;TZID=Europe/London:20260318T100000
+SUMMARY:COMP301101 - COMP301101/LEC 2/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD4A7F-2026-W12-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP301101\n\n
+ Module Name: Web Services and Web Data\n\nLocation(s):\nChemistry LT A (
+ 2.15): https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-l
+ t-a-2-15\n\nStaff member(s): Dr Mohammad Ammar Alsalka\n\nRecording stat
+ us (applies to on-campus teaching only): Recording\n\nThis appointment i
+ s managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GM
+ T
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260318T110000
+DTEND;TZID=Europe/London:20260318T120000
+SUMMARY:COMP363101 - COMP363101/LEC 3/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB3-2026-W12-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260318T130000
+DTEND;TZID=Europe/London:20260318T140000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 3/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACD08B-2026-W12-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260319T090000
+DTEND;TZID=Europe/London:20260319T100000
+SUMMARY:COMP363101 - COMP363101/LEC 1/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD5565-2026-W12-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260319T100000
+DTEND;TZID=Europe/London:20260319T110000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 4/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE6B7-2026-W12-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260319T130000
+DTEND;TZID=Europe/London:20260319T150000
+SUMMARY:COMP363101 - COMP363101/LAB 1/02
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACF609-2026-W12-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP363101\n
+ \nModule Name: Robotics\n\nLocation(s):\nWilliam Bragg Computing UG teac
+ hing lab (2.05)\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang
+ \n\nRecording status (applies to on-campus teaching only): Not Recording
+ \n\nThis appointment is managed by MyTimetable.\n\nLast synchronised on 
+ 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260319T150000
+DTEND;TZID=Europe/London:20260319T160000
+SUMMARY:COMP322101 - COMP322101/LEC 2/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD4679-2026-W12-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP322101\n\n
+ Module Name: Parallel Computation\n\nLocation(s):\nChemistry West Block 
+ LT F (G.74): https://students.leeds.ac.uk/buildings-and-rooms/3434/chemi
+ stry-west-block-lt-f-g-74\n\nStaff member(s): Dr David Head\n\nRecording
+  status (applies to on-campus teaching only): Recording\n\nThis appointm
+ ent is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:
+ 36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260320T090000
+DTEND;TZID=Europe/London:20260320T100000
+SUMMARY:COMP301101 - COMP301101/LEC 1/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD6223-2026-W12-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP301101\n\n
+ Module Name: Web Services and Web Data\n\nLocation(s):\nChemistry LT A (
+ 2.15): https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-l
+ t-a-2-15\n\nStaff member(s): Dr Mohammad Ammar Alsalka\n\nRecording stat
+ us (applies to on-campus teaching only): Recording\n\nThis appointment i
+ s managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GM
+ T
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260320T100000
+DTEND;TZID=Europe/London:20260320T110000
+SUMMARY:COMP363101 - COMP363101/LEC 4/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB5-2026-W12-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260320T130000
+DTEND;TZID=Europe/London:20260320T150000
+SUMMARY:COMP301101 - COMP3011/3221/LAB 1/02 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2A7-2026-W12-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP301101\n
+ \nModule Name: Web Services and Web Data\n\nLocation(s):\nWilliam Bragg 
+ Computing UG teaching lab (2.05)\n\nStaff member(s): Dr David Head\, Dr 
+ Mohammad Ammar Alsalka\n\nRecording status (applies to on-campus teachin
+ g only): Not Recording\n\nThis appointment is managed by MyTimetable.\n\
+ nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260320T130000
+DTEND;TZID=Europe/London:20260320T150000
+SUMMARY:COMP322101 - COMP3011/3221/LAB 1/02 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2A5-2026-W12-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP322101\n
+ \nModule Name: Parallel Computation\n\nLocation(s):\nWilliam Bragg Compu
+ ting UG teaching lab (2.05)\n\nStaff member(s): Dr David Head\, Dr Moham
+ mad Ammar Alsalka\n\nRecording status (applies to on-campus teaching onl
+ y): Not Recording\n\nThis appointment is managed by MyTimetable.\n\nLast
+  synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260323T140000
+DTEND;TZID=Europe/London:20260323T150000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 3/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE6B1-2026-W13-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260324T100000
+DTEND;TZID=Europe/London:20260324T110000
+SUMMARY:COMP322101 - COMP322101/LEC 1/01
+LOCATION:Chemistry LT B (2.17)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD5581-2026-W13-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP322101\n\n
+ Module Name: Parallel Computation\n\nLocation(s):\nChemistry LT B (2.17)
+ : https://students.leeds.ac.uk/buildings-and-rooms/3431/chemistry-lt-b-2
+ -17\n\nStaff member(s): Dr David Head\n\nRecording status (applies to on
+ -campus teaching only): Recording\n\nThis appointment is managed by MyTi
+ metable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260324T120000
+DTEND;TZID=Europe/London:20260324T130000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 4/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACD093-2026-W13-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260324T130000
+DTEND;TZID=Europe/London:20260324T140000
+SUMMARY:COMP363101 - COMP363101/LEC 2/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB1-2026-W13-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260325T090000
+DTEND;TZID=Europe/London:20260325T100000
+SUMMARY:COMP301101 - COMP301101/LEC 2/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD4A7F-2026-W13-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP301101\n\n
+ Module Name: Web Services and Web Data\n\nLocation(s):\nChemistry LT A (
+ 2.15): https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-l
+ t-a-2-15\n\nStaff member(s): Dr Mohammad Ammar Alsalka\n\nRecording stat
+ us (applies to on-campus teaching only): Recording\n\nThis appointment i
+ s managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GM
+ T
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260325T110000
+DTEND;TZID=Europe/London:20260325T120000
+SUMMARY:COMP363101 - COMP363101/LEC 3/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB3-2026-W13-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260325T130000
+DTEND;TZID=Europe/London:20260325T140000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 3/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACD08B-2026-W13-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260326T090000
+DTEND;TZID=Europe/London:20260326T100000
+SUMMARY:COMP363101 - COMP363101/LEC 1/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD5565-2026-W13-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260326T100000
+DTEND;TZID=Europe/London:20260326T110000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 4/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE6B7-2026-W13-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260326T130000
+DTEND;TZID=Europe/London:20260326T150000
+SUMMARY:COMP363101 - COMP363101/LAB 1/02
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACF609-2026-W13-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP363101\n
+ \nModule Name: Robotics\n\nLocation(s):\nWilliam Bragg Computing UG teac
+ hing lab (2.05)\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang
+ \n\nRecording status (applies to on-campus teaching only): Not Recording
+ \n\nThis appointment is managed by MyTimetable.\n\nLast synchronised on 
+ 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260326T150000
+DTEND;TZID=Europe/London:20260326T160000
+SUMMARY:COMP322101 - COMP322101/LEC 2/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD4679-2026-W13-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP322101\n\n
+ Module Name: Parallel Computation\n\nLocation(s):\nChemistry West Block 
+ LT F (G.74): https://students.leeds.ac.uk/buildings-and-rooms/3434/chemi
+ stry-west-block-lt-f-g-74\n\nStaff member(s): Dr David Head\n\nRecording
+  status (applies to on-campus teaching only): Recording\n\nThis appointm
+ ent is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:
+ 36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260327T090000
+DTEND;TZID=Europe/London:20260327T100000
+SUMMARY:COMP301101 - COMP301101/LEC 1/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD6223-2026-W13-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP301101\n\n
+ Module Name: Web Services and Web Data\n\nLocation(s):\nChemistry LT A (
+ 2.15): https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-l
+ t-a-2-15\n\nStaff member(s): Dr Mohammad Ammar Alsalka\n\nRecording stat
+ us (applies to on-campus teaching only): Recording\n\nThis appointment i
+ s managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GM
+ T
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260327T100000
+DTEND;TZID=Europe/London:20260327T110000
+SUMMARY:COMP363101 - COMP363101/LEC 4/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB5-2026-W13-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260327T130000
+DTEND;TZID=Europe/London:20260327T150000
+SUMMARY:COMP301101 - COMP3011/3221/LAB 1/02 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2A7-2026-W13-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP301101\n
+ \nModule Name: Web Services and Web Data\n\nLocation(s):\nWilliam Bragg 
+ Computing UG teaching lab (2.05)\n\nStaff member(s): Dr David Head\, Dr 
+ Mohammad Ammar Alsalka\n\nRecording status (applies to on-campus teachin
+ g only): Not Recording\n\nThis appointment is managed by MyTimetable.\n\
+ nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260327T130000
+DTEND;TZID=Europe/London:20260327T150000
+SUMMARY:COMP322101 - COMP3011/3221/LAB 1/02 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2A5-2026-W13-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP322101\n
+ \nModule Name: Parallel Computation\n\nLocation(s):\nWilliam Bragg Compu
+ ting UG teaching lab (2.05)\n\nStaff member(s): Dr David Head\, Dr Moham
+ mad Ammar Alsalka\n\nRecording status (applies to on-campus teaching onl
+ y): Not Recording\n\nThis appointment is managed by MyTimetable.\n\nLast
+  synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260427T140000
+DTEND;TZID=Europe/London:20260427T150000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 3/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE6B1-2026-W18-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260428T100000
+DTEND;TZID=Europe/London:20260428T110000
+SUMMARY:COMP322101 - COMP322101/LEC 1/01
+LOCATION:Chemistry LT B (2.17)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD5581-2026-W18-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP322101\n\n
+ Module Name: Parallel Computation\n\nLocation(s):\nChemistry LT B (2.17)
+ : https://students.leeds.ac.uk/buildings-and-rooms/3431/chemistry-lt-b-2
+ -17\n\nStaff member(s): Dr David Head\n\nRecording status (applies to on
+ -campus teaching only): Recording\n\nThis appointment is managed by MyTi
+ metable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260428T120000
+DTEND;TZID=Europe/London:20260428T130000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 4/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACD093-2026-W18-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260428T130000
+DTEND;TZID=Europe/London:20260428T140000
+SUMMARY:COMP363101 - COMP363101/LEC 2/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB1-2026-W18-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260429T090000
+DTEND;TZID=Europe/London:20260429T100000
+SUMMARY:COMP301101 - COMP301101/LEC 2/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD4A7F-2026-W18-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP301101\n\n
+ Module Name: Web Services and Web Data\n\nLocation(s):\nChemistry LT A (
+ 2.15): https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-l
+ t-a-2-15\n\nStaff member(s): Dr Mohammad Ammar Alsalka\n\nRecording stat
+ us (applies to on-campus teaching only): Recording\n\nThis appointment i
+ s managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GM
+ T
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260429T110000
+DTEND;TZID=Europe/London:20260429T120000
+SUMMARY:COMP363101 - COMP363101/LEC 3/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB3-2026-W18-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260429T130000
+DTEND;TZID=Europe/London:20260429T140000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 3/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACD08B-2026-W18-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260430T090000
+DTEND;TZID=Europe/London:20260430T100000
+SUMMARY:COMP363101 - COMP363101/LEC 1/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD5565-2026-W18-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260430T100000
+DTEND;TZID=Europe/London:20260430T110000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 4/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE6B7-2026-W18-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260430T130000
+DTEND;TZID=Europe/London:20260430T150000
+SUMMARY:COMP363101 - COMP363101/LAB 1/02
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACF609-2026-W18-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP363101\n
+ \nModule Name: Robotics\n\nLocation(s):\nWilliam Bragg Computing UG teac
+ hing lab (2.05)\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang
+ \n\nRecording status (applies to on-campus teaching only): Not Recording
+ \n\nThis appointment is managed by MyTimetable.\n\nLast synchronised on 
+ 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260430T150000
+DTEND;TZID=Europe/London:20260430T160000
+SUMMARY:COMP322101 - COMP322101/LEC 2/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD4679-2026-W18-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP322101\n\n
+ Module Name: Parallel Computation\n\nLocation(s):\nChemistry West Block 
+ LT F (G.74): https://students.leeds.ac.uk/buildings-and-rooms/3434/chemi
+ stry-west-block-lt-f-g-74\n\nStaff member(s): Dr David Head\n\nRecording
+  status (applies to on-campus teaching only): Recording\n\nThis appointm
+ ent is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:
+ 36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260501T090000
+DTEND;TZID=Europe/London:20260501T100000
+SUMMARY:COMP301101 - COMP301101/LEC 1/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD6223-2026-W18-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP301101\n\n
+ Module Name: Web Services and Web Data\n\nLocation(s):\nChemistry LT A (
+ 2.15): https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-l
+ t-a-2-15\n\nStaff member(s): Dr Mohammad Ammar Alsalka\n\nRecording stat
+ us (applies to on-campus teaching only): Recording\n\nThis appointment i
+ s managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GM
+ T
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260501T100000
+DTEND;TZID=Europe/London:20260501T110000
+SUMMARY:COMP363101 - COMP363101/LEC 4/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB5-2026-W18-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260501T130000
+DTEND;TZID=Europe/London:20260501T150000
+SUMMARY:COMP301101 - COMP3011/3221/LAB 1/02 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2A7-2026-W18-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP301101\n
+ \nModule Name: Web Services and Web Data\n\nLocation(s):\nWilliam Bragg 
+ Computing UG teaching lab (2.05)\n\nStaff member(s): Dr David Head\, Dr 
+ Mohammad Ammar Alsalka\n\nRecording status (applies to on-campus teachin
+ g only): Not Recording\n\nThis appointment is managed by MyTimetable.\n\
+ nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260501T130000
+DTEND;TZID=Europe/London:20260501T150000
+SUMMARY:COMP322101 - COMP3011/3221/LAB 1/02 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2A5-2026-W18-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP322101\n
+ \nModule Name: Parallel Computation\n\nLocation(s):\nWilliam Bragg Compu
+ ting UG teaching lab (2.05)\n\nStaff member(s): Dr David Head\, Dr Moham
+ mad Ammar Alsalka\n\nRecording status (applies to on-campus teaching onl
+ y): Not Recording\n\nThis appointment is managed by MyTimetable.\n\nLast
+  synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260504T140000
+DTEND;TZID=Europe/London:20260504T150000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 3/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE6B1-2026-W19-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260505T100000
+DTEND;TZID=Europe/London:20260505T110000
+SUMMARY:COMP322101 - COMP322101/LEC 1/01
+LOCATION:Chemistry LT B (2.17)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD5581-2026-W19-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP322101\n\n
+ Module Name: Parallel Computation\n\nLocation(s):\nChemistry LT B (2.17)
+ : https://students.leeds.ac.uk/buildings-and-rooms/3431/chemistry-lt-b-2
+ -17\n\nStaff member(s): Dr David Head\n\nRecording status (applies to on
+ -campus teaching only): Recording\n\nThis appointment is managed by MyTi
+ metable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260505T120000
+DTEND;TZID=Europe/London:20260505T130000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 4/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACD093-2026-W19-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260505T130000
+DTEND;TZID=Europe/London:20260505T140000
+SUMMARY:COMP363101 - COMP363101/LEC 2/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB1-2026-W19-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260506T090000
+DTEND;TZID=Europe/London:20260506T100000
+SUMMARY:COMP301101 - COMP301101/LEC 2/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD4A7F-2026-W19-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP301101\n\n
+ Module Name: Web Services and Web Data\n\nLocation(s):\nChemistry LT A (
+ 2.15): https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-l
+ t-a-2-15\n\nStaff member(s): Dr Mohammad Ammar Alsalka\n\nRecording stat
+ us (applies to on-campus teaching only): Recording\n\nThis appointment i
+ s managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GM
+ T
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260506T110000
+DTEND;TZID=Europe/London:20260506T120000
+SUMMARY:COMP363101 - COMP363101/LEC 3/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB3-2026-W19-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260506T130000
+DTEND;TZID=Europe/London:20260506T140000
+SUMMARY:COMP Level 3 Students <All> - COMP Maths Lunch 3/01 JA
+LOCATION:William Bragg SR (GR.25)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACD08B-2026-W19-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Drop-in session\n\nModule code: COMP L
+ evel 3 Students <All>\n\nLocation(s):\nWilliam Bragg SR (GR.25): https:/
+ /ses.leeds.ac.uk/rooms?type=room&id=1207566\n\nStaff member(s): Dr Nolee
+ n Koehler\n\nRecording status (applies to on-campus teaching only): Not 
+ Recording\n\nThis appointment is managed by MyTimetable.\n\nLast synchro
+ nised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260507T090000
+DTEND;TZID=Europe/London:20260507T100000
+SUMMARY:COMP363101 - COMP363101/LEC 1/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD5565-2026-W19-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260507T100000
+DTEND;TZID=Europe/London:20260507T110000
+SUMMARY:COMP393101 - COMP3931/3932/PRW 4/01 JA
+LOCATION:
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE6B7-2026-W19-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Project Work\n\nModule code: COMP39310
+ 1\n\nModule Name: Individual Project\n\nStaff member(s): Dr Kunpeng Yao\
+ , Dr Mark Walkley\, Prof Andrew Bulpitt\n\nRecording status (applies to 
+ on-campus teaching only): Not Recording\n\nThis appointment is managed b
+ y MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260507T130000
+DTEND;TZID=Europe/London:20260507T150000
+SUMMARY:COMP363101 - COMP363101/LAB 1/02
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACF609-2026-W19-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP363101\n
+ \nModule Name: Robotics\n\nLocation(s):\nWilliam Bragg Computing UG teac
+ hing lab (2.05)\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang
+ \n\nRecording status (applies to on-campus teaching only): Not Recording
+ \n\nThis appointment is managed by MyTimetable.\n\nLast synchronised on 
+ 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260507T150000
+DTEND;TZID=Europe/London:20260507T160000
+SUMMARY:COMP322101 - COMP322101/LEC 2/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD4679-2026-W19-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP322101\n\n
+ Module Name: Parallel Computation\n\nLocation(s):\nChemistry West Block 
+ LT F (G.74): https://students.leeds.ac.uk/buildings-and-rooms/3434/chemi
+ stry-west-block-lt-f-g-74\n\nStaff member(s): Dr David Head\n\nRecording
+  status (applies to on-campus teaching only): Recording\n\nThis appointm
+ ent is managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:
+ 36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260508T090000
+DTEND;TZID=Europe/London:20260508T100000
+SUMMARY:COMP301101 - COMP301101/LEC 1/01
+LOCATION:Chemistry LT A (2.15)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD6223-2026-W19-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP301101\n\n
+ Module Name: Web Services and Web Data\n\nLocation(s):\nChemistry LT A (
+ 2.15): https://students.leeds.ac.uk/buildings-and-rooms/3430/chemistry-l
+ t-a-2-15\n\nStaff member(s): Dr Mohammad Ammar Alsalka\n\nRecording stat
+ us (applies to on-campus teaching only): Recording\n\nThis appointment i
+ s managed by MyTimetable.\n\nLast synchronised on 2026-02-07 at 19:36 GM
+ T
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260508T100000
+DTEND;TZID=Europe/London:20260508T110000
+SUMMARY:COMP363101 - COMP363101/LEC 4/01
+LOCATION:Chemistry West Block LT F (G.74)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195AD8AB5-2026-W19-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lecture\n\nModule code: COMP363101\n\n
+ Module Name: Robotics\n\nLocation(s):\nChemistry West Block LT F (G.74):
+  https://students.leeds.ac.uk/buildings-and-rooms/3434/chemistry-west-bl
+ ock-lt-f-g-74\n\nStaff member(s): Dr Duygu Sarikaya\, Dr Yanlong Huang\n
+ \nRecording status (applies to on-campus teaching only): Recording\n\nTh
+ is appointment is managed by MyTimetable.\n\nLast synchronised on 2026-0
+ 2-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260508T130000
+DTEND;TZID=Europe/London:20260508T150000
+SUMMARY:COMP301101 - COMP3011/3221/LAB 1/02 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2A7-2026-W19-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP301101\n
+ \nModule Name: Web Services and Web Data\n\nLocation(s):\nWilliam Bragg 
+ Computing UG teaching lab (2.05)\n\nStaff member(s): Dr David Head\, Dr 
+ Mohammad Ammar Alsalka\n\nRecording status (applies to on-campus teachin
+ g only): Not Recording\n\nThis appointment is managed by MyTimetable.\n\
+ nLast synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260207T193657Z
+DTSTART;TZID=Europe/London:20260508T130000
+DTEND;TZID=Europe/London:20260508T150000
+SUMMARY:COMP322101 - COMP3011/3221/LAB 1/02 JA
+LOCATION:William Bragg Computing UG teaching lab (2.05)
+STATUS:CONFIRMED
+SEQUENCE:0
+CREATED:20260207T193657Z
+LAST-MODIFIED:20260207T193657Z
+UID:202526!5216C608F8794D77F15FA9D195ACE2A5-2026-W19-1@mytimetable.leeds.
+ ac.uk
+DESCRIPTION:Activity/Session Type: Lab Class\n\nModule code: COMP322101\n
+ \nModule Name: Parallel Computation\n\nLocation(s):\nWilliam Bragg Compu
+ ting UG teaching lab (2.05)\n\nStaff member(s): Dr David Head\, Dr Moham
+ mad Ammar Alsalka\n\nRecording status (applies to on-campus teaching onl
+ y): Not Recording\n\nThis appointment is managed by MyTimetable.\n\nLast
+  synchronised on 2026-02-07 at 19:36 GMT
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
